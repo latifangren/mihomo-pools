@@ -1,0 +1,80 @@
+# Mihomo Proxy Provider - LU
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 5
+
+proxies:
+  - name: "🇱🇺 LU-01 | 238ms | vless"
+    type: vless
+    server: "subgift3.gcorecdn.com"
+    port: 443
+    uuid: "770e2be7-ac9d-45e9-a85e-030498e800c0"
+    tls: true
+    udp: true
+    sni: "subgift3.gcorecdn.com"
+    servername: "subgift3.gcorecdn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "subgift3.gcorecdn.com"
+  - name: "🇱🇺 LU-02 | 243ms | vless"
+    type: vless
+    server: "subgift3.gcorecdn.com"
+    port: 443
+    uuid: "7f2f9402-2d4d-485f-872a-381a6ef28d57"
+    tls: true
+    udp: true
+    sni: "subgift3.gcorecdn.com"
+    servername: "subgift3.gcorecdn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "subgift3.gcorecdn.com"
+  - name: "🇱🇺 LU-03 | 250ms | vless"
+    type: vless
+    server: "subgift3.gcorecdn.com"
+    port: 443
+    uuid: "11aedaea-2395-4000-85d6-774e70539cc0"
+    tls: true
+    udp: true
+    sni: "subgift3.gcorecdn.com"
+    servername: "subgift3.gcorecdn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "subgift3.gcorecdn.com"
+  - name: "🇱🇺 LU-04 | 430ms | vless"
+    type: vless
+    server: "subgift2.gcorecdn.com"
+    port: 443
+    uuid: "110d9853-0dea-46ba-b907-f9c243279d17"
+    tls: true
+    udp: true
+    sni: "subgift2.gcorecdn.com"
+    servername: "subgift2.gcorecdn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "subgift2.gcorecdn.com"
+  - name: "🇱🇺 LU-05 | 726ms | vless"
+    type: vless
+    server: "subgift2.gcorecdn.com"
+    port: 443
+    uuid: "3058f9e6-0276-479c-98dc-55c1187bdbcc"
+    tls: true
+    udp: true
+    sni: "subgift2.gcorecdn.com"
+    servername: "subgift2.gcorecdn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "subgift2.gcorecdn.com"

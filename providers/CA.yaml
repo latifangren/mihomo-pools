@@ -1,0 +1,282 @@
+# Mihomo Proxy Provider - CA
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 19
+
+proxies:
+  - name: "🇨🇦 CA-01 | 15ms | vless"
+    type: vless
+    server: "173.245.59.191"
+    port: 8443
+    uuid: "5acc4610-f2d7-44c9-bbe6-c0ee6a058aac"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-02 | 15ms | vless"
+    type: vless
+    server: "185.18.250.127"
+    port: 2096
+    uuid: "2ee26119-94e5-40b4-ba3a-16354021b600"
+    tls: true
+    udp: true
+    sni: "69565ce3109804e7813f98ee.mmdbay.blog"
+    servername: "69565ce3109804e7813f98ee.mmdbay.blog"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/graphql"
+      headers:
+        Host: "69565ce3109804e7813f98ee.mmdbay.blog"
+  - name: "🇨🇦 CA-03 | 18ms | vless"
+    type: vless
+    server: "104.26.13.31"
+    port: 8080
+    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
+    tls: false
+    udp: true
+    sni: "ip.sb"
+    servername: "ip.sb"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+  - name: "🇨🇦 CA-04 | 18ms | vless"
+    type: vless
+    server: "104.18.109.147"
+    port: 2052
+    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
+    tls: false
+    udp: true
+    sni: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+    servername: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Telegram-XV2ry2"
+      headers:
+        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+  - name: "🇨🇦 CA-05 | 40ms | trojan"
+    type: trojan
+    server: "216.152.147.89"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "www.connectingpeoplewithgreatjobs.com"
+    servername: "www.connectingpeoplewithgreatjobs.com"
+    client-fingerprint: "chrome"
+  - name: "🇨🇦 CA-06 | 41ms | trojan"
+    type: trojan
+    server: "216.152.147.48"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "courses.connectingpeoplewithgreatjobs.com"
+    servername: "courses.connectingpeoplewithgreatjobs.com"
+    client-fingerprint: "chrome"
+  - name: "🇨🇦 CA-07 | 43ms | trojan"
+    type: trojan
+    server: "216.152.147.74"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "api.connectingpeoplewithgreatjobs.com"
+    servername: "api.connectingpeoplewithgreatjobs.com"
+    client-fingerprint: "chrome"
+  - name: "🇨🇦 CA-08 | 44ms | trojan"
+    type: trojan
+    server: "216.152.147.152"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "learn.connectingpeoplewithgreatjobs.com"
+    servername: "learn.connectingpeoplewithgreatjobs.com"
+    client-fingerprint: "chrome"
+  - name: "🇨🇦 CA-09 | 69ms | vless"
+    type: vless
+    server: "141.101.115.71"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-10 | 72ms | vless"
+    type: vless
+    server: "162.159.253.41"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-11 | 73ms | vless"
+    type: vless
+    server: "172.67.74.10"
+    port: 2087
+    uuid: "97ea73b6-2043-4238-903c-a1e3d4a43c96"
+    tls: true
+    udp: true
+    sni: "amphetamine.adaspoloandco.com"
+    servername: "amphetamine.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "amphetamine.adaspoloandco.com"
+  - name: "🇨🇦 CA-12 | 85ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "b919e303-fc61-490b-932e-0db7ced5f4d4"
+    tls: true
+    udp: true
+    sni: "argo-n507-p20000.carolyn123.com"
+    servername: "argo-n507-p20000.carolyn123.com"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "argo-n507-p20000.carolyn123.com"
+  - name: "🇨🇦 CA-13 | 85ms | vless"
+    type: vless
+    server: "172.64.155.209"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-14 | 94ms | vless"
+    type: vless
+    server: "chatgpt.com"
+    port: 443
+    uuid: "d342d11e-d224-4463-b982-532309285094"
+    tls: true
+    udp: true
+    sni: "ccc.010304.xyz"
+    servername: "ccc.010304.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "ccc.010304.xyz"
+  - name: "🇨🇦 CA-15 | 99ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "5f4e9bd0-4c9a-416b-92c3-ca43174728de"
+    tls: true
+    udp: true
+    sni: "farsnewsir.pages.dev"
+    servername: "farsnewsir.pages.dev"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "farsnewsir.pages.dev"
+  - name: "🇨🇦 CA-16 | 125ms | vless"
+    type: vless
+    server: "kozel.cc.cd"
+    port: 443
+    uuid: "3b01a777-55e7-49f6-8637-d94ee69607c6"
+    tls: true
+    udp: true
+    sni: "kozel.cc.cd"
+    servername: "kozel.cc.cd"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/118.151.222.66=17317fp=chrome"
+      headers:
+        Host: "kozel.cc.cd"
+  - name: "🇨🇦 CA-17 | 232ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "419032d7-2247-49c9-85c8-cc454b7c11d6"
+    tls: true
+    udp: true
+    sni: "tiffany-capability-very-apartments.trycloudflare.com"
+    servername: "tiffany-capability-very-apartments.trycloudflare.com"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/vl-419032d7"
+      headers:
+        Host: "tiffany-capability-very-apartments.trycloudflare.com"
+  - name: "🇨🇦 CA-18 | 518ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇨🇦 CA-19 | 2543ms | vless"
+    type: vless
+    server: "188.114.97.1"
+    port: 443
+    uuid: "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311"
+    tls: true
+    udp: true
+    sni: "orc.a56.me"
+    servername: "orc.a56.me"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/cdnws"
+      headers:
+        Host: "orc.a56.me"

@@ -1,0 +1,110 @@
+# Mihomo Proxy Provider - IL
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 7
+
+proxies:
+  - name: "🇮🇱 IL-01 | 59ms | vless"
+    type: vless
+    server: "104.16.10.100"
+    port: 443
+    uuid: "44eae030-290b-4083-8102-6f8bab05701b"
+    tls: true
+    udp: true
+    sni: "cfvvv-ev1.pages.dev"
+    servername: "cfvvv-ev1.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cfvvv-ev1.pages.dev"
+  - name: "🇮🇱 IL-02 | 59ms | vless"
+    type: vless
+    server: "104.16.10.121"
+    port: 443
+    uuid: "44eae030-290b-4083-8102-6f8bab05701b"
+    tls: true
+    udp: true
+    sni: "cfvvv-ev1.pages.dev"
+    servername: "cfvvv-ev1.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cfvvv-ev1.pages.dev"
+  - name: "🇮🇱 IL-03 | 60ms | vless"
+    type: vless
+    server: "104.24.0.184"
+    port: 443
+    uuid: "44eae030-290b-4083-8102-6f8bab05701b"
+    tls: true
+    udp: true
+    sni: "cfvvv-ev1.pages.dev"
+    servername: "cfvvv-ev1.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cfvvv-ev1.pages.dev"
+  - name: "🇮🇱 IL-04 | 60ms | vless"
+    type: vless
+    server: "104.21.63.28"
+    port: 443
+    uuid: "44eae030-290b-4083-8102-6f8bab05701b"
+    tls: true
+    udp: true
+    sni: "cfvvv-ev1.pages.dev"
+    servername: "cfvvv-ev1.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cfvvv-ev1.pages.dev"
+  - name: "🇮🇱 IL-05 | 60ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 443
+    uuid: "44eae030-290b-4083-8102-6f8bab05701b"
+    tls: true
+    udp: true
+    sni: "cfvvv-ev1.pages.dev"
+    servername: "cfvvv-ev1.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cfvvv-ev1.pages.dev"
+  - name: "🇮🇱 IL-06 | 68ms | vless"
+    type: vless
+    server: "104.21.236.63"
+    port: 443
+    uuid: "44eae030-290b-4083-8102-6f8bab05701b"
+    tls: true
+    udp: true
+    sni: "cfvvv-ev1.pages.dev"
+    servername: "cfvvv-ev1.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cfvvv-ev1.pages.dev"
+  - name: "🇮🇱 IL-07 | 69ms | vless"
+    type: vless
+    server: "104.21.60.109"
+    port: 443
+    uuid: "44eae030-290b-4083-8102-6f8bab05701b"
+    tls: true
+    udp: true
+    sni: "cfvvv-ev1.pages.dev"
+    servername: "cfvvv-ev1.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cfvvv-ev1.pages.dev"

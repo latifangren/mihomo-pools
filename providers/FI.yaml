@@ -1,0 +1,201 @@
+# Mihomo Proxy Provider - FI
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 15
+
+proxies:
+  - name: "🇫🇮 FI-01 | 14ms | vless"
+    type: vless
+    server: "104.19.64.105"
+    port: 8443
+    uuid: "bb3f7d41-a044-4937-bf6f-4a3d1a70db06"
+    tls: true
+    udp: true
+    sni: "interim.adaspoloandco.com"
+    servername: "interim.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/RoBeRt"
+      headers:
+        Host: "interim.adaspoloandco.com"
+  - name: "🇫🇮 FI-02 | 100ms | vless"
+    type: vless
+    server: "213.176.17.26"
+    port: 80
+    uuid: "2cbf569e-c8f6-4ffb-bf17-495c8d7f1ea2"
+    tls: false
+    udp: true
+    sni: "/%3"
+    servername: "/%3"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-03 | 102ms | vless"
+    type: vless
+    server: "213.176.17.26"
+    port: 80
+    uuid: "2cbf569e-c8f6-4ffb-bf17-495c8d7f1ea2"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-04 | 113ms | trojan"
+    type: trojan
+    server: "66.163.112.142"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    servername: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-05 | 194ms | vless"
+    type: vless
+    server: "45.144.234.157"
+    port: 14430
+    uuid: "59b0d30e-9b29-4fda-a35c-b2901ec32db7"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+  - name: "🇫🇮 FI-06 | 205ms | vless"
+    type: vless
+    server: "45.144.234.157"
+    port: 14430
+    uuid: "59b0d30e-9b29-4fda-a35c-b2901ec32db7"
+    tls: false
+    udp: true
+    sni: "45.144.234.157"
+    servername: "45.144.234.157"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "45.144.234.157"
+  - name: "🇫🇮 FI-07 | 214ms | vless"
+    type: vless
+    server: "46.62.152.237"
+    port: 8009
+    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    tls: true
+    udp: true
+    sni: "hy.cksurge.ir"
+    servername: "hy.cksurge.ir"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-08 | 220ms | vless"
+    type: vless
+    server: "mail1.besttotaldns.com"
+    port: 443
+    uuid: "da14e323-6af7-406f-a5c2-1eb7975ada8b"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "mail1.besttotaldns.com"
+    servername: "mail1.besttotaldns.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-09 | 310ms | vless"
+    type: vless
+    server: "static.0.77.238.62.clients.your-server.de"
+    port: 443
+    uuid: "2af227a8-599b-4155-b3e4-be91777aa7fa"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.182.212.109.65.clients.your-server.de"
+    servername: "static.182.212.109.65.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-10 | 314ms | vless"
+    type: vless
+    server: "static.237.152.62.46.clients.your-server.de"
+    port: 8009
+    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    tls: true
+    udp: true
+    sni: "hy.cksurge.ir"
+    servername: "hy.cksurge.ir"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-11 | 340ms | vless"
+    type: vless
+    server: "static.193.221.75.5.clients.your-server.de"
+    port: 443
+    uuid: "350d12ed-5c39-4bff-b797-58291562c017"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.156.184.109.65.clients.your-server.de"
+    servername: "static.156.184.109.65.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-12 | 485ms | vless"
+    type: vless
+    server: "89.167.2.185"
+    port: 993
+    uuid: "17ead557-8407-42ae-b9a1-f11a869f99c6"
+    tls: true
+    udp: true
+    sni: "ifi1.modemjibi.com"
+    servername: "ifi1.modemjibi.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "ifi1.modemjibi.com"
+  - name: "🇫🇮 FI-13 | 499ms | vless"
+    type: vless
+    server: "ifi1.modemjibi.com"
+    port: 993
+    uuid: "17ead557-8407-42ae-b9a1-f11a869f99c6"
+    tls: true
+    udp: true
+    sni: "ifi1.modemjibi.com"
+    servername: "ifi1.modemjibi.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "ifi1.modemjibi.com"
+  - name: "🇫🇮 FI-14 | 670ms | vless"
+    type: vless
+    server: "c.mhzedir.qzz.io"
+    port: 8081
+    uuid: "13001c5c-c691-4d64-a8ff-83084ff82d3c"
+    tls: true
+    udp: true
+    sni: "ang-el.ir"
+    servername: "ang-el.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "ang-el.ir"
+  - name: "🇫🇮 FI-15 | 1248ms | vless"
+    type: vless
+    server: "213.176.92.168"
+    port: 14430
+    uuid: "ba52cc43-700d-4040-9444-29214c98e6e0"
+    tls: false
+    udp: true
+    sni: "213.176.92.168"
+    servername: "213.176.92.168"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "213.176.92.168"

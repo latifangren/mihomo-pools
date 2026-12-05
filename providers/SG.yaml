@@ -1,0 +1,148 @@
+# Mihomo Proxy Provider - SG
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 10
+
+proxies:
+  - name: "🇸🇬 SG-01 | 61ms | vless"
+    type: vless
+    server: "104.16.10.2"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-02 | 61ms | vless"
+    type: vless
+    server: "104.21.70.228"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-03 | 88ms | vless"
+    type: vless
+    server: "104.16.10.198"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-04 | 146ms | vless"
+    type: vless
+    server: "www.gov.se"
+    port: 8080
+    uuid: "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf"
+    tls: false
+    udp: true
+    sni: "www.gov.se"
+    servername: "www.gov.se"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
+  - name: "🇸🇬 SG-05 | 230ms | vless"
+    type: vless
+    server: "178.94.25.73"
+    port: 10443
+    uuid: "2dacc738-5720-4824-b8bc-e3db57596ba7"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-06 | 293ms | vless"
+    type: vless
+    server: "104.168.132.109"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-07 | 469ms | vless"
+    type: vless
+    server: "api.yppp.net"
+    port: 443
+    uuid: "bf9cb7b9-48d8-480a-b391-17b324565b53"
+    tls: true
+    udp: true
+    sni: "api.yppp.net"
+    servername: "api.yppp.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/css"
+      headers:
+        Host: "d1w.ircloud.space"
+  - name: "🇸🇬 SG-08 | 563ms | vless"
+    type: vless
+    server: "www.wjzhx.com"
+    port: 443
+    uuid: "bf9cb7b9-48d8-480a-b391-17b324565b53"
+    tls: true
+    udp: true
+    sni: "www.wjzhx.com"
+    servername: "www.wjzhx.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/css"
+      headers:
+        Host: "d1w.ircloud.space"
+  - name: "🇸🇬 SG-09 | 571ms | vless"
+    type: vless
+    server: "188.114.99.137"
+    port: 80
+    uuid: "018a0a24-2004-4a65-9a84-45b90773ba2a"
+    tls: false
+    udp: true
+    sni: "sg2.encryzon.com"
+    servername: "sg2.encryzon.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "sg2.encryzon.com"
+  - name: "🇸🇬 SG-10 | 2398ms | vless"
+    type: vless
+    server: "170.114.52.2"
+    port: 443
+    uuid: "b19c62cc-f2c2-4895-aee1-978a0f58f8c8"
+    tls: true
+    udp: true
+    sni: "matrix.phonicsindia.mobi"
+    servername: "matrix.phonicsindia.mobi"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "matrix.phonicsindia.mobi"

@@ -1,0 +1,22 @@
+# Mihomo Proxy Provider - NZ
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇳🇿 NZ-01 | 70ms | vless"
+    type: vless
+    server: "202.37.33.80"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    udp: true
+    sni: "freeceshi6.frii.site"
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freeceshi6.frii.site"

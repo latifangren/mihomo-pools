@@ -1,0 +1,167 @@
+# Mihomo Proxy Provider - RU
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 13
+
+proxies:
+  - name: "🇷🇺 RU-01 | 126ms | vless"
+    type: vless
+    server: "176.114.95.249"
+    port: 443
+    uuid: "9a591702-24c7-4abf-9f14-ac59438a64e6"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇷🇺 RU-02 | 183ms | vless"
+    type: vless
+    server: "196.240.125.245"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b09ce88.vmagnum.win"
+    servername: "api-v1-6b09ce88.vmagnum.win"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇷🇺 RU-03 | 183ms | vless"
+    type: vless
+    server: "196.240.125.18"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b0eb825.vmagnum.win"
+    servername: "api-v1-6b0eb825.vmagnum.win"
+    client-fingerprint: "firefox"
+  - name: "🇷🇺 RU-04 | 183ms | vless"
+    type: vless
+    server: "196.240.125.19"
+    port: 8443
+    uuid: "0155684b-86be-47cd-a90a-74d8d04b2eb8"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b0f7c62.vmagnum.win"
+    servername: "api-v1-6b0f7c62.vmagnum.win"
+    client-fingerprint: "chrome"
+  - name: "🇷🇺 RU-05 | 183ms | vless"
+    type: vless
+    server: "196.240.125.227"
+    port: 8443
+    uuid: "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b10251e.vmagnum.win"
+    servername: "api-v1-6b10251e.vmagnum.win"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+  - name: "🇷🇺 RU-06 | 184ms | vless"
+    type: vless
+    server: "196.240.125.226"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b0f0c5e.vmagnum.win"
+    servername: "api-v1-6b0f0c5e.vmagnum.win"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇷🇺 RU-07 | 184ms | vless"
+    type: vless
+    server: "196.240.125.14"
+    port: 8443
+    uuid: "d681bcb3-19d0-42f1-abd2-e5fbbffe5839"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b0d4a53.vmagnum.win"
+    servername: "api-v1-6b0d4a53.vmagnum.win"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇷🇺 RU-08 | 185ms | vless"
+    type: vless
+    server: "196.240.125.14"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b09ce88.vmagnum.win"
+    servername: "api-v1-6b09ce88.vmagnum.win"
+    client-fingerprint: "chrome"
+  - name: "🇷🇺 RU-09 | 215ms | vless"
+    type: vless
+    server: "nl.alpheratzz.org"
+    port: 8443
+    uuid: "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b10251e.vmagnum.win"
+    servername: "api-v1-6b10251e.vmagnum.win"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇷🇺 RU-10 | 215ms | vless"
+    type: vless
+    server: "nl.alpheratzz.org"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b09ce88.vmagnum.win"
+    servername: "api-v1-6b09ce88.vmagnum.win"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇷🇺 RU-11 | 511ms | vless"
+    type: vless
+    server: "leviko-ru0432.shopingggg.ir"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-v1-6b0f0c5e.vmagnum.win"
+    servername: "api-v1-6b0f0c5e.vmagnum.win"
+    client-fingerprint: "chrome"
+  - name: "🇷🇺 RU-12 | 536ms | vless"
+    type: vless
+    server: "5.23.53.44"
+    port: 443
+    uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
+    tls: true
+    udp: true
+    sni: "baza221.wba-pn.ru"
+    servername: "baza221.wba-pn.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "baza221.wba-pn.ru"
+  - name: "🇷🇺 RU-13 | 729ms | vless"
+    type: vless
+    server: "baza221.wba-pn.ru"
+    port: 443
+    uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
+    tls: true
+    udp: true
+    sni: "baza221.wba-pn.ru"
+    servername: "baza221.wba-pn.ru"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "baza221.wba-pn.ru"

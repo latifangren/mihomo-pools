@@ -1,0 +1,15 @@
+# Mihomo Proxy Provider - CH
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇨🇭 CH-01 | 222ms | trojan"
+    type: trojan
+    server: "208.69.78.158"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "api.yourultimateprofessionalcareerhub.com"
+    servername: "api.yourultimateprofessionalcareerhub.com"
+    client-fingerprint: "chrome"

@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - BR
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇧🇷 BR-01 | 854ms | vless"
+    type: vless
+    server: "108.158.198.2"
+    port: 443
+    uuid: "7a42d986-f0b8-46e7-82cf-9516e168a613"
+    tls: true
+    udp: true
+    sni: "dkfsoyk9ju2as.cloudfront.net"
+    servername: "dkfsoyk9ju2as.cloudfront.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "dkfsoyk9ju2as.cloudfront.net"

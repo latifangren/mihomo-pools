@@ -1,0 +1,88 @@
+# Mihomo Proxy Provider - EE
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 7
+
+proxies:
+  - name: "🇪🇪 EE-01 | 237ms | vless"
+    type: vless
+    server: "196.198.111.179"
+    port: 8443
+    uuid: "0173d52e-8e1b-4681-831e-11529677b72f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-6b04608f.adhil.uk"
+    servername: "api-6b04608f.adhil.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-02 | 241ms | vless"
+    type: vless
+    server: "196.198.111.173"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "usr-6b09ce88-api-v3.alcors.net"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-03 | 241ms | vless"
+    type: vless
+    server: "165.231.157.126"
+    port: 8443
+    uuid: "0173d52e-8e1b-4681-831e-11529677b72f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-6b04608f.adhil.uk"
+    servername: "api-6b04608f.adhil.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-04 | 249ms | vless"
+    type: vless
+    server: "196.198.111.190"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "usr-6b09ce88-api-v3.alcors.net"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-05 | 249ms | vless"
+    type: vless
+    server: "165.231.193.54"
+    port: 8443
+    uuid: "0173d52e-8e1b-4681-831e-11529677b72f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-6b04608f.adhil.uk"
+    servername: "api-6b04608f.adhil.uk"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇪🇪 EE-06 | 287ms | vless"
+    type: vless
+    server: "one.alpheratzz.org"
+    port: 8443
+    uuid: "0173d52e-8e1b-4681-831e-11529677b72f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-6b04608f.adhil.uk"
+    servername: "api-6b04608f.adhil.uk"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇪🇪 EE-07 | 296ms | vless"
+    type: vless
+    server: "one.alpheratzz.org"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "usr-6b09ce88-api-v3.alcors.net"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"

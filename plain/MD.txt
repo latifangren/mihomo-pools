@@ -1,0 +1,2 @@
+vless://5f7d0b15-9e2d-4e55-843c-b768239f5749@143.246.200.104:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi3.yndx-game.com#@VPsave
+vless://3a755b13-711a-4cca-9892-4f78e2fd9be3@fi3.yndx-game.com:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=fi3.yndx-game.com#@meliproxyy

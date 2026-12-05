@@ -1,0 +1,139 @@
+# Mihomo Proxy Provider - PL
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 11
+
+proxies:
+  - name: "🇵🇱 PL-01 | 69ms | vless"
+    type: vless
+    server: "104.26.14.85"
+    port: 8443
+    uuid: "f798a2c4-c51b-409d-b349-ca8455b36796"
+    tls: true
+    udp: true
+    sni: "chopin.adaspoloandco.com"
+    servername: "chopin.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "chopin.adaspoloandco.com"
+  - name: "🇵🇱 PL-02 | 239ms | vless"
+    type: vless
+    server: "87.239.135.46"
+    port: 443
+    uuid: "31d62843-5a20-4a27-8555-914f643f7773"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "pl2.xt-game.top"
+    servername: "pl2.xt-game.top"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇵🇱 PL-03 | 240ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "c8e2d425-0c38-4271-bf41-1d77566ebaa9"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-04 | 242ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "d79a9ed8-e7d1-4650-9420-ad87a5714360"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-05 | 246ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "c365a38d-be89-4962-81c4-facfaadfa034"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-06 | 247ms | vless"
+    type: vless
+    server: "45.194.66.177"
+    port: 443
+    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "31tawwo0.virtual-network.lol"
+    servername: "31tawwo0.virtual-network.lol"
+    client-fingerprint: "firefox"
+  - name: "🇵🇱 PL-07 | 247ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "8419bd29-8bd4-4a38-a739-d5d7adeb5c3c"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-08 | 248ms | vless"
+    type: vless
+    server: "103.246.248.3"
+    port: 443
+    uuid: "2268adb8-613b-42ec-85d4-abc53051517b"
+    tls: true
+    udp: true
+    sni: "pl.slopworks.co.uk"
+    servername: "pl.slopworks.co.uk"
+    client-fingerprint: "firefox"
+  - name: "🇵🇱 PL-09 | 323ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "42d1908d-4f71-432c-a5c6-8642c4ce32b1"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-10 | 426ms | vless"
+    type: vless
+    server: "r52eed005a3085a38.valzema.ir"
+    port: 2096
+    uuid: "ffc679d5-0e8a-4acd-ae5c-e87217be7951"
+    tls: true
+    udp: true
+    sni: "r9b98f8977dfbeb5.valzema.ir"
+    servername: "r9b98f8977dfbeb5.valzema.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+  - name: "🇵🇱 PL-11 | 470ms | trojan"
+    type: trojan
+    server: "78.17.171.140"
+    port: 2053
+    password: "t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX"
+    tls: true
+    udp: true
+    sni: "ra-p1.victorycloud.ru"
+    servername: "ra-p1.victorycloud.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/2fc2ec03a65d451dffa4592d68c43a29"
+      headers:
+        Host: "ra-p1.victorycloud.ru"

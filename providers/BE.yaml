@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - BE
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇧🇪 BE-01 | 422ms | vless"
+    type: vless
+    server: "144.31.174.2"
+    port: 2083
+    uuid: "7933fe1d-c948-4bd5-87b7-b4ba530cf3c4"
+    tls: true
+    udp: true
+    sni: "onecloudstream.com"
+    servername: "onecloudstream.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless-ws"
+      headers:
+        Host: "onecloudstream.com"

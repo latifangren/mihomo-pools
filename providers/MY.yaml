@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - MY
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇲🇾 MY-01 | 481ms | vless"
+    type: vless
+    server: "platform128.golnamakcert.top"
+    port: 80
+    uuid: "e13cf851-b4fd-413b-8d49-146e6eb8e5d4"
+    tls: false
+    udp: true
+    sni: "platform128.halalkhor.info"
+    servername: "platform128.halalkhor.info"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/platform128"
+      headers:
+        Host: "platform128.halalkhor.info"

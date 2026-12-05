@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - CZ
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇨🇿 CZ-01 | 359ms | vless"
+    type: vless
+    server: "153.76.190.31"
+    port: 2083
+    uuid: "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd"
+    tls: true
+    udp: true
+    sni: "speedtestmark.com"
+    servername: "speedtestmark.com"
+    client-fingerprint: "ios"
+    network: ws
+    ws-opts:
+      path: "/vless-ws"
+      headers:
+        Host: "speedtestmark.com"

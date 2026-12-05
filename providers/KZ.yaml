@@ -1,0 +1,41 @@
+# Mihomo Proxy Provider - KZ
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇰🇿 KZ-01 | 240ms | vless"
+    type: vless
+    server: "196.198.111.212"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "edge"
+  - name: "🇰🇿 KZ-02 | 243ms | vless"
+    type: vless
+    server: "196.198.111.229"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "edge"
+  - name: "🇰🇿 KZ-03 | 355ms | vless"
+    type: vless
+    server: "176.100.42.57"
+    port: 443
+    uuid: "9d05a16d-d605-4302-8579-0caee1501f3f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "mosaic.keldari.online"
+    servername: "mosaic.keldari.online"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"

@@ -1,0 +1,245 @@
+# Mihomo Proxy Provider - SE
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 16
+
+proxies:
+  - name: "🇸🇪 SE-01 | 6ms | vless"
+    type: vless
+    server: "185.146.173.58"
+    port: 8080
+    uuid: "13fdda6f-f5c9-499a-826c-d99bfacdcc23"
+    tls: false
+    udp: true
+    sni: "Kanal-polproxy.Vipnufilter.Online."
+    servername: "Kanal-polproxy.Vipnufilter.Online."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048"
+      headers:
+        Host: "Kanal-polproxy.Vipnufilter.Online."
+  - name: "🇸🇪 SE-02 | 7ms | vless"
+    type: vless
+    server: "185.146.173.20"
+    port: 80
+    uuid: "a1acd85e-857f-4b89-9a5f-4ad83a35ef86"
+    tls: false
+    udp: true
+    sni: "AERo.SHoKR.DE"
+    servername: "AERo.SHoKR.DE"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "AERo.SHoKR.DE"
+  - name: "🇸🇪 SE-03 | 7ms | vless"
+    type: vless
+    server: "185.146.173.24"
+    port: 8880
+    uuid: "53ed61cd-8be2-46eb-b7c2-850a732ed849"
+    tls: false
+    udp: true
+    sni: "Daily-ConfigsV2rayGmSix6.6.6.6.ir.Com.Site.xn--fhq0la447aac5504dea701axr1g.vigilantecollection.com."
+    servername: "Daily-ConfigsV2rayGmSix6.6.6.6.ir.Com.Site.xn--fhq0la447aac5504dea701axr1g.vigilantecollection.com."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Tel:@Daily_ConfigsTel:@Daily_ConfigsTel:@Daily_ConfigsTel:@Daily_ConfigsTel:@Daily_Configs"
+      headers:
+        Host: "Daily-ConfigsV2rayGmSix6.6.6.6.ir.Com.Site.xn--fhq0la447aac5504dea701axr1g.vigilantecollection.com."
+  - name: "🇸🇪 SE-04 | 8ms | vless"
+    type: vless
+    server: "185.146.173.58"
+    port: 8080
+    uuid: "fbc325f6-1d61-4c1e-8752-9e12b5463f82"
+    tls: false
+    udp: true
+    sni: "Kanal-polproxy.Vipnufilter.Online."
+    servername: "Kanal-polproxy.Vipnufilter.Online."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048"
+      headers:
+        Host: "Kanal-polproxy.Vipnufilter.Online."
+  - name: "🇸🇪 SE-05 | 8ms | vless"
+    type: vless
+    server: "185.146.173.185"
+    port: 2095
+    uuid: "5c7d90fe-f7d5-40bf-bfca-7726d5e44786"
+    tls: false
+    udp: true
+    sni: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+    servername: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+  - name: "🇸🇪 SE-06 | 8ms | vless"
+    type: vless
+    server: "185.146.173.58"
+    port: 8080
+    uuid: "d9c4d8a1-f6a6-4cb8-b0b5-31d218ec3bce"
+    tls: false
+    udp: true
+    sni: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+    servername: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048"
+      headers:
+        Host: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+  - name: "🇸🇪 SE-07 | 8ms | vless"
+    type: vless
+    server: "185.146.173.58"
+    port: 8080
+    uuid: "2ec63644-7818-403a-acea-851c5b905a96"
+    tls: false
+    udp: true
+    sni: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+    servername: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048"
+      headers:
+        Host: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+  - name: "🇸🇪 SE-08 | 8ms | vless"
+    type: vless
+    server: "185.146.173.58"
+    port: 8080
+    uuid: "89f86124-a711-4751-9363-4083834dabf5"
+    tls: false
+    udp: true
+    sni: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+    servername: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048"
+      headers:
+        Host: "15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online."
+  - name: "🇸🇪 SE-09 | 8ms | vless"
+    type: vless
+    server: "185.146.173.185"
+    port: 2095
+    uuid: "f69052a7-2ed3-4196-87f0-4cf90a35ab79"
+    tls: false
+    udp: true
+    sni: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+    servername: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+  - name: "🇸🇪 SE-10 | 8ms | vless"
+    type: vless
+    server: "185.146.173.200"
+    port: 8880
+    uuid: "f8d2a4a1-5ccb-49dc-a1fb-36904313c2e4"
+    tls: false
+    udp: true
+    sni: "www.speedtest.net.B.lightning-6.LiVE."
+    servername: "www.speedtest.net.B.lightning-6.LiVE."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed"
+      headers:
+        Host: "www.speedtest.net.B.lightning-6.LiVE."
+  - name: "🇸🇪 SE-11 | 9ms | vless"
+    type: vless
+    server: "185.146.173.185"
+    port: 2095
+    uuid: "db5a8d71-b3f3-4e5c-a2a9-e7f78c9d141c"
+    tls: false
+    udp: true
+    sni: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+    servername: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com."
+  - name: "🇸🇪 SE-12 | 9ms | vless"
+    type: vless
+    server: "185.146.173.20"
+    port: 80
+    uuid: "afad5d99-a4a7-47ae-c999-157a1c01e4a7"
+    tls: false
+    udp: true
+    sni: "PhILoSOphy.oppEnuP.cOm"
+    servername: "PhILoSOphy.oppEnuP.cOm"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/cart"
+      headers:
+        Host: "PhILoSOphy.oppEnuP.cOm"
+  - name: "🇸🇪 SE-13 | 11ms | vless"
+    type: vless
+    server: "185.146.173.37"
+    port: 8080
+    uuid: "4cac189c-5611-4cfa-9946-bf1b2b3d152c"
+    tls: false
+    udp: true
+    sni: "xn--047h.iman-v2ray.sbs."
+    servername: "xn--047h.iman-v2ray.sbs."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xn--047h.iman-v2ray.sbs."
+  - name: "🇸🇪 SE-14 | 21ms | vless"
+    type: vless
+    server: "185.146.173.58"
+    port: 8080
+    uuid: "726c7800-a083-4b83-b9cf-9a9872ea1fcb"
+    tls: false
+    udp: true
+    sni: "Kanal-polproxy.Vipnufilter.Online."
+    servername: "Kanal-polproxy.Vipnufilter.Online."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048"
+      headers:
+        Host: "Kanal-polproxy.Vipnufilter.Online."
+  - name: "🇸🇪 SE-15 | 401ms | vless"
+    type: vless
+    server: "144.31.174.2"
+    port: 2083
+    uuid: "e0416caa-dc0b-4a92-adc2-7bf8ad2e6ee9"
+    tls: true
+    udp: true
+    sni: "onecloudstream.com"
+    servername: "onecloudstream.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless-ws"
+      headers:
+        Host: "onecloudstream.com"
+  - name: "🇸🇪 SE-16 | 1659ms | vless"
+    type: vless
+    server: "5.178.109.174"
+    port: 14430
+    uuid: "80de563a-cac8-40ea-8cb0-4cb082dd92f9"
+    tls: false
+    udp: true
+    sni: "5.178.109.174"
+    servername: "5.178.109.174"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "5.178.109.174"

@@ -1,0 +1,240 @@
+# Mihomo Proxy Provider - TR
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 18
+
+proxies:
+  - name: "🇹🇷 TR-01 | 76ms | vless"
+    type: vless
+    server: "109.176.229.61"
+    port: 62433
+    uuid: "918107a6-0f85-4081-b059-9a6cf87fae41"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-02 | 77ms | vless"
+    type: vless
+    server: "109.176.229.61"
+    port: 62433
+    uuid: "81fca083-427c-4832-b8c8-b6186ce544ee"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-03 | 140ms | vless"
+    type: vless
+    server: "188.132.174.237"
+    port: 55164
+    uuid: "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-04 | 142ms | trojan"
+    type: trojan
+    server: "167.88.61.20"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "api.browseseniorrolesandenhanceyourcareertoday.com"
+    servername: "api.browseseniorrolesandenhanceyourcareertoday.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-05 | 142ms | vless"
+    type: vless
+    server: "188.132.174.14"
+    port: 24
+    uuid: "7d5cdbb1-9632-483a-9b50-27932cfa9390"
+    tls: false
+    udp: true
+    sni: "play.google.com"
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-06 | 263ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "4d802e8f-62c5-41b4-a603-1aebb41836d5"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-07 | 267ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "0bb6a793-df1d-4806-7e3c-2905b95987f5"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-08 | 268ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "8afd464f-223d-4672-990b-1c6a2b174563"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-09 | 269ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "4c4420ee-e40f-4b43-de08-1676c5657fc4"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-10 | 271ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "dfc17e24-81aa-4cfa-193f-a8963fc6446f"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-11 | 274ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "38cef8ec-d6ae-4396-115d-92cfc360d20e"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-12 | 278ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "1dfbb8dd-83f1-451a-bb0a-a8a30adf6e28"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-13 | 278ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "a56e179d-7958-4551-7a99-20f042905cd1"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-14 | 281ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "d2bc3b0c-e99f-49f0-b7a7-14a2218a3432"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-15 | 292ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "33f0e8a3-89f7-422e-25ff-60fc6984c762"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-16 | 318ms | vless"
+    type: vless
+    server: "212.115.103.143"
+    port: 443
+    uuid: "81fca083-427c-4832-b8c8-b6186ce544ee"
+    tls: true
+    udp: true
+    sni: "red.sorixset.ir"
+    servername: "red.sorixset.ir"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇹🇷 TR-17 | 519ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "00dcc4a1-65c3-4ffa-d386-1a014e2bc19e"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-18 | 551ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "899c9b08-fc3b-42af-a83f-41c75eb5b58b"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"

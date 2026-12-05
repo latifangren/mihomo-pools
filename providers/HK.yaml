@@ -1,0 +1,16 @@
+# Mihomo Proxy Provider - HK
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇭🇰 HK-01 | 412ms | vless"
+    type: vless
+    server: "156.245.236.104"
+    port: 59317
+    uuid: "adac6223-170c-4f1c-8f52-88e5b4020673"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/adac6223"

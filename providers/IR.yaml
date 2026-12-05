@@ -1,0 +1,260 @@
+# Mihomo Proxy Provider - IR
+# Updated: 2026-12-05 15:04:43 UTC
+# Total Proxies: 21
+
+proxies:
+  - name: "🇮🇷 IR-01 | 11ms | vless"
+    type: vless
+    server: "188.114.99.160"
+    port: 8443
+    uuid: "5acc4610-f2d7-44c9-bbe6-c0ee6a058aac"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇮🇷 IR-02 | 57ms | vless"
+    type: vless
+    server: "185.143.233.235"
+    port: 80
+    uuid: "22109ab6-bfdd-4062-ae1c-054c74353e39"
+    tls: false
+    udp: true
+    sni: "vixon.portab.org"
+    servername: "vixon.portab.org"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-03 | 94ms | vless"
+    type: vless
+    server: "195.216.168.74"
+    port: 8080
+    uuid: "2e0d103e-b600-4203-a585-4fb8f1357b46"
+    tls: false
+    udp: true
+    sni: "digikala.com"
+    servername: "digikala.com"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-04 | 108ms | vless"
+    type: vless
+    server: "195.216.168.74"
+    port: 8080
+    uuid: "cff1bac1-3e67-41e8-9c0b-5f866233d589"
+    tls: false
+    udp: true
+    sni: "digikala.com"
+    servername: "digikala.com"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-05 | 114ms | vless"
+    type: vless
+    server: "185.143.234.235"
+    port: 80
+    uuid: "b8799fac-622a-4142-aab2-2aa862ad35f2"
+    tls: false
+    udp: true
+    sni: "vixon.portab.org"
+    servername: "vixon.portab.org"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vixon.portab.org"
+  - name: "🇮🇷 IR-06 | 202ms | vless"
+    type: vless
+    server: "194.60.228.97"
+    port: 443
+    uuid: "667016ca-f02e-4b5f-bfc3-3d8ed81e9bec"
+    tls: true
+    udp: true
+    sni: "base.hosamobenl.co.uk"
+    servername: "base.hosamobenl.co.uk"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-07 | 344ms | vless"
+    type: vless
+    server: "doccity.ir"
+    port: 443
+    uuid: "574b437b-f673-4eaf-bffc-9d5caa072944"
+    flow: "xtls-rprx-vision"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-08 | 356ms | vless"
+    type: vless
+    server: "1.glitchout.ir"
+    port: 443
+    uuid: "2e409cdc-d0c9-4fc0-b285-9371034b8002"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-09 | 425ms | vless"
+    type: vless
+    server: "nl1.melkban24.ir"
+    port: 3102
+    uuid: "6bf83eb4-6e1a-49e7-b966-30de57239621"
+    flow: "xtls-rprx-vision"
+    tls: false
+    udp: true
+    sni: "Copy_Shode_az_Chanel0111Net"
+    servername: "Copy_Shode_az_Chanel0111Net"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-10 | 439ms | vless"
+    type: vless
+    server: "inexall.cloudvipgamefall.ir"
+    port: 8080
+    uuid: "01f93877-3307-4e73-ba4c-592d4489a9ea"
+    tls: true
+    udp: true
+    sni: "newnexip1.nexvpnfun.com"
+    servername: "newnexip1.nexvpnfun.com"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-11 | 441ms | vless"
+    type: vless
+    server: "inexall.cloudvipgamefall.ir"
+    port: 8080
+    uuid: "9bb76a75-7ba1-4687-810e-b4dafa9948d7"
+    tls: true
+    udp: true
+    sni: "newnexip1.nexvpnfun.com"
+    servername: "newnexip1.nexvpnfun.com"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-12 | 442ms | vless"
+    type: vless
+    server: "94.184.37.243"
+    port: 18403
+    uuid: "508fb976-ba25-4ca0-8f10-2ec4a1131faa"
+    tls: true
+    udp: true
+    sni: "access.dastanacloud.ir"
+    servername: "access.dastanacloud.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+  - name: "🇮🇷 IR-13 | 480ms | vless"
+    type: vless
+    server: "ns2.irts.lol"
+    port: 443
+    uuid: "ff1906a5-a446-44e4-8e72-4e2d61775fa0"
+    tls: true
+    udp: true
+    sni: "ns2.irts.lol"
+    servername: "ns2.irts.lol"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-14 | 511ms | vless"
+    type: vless
+    server: "araq.pedianic.ir"
+    port: 659
+    uuid: "c2d7a1c7-6cc4-4fc9-9cb9-a425511f6dcb"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-15 | 691ms | vless"
+    type: vless
+    server: "abr.superip.ir"
+    port: 2052
+    uuid: "061da3a1-0b8a-4abe-a739-8b33ae5519c4"
+    tls: false
+    udp: true
+    sni: "library.phill-up.ir"
+    servername: "library.phill-up.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/API/superip"
+      headers:
+        Host: "library.phill-up.ir"
+  - name: "🇮🇷 IR-16 | 696ms | vless"
+    type: vless
+    server: "edge.n3webhosting.com"
+    port: 2095
+    uuid: "1e9b1211-9746-414d-894e-96be5e8d4537"
+    tls: true
+    udp: true
+    sni: "edge.n3webhosting.com"
+    servername: "edge.n3webhosting.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/de"
+      headers:
+        Host: "edge.n3webhosting.com"
+  - name: "🇮🇷 IR-17 | 699ms | vless"
+    type: vless
+    server: "dl3.smarthumans.ir"
+    port: 2086
+    uuid: "f673a8c6-e00c-49ed-af59-82c01a264d88"
+    tls: false
+    udp: true
+    sni: "dl3.smarthumans.ir"
+    servername: "dl3.smarthumans.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/sgdgshg"
+      headers:
+        Host: "dl3.smarthumans.ir"
+  - name: "🇮🇷 IR-18 | 701ms | vless"
+    type: vless
+    server: "inexall.cloudvipgamefall.ir"
+    port: 8080
+    uuid: "2f5b111e-a2e9-412e-b882-01765aaf6a6d"
+    tls: true
+    udp: true
+    sni: "newnexip1.nexvpnfun.com"
+    servername: "newnexip1.nexvpnfun.com"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-19 | 737ms | vless"
+    type: vless
+    server: "edge.n3webhosting.com"
+    port: 2098
+    uuid: "1e9b1211-9746-414d-894e-96be5e8d4537"
+    tls: true
+    udp: true
+    sni: "edge.n3webhosting.com"
+    servername: "edge.n3webhosting.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/api"
+      headers:
+        Host: "edge.n3webhosting.com"
+  - name: "🇮🇷 IR-20 | 751ms | vless"
+    type: vless
+    server: "edge.n3webhosting.com"
+    port: 443
+    uuid: "1e9b1211-9746-414d-894e-96be5e8d4537"
+    tls: true
+    udp: true
+    sni: "edge.n3webhosting.com"
+    servername: "edge.n3webhosting.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/api"
+      headers:
+        Host: "edge.n3webhosting.com"
+  - name: "🇮🇷 IR-21 | 774ms | vless"
+    type: vless
+    server: "185.143.233.5"
+    port: 80
+    uuid: "38dd06a1-e1cb-492b-bb87-218ce05d0d67"
+    tls: false
+    udp: true
+    sni: "fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir"
+    servername: "fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fox-a9e04bb07a-test.apps.ir-central1.arvancaas.ir"
