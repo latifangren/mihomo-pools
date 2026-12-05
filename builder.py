@@ -31,22 +31,6 @@ SOURCES = [
     "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt",
     "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix",
     "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt",
-    # Added 2026-12-06 from mermeroo/V2RAY-CLASH-SUB64-Subscription.Links
-    # ("SUB LINKS"). Verified live with builder's own fetch+parse on
-    # 2026-12-06; counts are valid vless/trojan parses after builder
-    # filtering (REALITY/grpc/xhttp rejected, vmess/ss ignored):
-    # Leon406 vless: 15,821 | rzhy1 merge: 12,975 | mheidari all: 5,400
-    # | ermaozi v2ray: 131. Combined with the 7 sources above, unique
-    # valid nodes rise from ~1,719 to ~23,129, so the 6-hour probe run
-    # gets materially longer. Excluded as 404 on 2026-12-06:
-    # mermeroo/free-v2ray-collector (mix/vless), MrMohebi row-url
-    # (all.txt/actives.txt), gtang8 SubCrawler all, Epodonios
-    # All_Configs_Sub.txt, snakem982 v2ray.txt, Leon406 sub/share/all.
-    # Skipped as near-zero yield: Barabama merged (24), Mahdi0024 (3).
-    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless",
-    "https://raw.githubusercontent.com/rzhy1/11/master/sub/sub_merge_base64.txt",
-    "https://raw.githubusercontent.com/mheidari98/.proxy/main/all",
-    "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
 ]
 
 FLAG_MAP = {
