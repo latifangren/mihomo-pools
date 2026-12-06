@@ -1,0 +1,218 @@
+# Mihomo Proxy Provider - FR
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 17
+
+proxies:
+  - name: "🇫🇷 FR-01 | 24ms | vless"
+    type: vless
+    server: "104.27.66.214"
+    port: 8443
+    uuid: "be5851ff-9af5-45ea-b874-a0a035714114"
+    tls: true
+    udp: true
+    sni: "ratatouille.adaspoloandco.com"
+    servername: "ratatouille.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/admin.php"
+      headers:
+        Host: "ratatouille.adaspoloandco.com"
+  - name: "🇫🇷 FR-02 | 85ms | vless"
+    type: vless
+    server: "162.159.253.41"
+    port: 8443
+    uuid: "a47c49ec-6eaa-44ce-9108-8427426a1123"
+    tls: true
+    udp: true
+    sni: "ratatouille.adaspoloandco.com"
+    servername: "ratatouille.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/admin.php"
+      headers:
+        Host: "ratatouille.adaspoloandco.com"
+  - name: "🇫🇷 FR-03 | 143ms | vless"
+    type: vless
+    server: "13.39.140.194"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-04 | 144ms | vless"
+    type: vless
+    server: "45.154.96.24"
+    port: 443
+    uuid: "5f06d628-56ac-49d0-ad60-99f185796a19"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-05 | 145ms | vless"
+    type: vless
+    server: "15.237.147.141"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-06 | 149ms | vless"
+    type: vless
+    server: "45.154.96.24"
+    port: 443
+    uuid: "81fca083-427c-4832-b8c8-b6186ce544ee"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-07 | 158ms | vless"
+    type: vless
+    server: "83.136.209.155"
+    port: 20302
+    uuid: "ae1c12b0-df98-5f76-9adc-bd3380a3dbbd"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-08 | 285ms | vless"
+    type: vless
+    server: "138.124.70.41"
+    port: 14430
+    uuid: "6cc745e3-4eb9-46c8-a4a1-85dee7b87edc"
+    tls: false
+    udp: true
+    sni: "138.124.70.41"
+    servername: "138.124.70.41"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "138.124.70.41"
+  - name: "🇫🇷 FR-09 | 311ms | vless"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    tls: false
+    udp: true
+    sni: "ov-france1.09vpn.com"
+    servername: "ov-france1.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-france1.09vpn.com"
+  - name: "🇫🇷 FR-10 | 317ms | vless"
+    type: vless
+    server: "31.77.227.10"
+    port: 52006
+    uuid: "bc659d88-a1e0-4c65-a49a-7b51b26a7a7f"
+    flow: "xtls-rprx-vision-udp443"
+    tls: true
+    udp: true
+    sni: "fr.setlisting.ru"
+    servername: "fr.setlisting.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇷 FR-11 | 319ms | vless"
+    type: vless
+    server: "88.151.197.87"
+    port: 2025
+    uuid: "1697852e-cd5c-472d-b377-0def0f301d98"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇫🇷 FR-12 | 333ms | vless"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "🇫🇷 FR-13 | 425ms | vless"
+    type: vless
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+  - name: "🇫🇷 FR-14 | 426ms | vless"
+    type: vless
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    tls: false
+    udp: true
+    sni: "13.140.56.100"
+    servername: "13.140.56.100"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "13.140.56.100"
+  - name: "🇫🇷 FR-15 | 456ms | vless"
+    type: vless
+    server: "fr.connfull.org"
+    port: 9443
+    uuid: "19f51967-ca91-4fab-a37b-51c424de801d"
+    tls: true
+    udp: true
+    sni: "fr.connfull.org"
+    servername: "fr.connfull.org"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/stream"
+      headers:
+        Host: "fr.connfull.org"
+  - name: "🇫🇷 FR-16 | 595ms | vless"
+    type: vless
+    server: "199.232.169.135"
+    port: 443
+    uuid: "f408696c-cdbe-49a1-90e9-ab602003315c"
+    tls: true
+    udp: true
+    sni: "speedtest.net"
+    servername: "speedtest.net"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/MinoVpnCh?ed=2048"
+      headers:
+        Host: "googleb.net"
+  - name: "🇫🇷 FR-17 | 752ms | vless"
+    type: vless
+    server: "185.16.110.62"
+    port: 443
+    uuid: "b538377e-c372-414d-bd02-becfed21852f"
+    tls: true
+    udp: true
+    sni: "shazam.wbciran.com"
+    servername: "shazam.wbciran.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/usiHjIz"
+      headers:
+        Host: "shazam.wbciran.com"

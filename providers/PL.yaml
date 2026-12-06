@@ -1,0 +1,143 @@
+# Mihomo Proxy Provider - PL
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 11
+
+proxies:
+  - name: "🇵🇱 PL-01 | 21ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "c365a38d-be89-4962-81c4-facfaadfa034"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-02 | 23ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "d79a9ed8-e7d1-4650-9420-ad87a5714360"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-03 | 25ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "8419bd29-8bd4-4a38-a739-d5d7adeb5c3c"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-04 | 27ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "c8e2d425-0c38-4271-bf41-1d77566ebaa9"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-05 | 76ms | vless"
+    type: vless
+    server: "104.26.14.85"
+    port: 8443
+    uuid: "f798a2c4-c51b-409d-b349-ca8455b36796"
+    tls: true
+    udp: true
+    sni: "chopin.adaspoloandco.com"
+    servername: "chopin.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "chopin.adaspoloandco.com"
+  - name: "🇵🇱 PL-06 | 195ms | vless"
+    type: vless
+    server: "cdn-waw.edgeptr.org"
+    port: 2052
+    uuid: "42d1908d-4f71-432c-a5c6-8642c4ce32b1"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇵🇱 PL-07 | 319ms | vless"
+    type: vless
+    server: "45.194.66.177"
+    port: 443
+    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "31tawwo0.virtual-network.lol"
+    servername: "31tawwo0.virtual-network.lol"
+    client-fingerprint: "chrome"
+  - name: "🇵🇱 PL-08 | 343ms | vless"
+    type: vless
+    server: "103.246.248.3"
+    port: 443
+    uuid: "2268adb8-613b-42ec-85d4-abc53051517b"
+    tls: true
+    udp: true
+    sni: "pl.slopworks.co.uk"
+    servername: "pl.slopworks.co.uk"
+    client-fingerprint: "chrome"
+  - name: "🇵🇱 PL-09 | 379ms | vless"
+    type: vless
+    server: "185.193.30.94"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇵🇱 PL-10 | 668ms | trojan"
+    type: trojan
+    server: "78.17.171.140"
+    port: 2053
+    password: "t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX"
+    tls: true
+    udp: true
+    sni: "ra-p1.victorycloud.ru"
+    servername: "ra-p1.victorycloud.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/2fc2ec03a65d451dffa4592d68c43a29"
+      headers:
+        Host: "ra-p1.victorycloud.ru"
+  - name: "🇵🇱 PL-11 | 861ms | vless"
+    type: vless
+    server: "8.6.112.0"
+    port: 443
+    uuid: "2e52995e-daf9-55cf-8040-117616f60ef5"
+    tls: true
+    udp: true
+    sni: "pl1.v2less.site"
+    servername: "pl1.v2less.site"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "pl1.v2less.site"

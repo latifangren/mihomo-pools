@@ -1,0 +1,39 @@
+# Mihomo Proxy Provider - IT
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇮🇹 IT-01 | 26ms | vless"
+    type: vless
+    server: "104.24.92.11"
+    port: 2087
+    uuid: "71748931-046a-4b26-a61f-81f87950fda5"
+    tls: true
+    udp: true
+    sni: "vpn.parsvisit.org"
+    servername: "vpn.parsvisit.org"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+      - "h3"
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vpn.parsvisit.org"
+  - name: "🇮🇹 IT-02 | 779ms | vless"
+    type: vless
+    server: "188.114.97.1"
+    port: 443
+    uuid: "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311"
+    tls: true
+    udp: true
+    sni: "orc.a56.me"
+    servername: "orc.a56.me"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/cdnws"
+      headers:
+        Host: "orc.a56.me"

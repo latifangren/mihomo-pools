@@ -1,0 +1,94 @@
+# Mihomo Proxy Provider - JP
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 7
+
+proxies:
+  - name: "🇯🇵 JP-01 | 98ms | vless"
+    type: vless
+    server: "168.110.21.56"
+    port: 18461
+    uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇯🇵 JP-02 | 214ms | vless"
+    type: vless
+    server: "129.225.195.40"
+    port: 443
+    uuid: "6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "oracle2.hdgame.top"
+    servername: "oracle2.hdgame.top"
+    client-fingerprint: "firefox"
+  - name: "🇯🇵 JP-03 | 398ms | vless"
+    type: vless
+    server: "104.16.10.72"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 JP-04 | 482ms | vless"
+    type: vless
+    server: "43.170.8.95"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 JP-05 | 783ms | vless"
+    type: vless
+    server: "185.200.66.193"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 JP-06 | 959ms | vless"
+    type: vless
+    server: "62.106.70.68"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 JP-07 | 1425ms | trojan"
+    type: trojan
+    server: "jpk.wentibuxiaobuda.xyz"
+    port: 9443
+    password: "gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs"
+    tls: true
+    udp: true
+    sni: "jpk.wentibuxiaobuda.xyz"
+    servername: "jpk.wentibuxiaobuda.xyz"
+    client-fingerprint: "chrome"

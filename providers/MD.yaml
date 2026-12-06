@@ -1,0 +1,19 @@
+# Mihomo Proxy Provider - MD
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇲🇩 MD-01 | 1302ms | vless"
+    type: vless
+    server: "fi3.yndx-game.com"
+    port: 443
+    uuid: "3a755b13-711a-4cca-9892-4f78e2fd9be3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "fi3.yndx-game.com"
+    servername: "fi3.yndx-game.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"

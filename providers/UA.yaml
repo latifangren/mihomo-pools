@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - UA
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇺🇦 UA-01 | 846ms | vless"
+    type: vless
+    server: "cdn.plumstatic.com"
+    port: 443
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    tls: true
+    udp: true
+    sni: "cdn.plumstatic.com"
+    servername: "cdn.plumstatic.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "cdn.plumstatic.com"

@@ -1,0 +1,37 @@
+# Mihomo Proxy Provider - HK
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇭🇰 HK-01 | 701ms | trojan"
+    type: trojan
+    server: "43651efe.cf.877774.xyz"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    tls: true
+    udp: true
+    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    servername: "hkk-2-8hhh.ccc3cosmo.top"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "🇭🇰 HK-02 | 978ms | trojan"
+    type: trojan
+    server: "206.189.151.133"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    tls: true
+    udp: true
+    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    servername: "hkk-2-8hhh.ccc3cosmo.top"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "hkk-2-8hhh.ccc3cosmo.top"

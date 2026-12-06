@@ -1,0 +1,255 @@
+# Mihomo Proxy Provider - SG
+# Updated: 2026-12-06 15:04:44 UTC
+# Total Proxies: 17
+
+proxies:
+  - name: "🇸🇬 SG-01 | 74ms | vless"
+    type: vless
+    server: "162.159.152.4"
+    port: 443
+    uuid: "f2a73750-3087-48ff-a763-1348c15dce68"
+    tls: true
+    udp: true
+    sni: "rAyAn-007.mAxImA.DpDnS.OrG"
+    servername: "rAyAn-007.mAxImA.DpDnS.OrG"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "rAyAn-007.mAxImA.DpDnS.OrG"
+  - name: "🇸🇬 SG-02 | 74ms | vless"
+    type: vless
+    server: "162.159.152.4"
+    port: 443
+    uuid: "f2a73750-3087-48ff-a763-1348c15dce68"
+    tls: true
+    udp: true
+    sni: "rAyAn-007.mAxImA.DpDnS.OrG"
+    servername: "rAyAn-007.mAxImA.DpDnS.OrG"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "rAyAn-007.mAxImA.DpDnS.OrG"
+  - name: "🇸🇬 SG-03 | 75ms | vless"
+    type: vless
+    server: "104.21.70.228"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-04 | 75ms | vless"
+    type: vless
+    server: "104.16.10.198"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-05 | 76ms | vless"
+    type: vless
+    server: "104.168.132.109"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-06 | 79ms | vless"
+    type: vless
+    server: "104.16.10.2"
+    port: 443
+    uuid: "b8d8a5b0-867f-4491-b4e4-30edc04bb10e"
+    tls: true
+    udp: true
+    sni: "u.srilankangrill.online"
+    servername: "u.srilankangrill.online"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "u.srilankangrill.online"
+  - name: "🇸🇬 SG-07 | 160ms | vless"
+    type: vless
+    server: "178.94.25.73"
+    port: 10443
+    uuid: "2dacc738-5720-4824-b8bc-e3db57596ba7"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-08 | 371ms | vless"
+    type: vless
+    server: "www.gov.se"
+    port: 8080
+    uuid: "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf"
+    tls: false
+    udp: true
+    sni: "www.gov.se"
+    servername: "www.gov.se"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
+  - name: "🇸🇬 SG-09 | 397ms | vless"
+    type: vless
+    server: "172.67.68.157"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇸🇬 SG-10 | 400ms | vless"
+    type: vless
+    server: "188.114.99.0"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇸🇬 SG-11 | 402ms | vless"
+    type: vless
+    server: "104.18.21.69"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇸🇬 SG-12 | 404ms | vless"
+    type: vless
+    server: "104.26.12.31"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇸🇬 SG-13 | 406ms | vless"
+    type: vless
+    server: "104.26.13.31"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇸🇬 SG-14 | 408ms | vless"
+    type: vless
+    server: "104.18.32.47"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    tls: false
+    udp: true
+    sni: "free.nadun.store"
+    servername: "free.nadun.store"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🇸🇬 SG-15 | 755ms | vless"
+    type: vless
+    server: "142.91.101.39"
+    port: 627
+    uuid: "60895c89-44ea-41ec-bbde-f016f95b7635"
+    packet-encoding: "xudp"
+    tls: true
+    udp: true
+    sni: "2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev"
+    servername: "2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev"
+  - name: "🇸🇬 SG-16 | 936ms | vless"
+    type: vless
+    server: "api.yppp.net"
+    port: 443
+    uuid: "bf9cb7b9-48d8-480a-b391-17b324565b53"
+    tls: true
+    udp: true
+    sni: "api.yppp.net"
+    servername: "api.yppp.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/css"
+      headers:
+        Host: "d1w.ircloud.space"
+  - name: "🇸🇬 SG-17 | 1383ms | vless"
+    type: vless
+    server: "www.wjzhx.com"
+    port: 443
+    uuid: "bf9cb7b9-48d8-480a-b391-17b324565b53"
+    tls: true
+    udp: true
+    sni: "www.wjzhx.com"
+    servername: "www.wjzhx.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/css"
+      headers:
+        Host: "d1w.ircloud.space"
