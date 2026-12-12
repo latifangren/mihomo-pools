@@ -1,0 +1,194 @@
+# Mihomo Proxy Provider - GB
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 15
+
+proxies:
+  - name: "🇬🇧 GB-01 | 5ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "953e143f-0c6b-0001-8b49-557259d7acb4"
+    tls: false
+    udp: true
+    sni: "chess.com/"
+    servername: "chess.com/"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-02 | 21ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a50"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-03 | 22ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a54"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-04 | 24ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a00"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-05 | 77ms | vless"
+    type: vless
+    server: "172.67.74.10"
+    port: 443
+    uuid: "d171491a-9995-46ce-8719-f64463ca3a45"
+    tls: true
+    udp: true
+    sni: "sertraline.adaspoloandco.com"
+    servername: "sertraline.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "sertraline.adaspoloandco.com"
+  - name: "🇬🇧 GB-06 | 81ms | vless"
+    type: vless
+    server: "104.26.0.7"
+    port: 443
+    uuid: "d171491a-9995-46ce-8719-f64463ca3a45"
+    tls: true
+    udp: true
+    sni: "sertraline.adaspoloandco.com"
+    servername: "sertraline.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "sertraline.adaspoloandco.com"
+  - name: "🇬🇧 GB-07 | 115ms | vless"
+    type: vless
+    server: "104.18.38.33"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    tls: true
+    udp: true
+    sni: "fs.qicai99.com"
+    servername: "fs.qicai99.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fs.qicai99.com"
+  - name: "🇬🇧 GB-08 | 139ms | vless"
+    type: vless
+    server: "144.126.195.184"
+    port: 443
+    uuid: "e009ee66-9d4f-4e88-b261-f73bc0d77aab"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-09 | 146ms | vless"
+    type: vless
+    server: "13.134.17.45"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-10 | 158ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "0a5df297-511f-411f-91a4-b7c86caec831"
+    tls: true
+    udp: true
+    sni: "1fckussrnb.2eudh6nc7l.workers.dev"
+    servername: "1fckussrnb.2eudh6nc7l.workers.dev"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "1fckussrnb.2eudh6nc7l.workers.dev"
+  - name: "🇬🇧 GB-11 | 167ms | vless"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    tls: false
+    udp: true
+    sni: "57.129.131.200"
+    servername: "57.129.131.200"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-12 | 171ms | vless"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-13 | 313ms | trojan"
+    type: trojan
+    server: "217.217.222.230"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    tls: true
+    udp: true
+    sni: "hk.catxstar.com"
+    servername: "hk.catxstar.com"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-14 | 371ms | vless"
+    type: vless
+    server: "57.129.132.223"
+    port: 80
+    uuid: "dbb78c94-9f87-4d7d-b945-2000b60352fd"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "🇬🇧 GB-15 | 773ms | vless"
+    type: vless
+    server: "bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io"
+    port: 443
+    uuid: "d334f75a-7106-4a46-a905-9ce995f72f67"
+    tls: true
+    udp: true
+    sni: "bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io"
+    servername: "bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/jx-a787yzm60v98v7"
+      headers:
+        Host: "bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io"

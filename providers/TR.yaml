@@ -1,0 +1,245 @@
+# Mihomo Proxy Provider - TR
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 18
+
+proxies:
+  - name: "🇹🇷 TR-01 | 56ms | trojan"
+    type: trojan
+    server: "167.88.61.20"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "api.browseseniorrolesandenhanceyourcareertoday.com"
+    servername: "api.browseseniorrolesandenhanceyourcareertoday.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-02 | 180ms | vless"
+    type: vless
+    server: "45.141.148.251"
+    port: 8443
+    uuid: "a12875f4-5f79-463c-8f16-6b4099ccb24c"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-03 | 180ms | vless"
+    type: vless
+    server: "188.132.174.14"
+    port: 24
+    uuid: "7d5cdbb1-9632-483a-9b50-27932cfa9390"
+    tls: false
+    udp: true
+    sni: "play.google.com"
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-04 | 183ms | vless"
+    type: vless
+    server: "77.92.151.89"
+    port: 443
+    uuid: "adc23ea9-8fb1-49eb-9756-3954e2152ecb"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-05 | 341ms | vless"
+    type: vless
+    server: "laptop.samesung.tr"
+    port: 16400
+    uuid: "4eb6facf-58d3-4fd9-8fe7-e98f24e47c55"
+    tls: false
+    udp: true
+    sni: "www.dynu.com"
+    servername: "www.dynu.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-06 | 363ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "887b9c6d-49a1-457e-b67f-f9ac1af12ad2"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-07 | 364ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "899c9b08-fc3b-42af-a83f-41c75eb5b58b"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-08 | 429ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "0bb6a793-df1d-4806-7e3c-2905b95987f5"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-09 | 497ms | vless"
+    type: vless
+    server: "fl.sorixset.ir"
+    port: 443
+    uuid: "918107a6-0f85-4081-b059-9a6cf87fae41"
+    tls: true
+    udp: true
+    sni: "pakar.sorixset.ir"
+    servername: "pakar.sorixset.ir"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-10 | 506ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "ebda2cd3-b867-4e35-bcdd-7f3f098875f6"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-11 | 507ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "00dcc4a1-65c3-4ffa-d386-1a014e2bc19e"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-12 | 507ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "470792c2-35ad-4821-6d3a-8153886dcea8"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-13 | 513ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "e18eaece-2344-479f-d00e-47f7ffa0da55"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-14 | 516ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "b87b63fd-bf40-4b28-9798-15da007dcf2f"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-15 | 585ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "8afd464f-223d-4672-990b-1c6a2b174563"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-16 | 597ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "0c924825-bc8e-4668-348e-2b165f14cdaf"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-17 | 746ms | vless"
+    type: vless
+    server: "45.141.148.251"
+    port: 2087
+    uuid: "a12875f4-5f79-463c-8f16-6b4099ccb24c"
+    tls: true
+    udp: true
+    sni: "45.141.148.251"
+    servername: "45.141.148.251"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/yt-28aa510a"
+      headers:
+        Host: "45.141.148.251"
+  - name: "🇹🇷 TR-18 | 791ms | vless"
+    type: vless
+    server: "direct-turkey.gamecenter-apple.info"
+    port: 443
+    uuid: "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18"
+    tls: true
+    udp: true
+    sni: "direct-turkey.gamecenter-apple.info"
+    servername: "direct-turkey.gamecenter-apple.info"
+    client-fingerprint: "ios"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/2PDrNF7CCXQrRUSXflJ1Mw3l"
+      headers:
+        Host: "direct-turkey.gamecenter-apple.info"

@@ -1,0 +1,44 @@
+# Mihomo Proxy Provider - JP
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇯🇵 JP-01 | 98ms | vless"
+    type: vless
+    server: "168.110.21.56"
+    port: 18461
+    uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇯🇵 JP-02 | 776ms | vless"
+    type: vless
+    server: "104.16.10.9"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    packet-encoding: "xudp"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 JP-03 | 911ms | vless"
+    type: vless
+    server: "43.170.8.95"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"

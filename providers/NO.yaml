@@ -1,0 +1,22 @@
+# Mihomo Proxy Provider - NO
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇳🇴 NO-01 | 384ms | vless"
+    type: vless
+    server: "dgmhuqm87ko3p.cloudfront.net"
+    port: 443
+    uuid: "c3a8fe3a-5203-44dd-b301-28815e71dcf6"
+    tls: true
+    udp: true
+    sni: "dgmhuqm87ko3p.cloudfront.net"
+    servername: "dgmhuqm87ko3p.cloudfront.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "dgmhuqm87ko3p.cloudfront.net"

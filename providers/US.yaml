@@ -1,0 +1,333 @@
+# Mihomo Proxy Provider - US
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 30
+
+proxies:
+  - name: "🇺🇸 US-01 | 5ms | vless"
+    type: vless
+    server: "147.185.161.229"
+    port: 80
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-02 | 5ms | vless"
+    type: vless
+    server: "raaz.vsida.ir"
+    port: 22
+    uuid: "696811aa-dd70-00ff-83e8-fd1215cc62c0"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-03 | 5ms | vless"
+    type: vless
+    server: "raaz.vsida.ir"
+    port: 22
+    uuid: "9df8abae-763c-00ff-90d1-1bb7955dbd9c"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-04 | 5ms | vless"
+    type: vless
+    server: "play.rivenbrook.com"
+    port: 25565
+    uuid: "920c9ab5-25ea-00ff-8c18-00f307180ef4"
+    tls: false
+    udp: true
+    sni: "chatgpt.com//"
+    servername: "chatgpt.com//"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-05 | 5ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "9df8abae-763c-00ff-90d1-1bb7955dbd9c"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-06 | 5ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "f8f60b84-07f5-0007-8172-0bd4300ef468"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-07 | 5ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "696811aa-dd70-00ff-83e8-fd1215cc62c0"
+    tls: false
+    udp: true
+    sni: "chatgpt.com//"
+    servername: "chatgpt.com//"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-08 | 5ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "953e143f-0c6b-00ff-8b49-557259d7acb4"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-09 | 5ms | vless"
+    type: vless
+    server: "raaz.vsida.ir"
+    port: 22
+    uuid: "9df8abae-763c-000c-90d1-1bb7955dbd9c"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-10 | 6ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "920c9ab5-25ea-0004-8c18-00f307180ef4"
+    tls: false
+    udp: true
+    sni: "chatgpt.com//"
+    servername: "chatgpt.com//"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-11 | 6ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "696811aa-dd70-0004-83e8-fd1215cc62c0"
+    tls: false
+    udp: true
+    sni: "chess.com//"
+    servername: "chess.com//"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-12 | 6ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "9df8abae-763c-0004-90d1-1bb7955dbd9c"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-13 | 6ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "9df8abae-763c-0007-90d1-1bb7955dbd9c"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-14 | 6ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "9df8abae-763c-00ff-90d1-1bb7955dbd9c"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-15 | 6ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "696811aa-dd70-00ff-83e8-fd1215cc62c0"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-16 | 6ms | vless"
+    type: vless
+    server: "raaz.vsida.ir"
+    port: 22
+    uuid: "77b55289-6a3d-000e-8f67-ed831df0fad3"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-17 | 6ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "77b55289-6a3d-00ff-8f67-ed831df0fad3"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-18 | 6ms | vless"
+    type: vless
+    server: "raaz.vsida.ir"
+    port: 22
+    uuid: "9df8abae-763c-000e-90d1-1bb7955dbd9c"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-19 | 6ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "696811aa-dd70-00ff-83e8-fd1215cc62c0"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-20 | 6ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "920c9ab5-25ea-00ff-8c18-00f307180ef4"
+    tls: false
+    udp: true
+    sni: "chatgpt.com//"
+    servername: "chatgpt.com//"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-21 | 6ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "cd820d60-a616-000f-9d1f-05a51cf84e8f"
+    tls: false
+    udp: true
+    sni: "chatgpt.com//"
+    servername: "chatgpt.com//"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-22 | 6ms | vless"
+    type: vless
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "953e143f-0c6b-0001-8b49-557259d7acb4"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-23 | 6ms | vless"
+    type: vless
+    server: "cdn.vsida.ir"
+    port: 25565
+    uuid: "77b55289-6a3d-00ff-8f67-ed831df0fad3"
+    tls: false
+    udp: true
+    sni: "chess.com"
+    servername: "chess.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-24 | 6ms | vless"
+    type: vless
+    server: "www.gostarmizban.com"
+    port: 22
+    uuid: "c6857724-4678-463f-908d-4201fbc2b275"
+    tls: false
+    udp: true
+    sni: "chatgpt.com"
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-25 | 11ms | vless"
+    type: vless
+    server: "199.232.78.159"
+    port: 80
+    uuid: "a3558ef4-b843-4b05-8456-495815234c95"
+    tls: false
+    udp: true
+    sni: "yaSharClass.global.ssl.fastly.net"
+    servername: "yaSharClass.global.ssl.fastly.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "yaSharClass.global.ssl.fastly.net"
+  - name: "🇺🇸 US-26 | 11ms | vless"
+    type: vless
+    server: "199.232.78.159"
+    port: 80
+    uuid: "a3558ef4-b843-4b05-8456-495815234c95"
+    tls: false
+    udp: true
+    sni: "7wwwspeedtestnet.global.ssl.fastly.net"
+    servername: "7wwwspeedtestnet.global.ssl.fastly.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "7wwwspeedtestnet.global.ssl.fastly.net"
+  - name: "🇺🇸 US-27 | 11ms | vless"
+    type: vless
+    server: "199.232.78.159"
+    port: 80
+    uuid: "a3558ef4-b843-4b05-8456-495815234c95"
+    tls: false
+    udp: true
+    sni: "FastSvn.global.ssl.fastly.net"
+    servername: "FastSvn.global.ssl.fastly.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "FastSvn.global.ssl.fastly.net"
+  - name: "🇺🇸 US-28 | 12ms | vless"
+    type: vless
+    server: "199.232.78.159"
+    port: 80
+    uuid: "24a3853d-01c7-4fae-a0cc-97ef0f25a455"
+    tls: false
+    udp: true
+    sni: "7wwwspeedtestnet.global.ssl.fastly.net"
+    servername: "7wwwspeedtestnet.global.ssl.fastly.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "7wwwspeedtestnet.global.ssl.fastly.net"
+  - name: "🇺🇸 US-29 | 12ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 2086
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    servername: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-30 | 13ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 2095
+    uuid: "371dd7e4-c3ff-42de-aebc-0ab3bc62fb2d"
+    tls: false
+    udp: true
+    sni: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
+    servername: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."

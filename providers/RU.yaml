@@ -1,0 +1,147 @@
+# Mihomo Proxy Provider - RU
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 9
+
+proxies:
+  - name: "🇷🇺 RU-01 | 134ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "56e4896e-90a9-4fe0-8480-90d3d68b9928"
+    tls: true
+    udp: true
+    sni: "go.iranfree.de5.net"
+    servername: "go.iranfree.de5.net"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "go.iranfree.de5.net"
+  - name: "🇷🇺 RU-02 | 304ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "027076da-bc18-4782-9bd0-507d0c02710f"
+    tls: true
+    udp: true
+    sni: "cf-config-panel.sukot.workers.dev"
+    servername: "cf-config-panel.sukot.workers.dev"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048fp=android"
+      headers:
+        Host: "cf-config-panel.sukot.workers.dev"
+  - name: "🇷🇺 RU-03 | 819ms | vless"
+    type: vless
+    server: "95.129.236.149"
+    port: 443
+    uuid: "6bdb99f8-ff57-48de-bc83-f81339e95337"
+    tls: true
+    udp: true
+    sni: "d.nehtar.ru"
+    servername: "d.nehtar.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
+      headers:
+        Host: "d.nehtar.ru"
+  - name: "🇷🇺 RU-04 | 936ms | vless"
+    type: vless
+    server: "mintleaf.moltex.click"
+    port: 443
+    uuid: "48289373-b721-437e-88bf-643d4ba37d5f"
+    tls: true
+    udp: true
+    sni: "mintleaf.moltex.click"
+    servername: "mintleaf.moltex.click"
+    client-fingerprint: "firefox"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/api/de4/stream"
+      headers:
+        Host: "mintleaf.moltex.click"
+  - name: "🇷🇺 RU-05 | 993ms | vless"
+    type: vless
+    server: "168.113.137.79"
+    port: 443
+    uuid: "3e58f3a5-aac5-44a9-8187-ef13de47d5e7"
+    tls: true
+    udp: true
+    sni: "ledger79.illustrates.help"
+    servername: "ledger79.illustrates.help"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/api/ledger/v79-nl"
+      headers:
+        Host: "ledger79.illustrates.help"
+  - name: "🇷🇺 RU-06 | 1064ms | vless"
+    type: vless
+    server: "spindle.filnex.baby"
+    port: 443
+    uuid: "48289373-b721-437e-88bf-643d4ba37d5f"
+    tls: true
+    udp: true
+    sni: "elderglade.elvano.website"
+    servername: "elderglade.elvano.website"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/api/de5/stream"
+      headers:
+        Host: "elderglade.elvano.website"
+  - name: "🇷🇺 RU-07 | 1068ms | vless"
+    type: vless
+    server: "sienna.merlano.monster"
+    port: 443
+    uuid: "48289373-b721-437e-88bf-643d4ba37d5f"
+    tls: true
+    udp: true
+    sni: "sienna.merlano.monster"
+    servername: "sienna.merlano.monster"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/api/de4/stream"
+      headers:
+        Host: "sienna.merlano.monster"
+  - name: "🇷🇺 RU-08 | 1796ms | vless"
+    type: vless
+    server: "ru1.venturavpn.club"
+    port: 443
+    uuid: "837ed6e3-e711-0003-b141-26d629470ead"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "ru1.venturavpn.club"
+    servername: "ru1.venturavpn.club"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇷🇺 RU-09 | 3867ms | vless"
+    type: vless
+    server: "one.alpheratzz.org"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "usr-6b09ce88-api-v3.alcors.net"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"

@@ -1,0 +1,220 @@
+# Mihomo Proxy Provider - FR
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 15
+
+proxies:
+  - name: "🇫🇷 FR-01 | 24ms | vless"
+    type: vless
+    server: "104.27.66.214"
+    port: 8443
+    uuid: "be5851ff-9af5-45ea-b874-a0a035714114"
+    tls: true
+    udp: true
+    sni: "ratatouille.adaspoloandco.com"
+    servername: "ratatouille.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/admin.php"
+      headers:
+        Host: "ratatouille.adaspoloandco.com"
+  - name: "🇫🇷 FR-02 | 79ms | vless"
+    type: vless
+    server: "162.159.253.41"
+    port: 8443
+    uuid: "a47c49ec-6eaa-44ce-9108-8427426a1123"
+    tls: true
+    udp: true
+    sni: "ratatouille.adaspoloandco.com"
+    servername: "ratatouille.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/admin.php"
+      headers:
+        Host: "ratatouille.adaspoloandco.com"
+  - name: "🇫🇷 FR-03 | 105ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "50414e45-4c5f-5a45-5553-3a16f3365f2c"
+    tls: true
+    udp: true
+    sni: "exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev"
+    servername: "exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/3a16f3365f2c"
+      headers:
+        Host: "exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev"
+  - name: "🇫🇷 FR-04 | 137ms | vless"
+    type: vless
+    server: "83.136.209.155"
+    port: 20302
+    uuid: "ae1c12b0-df98-5f76-9adc-bd3380a3dbbd"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-05 | 138ms | vless"
+    type: vless
+    server: "15.224.151.43"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-06 | 288ms | vless"
+    type: vless
+    server: "152.228.162.19"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "🇫🇷 FR-07 | 293ms | vless"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "f5c47e9c-914a-4a91-a81e-a5a77bc10fc1"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "🇫🇷 FR-08 | 327ms | vless"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "f5c47e9c-914a-4a91-a81e-a5a77bc10fc1"
+    tls: false
+    udp: true
+    sni: "ov-france1.09vpn.com"
+    servername: "ov-france1.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-france1.09vpn.com"
+  - name: "🇫🇷 FR-09 | 413ms | trojan"
+    type: trojan
+    server: "fr.pipewer.com"
+    port: 8443
+    password: "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV"
+    tls: true
+    udp: true
+    sni: "fr.pipewer.com"
+    servername: "fr.pipewer.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+  - name: "🇫🇷 FR-10 | 460ms | vless"
+    type: vless
+    server: "fr.connfull.org"
+    port: 9443
+    uuid: "19f51967-ca91-4fab-a37b-51c424de801d"
+    tls: true
+    udp: true
+    sni: "fr.connfull.org"
+    servername: "fr.connfull.org"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/stream"
+      headers:
+        Host: "fr.connfull.org"
+  - name: "🇫🇷 FR-11 | 581ms | vless"
+    type: vless
+    server: "199.232.169.135"
+    port: 443
+    uuid: "f408696c-cdbe-49a1-90e9-ab602003315c"
+    tls: true
+    udp: true
+    sni: "speedtest.net"
+    servername: "speedtest.net"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/MinoVpnCh?ed=2048"
+      headers:
+        Host: "googleb.net"
+  - name: "🇫🇷 FR-12 | 707ms | trojan"
+    type: trojan
+    server: "159.69.25.32"
+    port: 2053
+    password: "790c6741-ea40-4af2-99e5-8eaf193d8acc"
+    tls: true
+    udp: true
+    sni: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+    servername: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/tr/xgIpW572ghv1vWk0aW9"
+      headers:
+        Host: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+  - name: "🇫🇷 FR-13 | 748ms | vless"
+    type: vless
+    server: "d-de7.mixerobxod.site"
+    port: 2053
+    uuid: "b5bf9485-f066-448d-afb6-ad4a003573cd"
+    tls: true
+    udp: true
+    sni: "d-de7.mixerobxod.site"
+    servername: "d-de7.mixerobxod.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/e836aaccf195"
+      headers:
+        Host: "d-de7.mixerobxod.site"
+  - name: "🇫🇷 FR-14 | 751ms | vless"
+    type: vless
+    server: "173.249.12.48"
+    port: 2053
+    uuid: "b5bf9485-f066-448d-afb6-ad4a003573cd"
+    tls: true
+    udp: true
+    sni: "d-de7.mixerobxod.site"
+    servername: "d-de7.mixerobxod.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/e836aaccf195"
+      headers:
+        Host: "d-de7.mixerobxod.site"
+  - name: "🇫🇷 FR-15 | 1306ms | vless"
+    type: vless
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    tls: false
+    udp: true
+    sni: "13.140.56.100"
+    servername: "13.140.56.100"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "13.140.56.100"

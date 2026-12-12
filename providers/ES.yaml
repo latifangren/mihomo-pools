@@ -1,0 +1,57 @@
+# Mihomo Proxy Provider - ES
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 4
+
+proxies:
+  - name: "🇪🇸 ES-01 | 314ms | trojan"
+    type: trojan
+    server: "66.163.118.40"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "cdn.discovergreatjobsandadvanceyourcareer.com"
+    servername: "cdn.discovergreatjobsandadvanceyourcareer.com"
+    client-fingerprint: "chrome"
+  - name: "🇪🇸 ES-02 | 317ms | trojan"
+    type: trojan
+    server: "66.163.118.203"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "blog.discovergreatjobsandadvanceyourcareer.com"
+    servername: "blog.discovergreatjobsandadvanceyourcareer.com"
+    client-fingerprint: "chrome"
+  - name: "🇪🇸 ES-03 | 457ms | vless"
+    type: vless
+    server: "demsn.welnax.ir"
+    port: 9443
+    uuid: "7a46821a-fbd6-36e8-6a92-31b25d114920"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "demsn.welnax.ir"
+    servername: "demsn.welnax.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇪🇸 ES-04 | 637ms | vless"
+    type: vless
+    server: "demsn.welnax.ir"
+    port: 2087
+    uuid: "a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b"
+    tls: true
+    udp: true
+    sni: "demsn.welnax.ir"
+    servername: "demsn.welnax.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/945746c7d0"
+      headers:
+        Host: "demsn.welnax.ir"

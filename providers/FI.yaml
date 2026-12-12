@@ -1,0 +1,233 @@
+# Mihomo Proxy Provider - FI
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 18
+
+proxies:
+  - name: "🇫🇮 FI-01 | 24ms | vless"
+    type: vless
+    server: "104.19.64.105"
+    port: 8443
+    uuid: "bb3f7d41-a044-4937-bf6f-4a3d1a70db06"
+    tls: true
+    udp: true
+    sni: "interim.adaspoloandco.com"
+    servername: "interim.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/RoBeRt"
+      headers:
+        Host: "interim.adaspoloandco.com"
+  - name: "🇫🇮 FI-02 | 85ms | trojan"
+    type: trojan
+    server: "66.163.112.142"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    servername: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-03 | 176ms | vless"
+    type: vless
+    server: "65.109.182.74"
+    port: 8585
+    uuid: "c57dfe75-f85d-45db-a59a-56ec1563ea84"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-04 | 220ms | vless"
+    type: vless
+    server: "tre.cryo-networks.com"
+    port: 80
+    uuid: "0e1901cc-77b0-4415-b17f-bb2cc45a9a4b"
+    tls: false
+    udp: true
+    sni: "tgju.org"
+    servername: "tgju.org"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-05 | 279ms | vless"
+    type: vless
+    server: "155.138.156.13"
+    port: 8443
+    uuid: "34f62515-e6bf-458a-a823-09332361cc5d"
+    tls: true
+    udp: true
+    sni: "lfk45ky1.zibayeman.com"
+    servername: "lfk45ky1.zibayeman.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lfk45ky1.zibayeman.com"
+  - name: "🇫🇮 FI-06 | 304ms | vless"
+    type: vless
+    server: "45.77.77.174"
+    port: 8443
+    uuid: "203b1c0a-085c-4009-935a-c7059ed3a068"
+    tls: true
+    udp: true
+    sni: "oxkcirrh.easyiran.org"
+    servername: "oxkcirrh.easyiran.org"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "oxkcirrh.easyiran.org"
+  - name: "🇫🇮 FI-07 | 344ms | vless"
+    type: vless
+    server: "46.62.152.237"
+    port: 8009
+    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    tls: true
+    udp: true
+    sni: "hy.cksurge.ir"
+    servername: "hy.cksurge.ir"
+    client-fingerprint: "edge"
+  - name: "🇫🇮 FI-08 | 372ms | vless"
+    type: vless
+    server: "143.246.200.115"
+    port: 443
+    uuid: "943feda6-ff44-4bcf-aa57-e11125bb73a4"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "fi3.yndx-game.com"
+    servername: "fi3.yndx-game.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-09 | 386ms | vless"
+    type: vless
+    server: "sv4.nonpath.ir"
+    port: 42538
+    uuid: "2b8588f9-ae0f-4ed7-a250-273f10827230"
+    flow: "xtls-rprx-vision"
+    tls: false
+    udp: true
+    sni: "tgju.org"
+    servername: "tgju.org"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-10 | 427ms | vless"
+    type: vless
+    server: "swe4.mlbaz.ir"
+    port: 8880
+    uuid: "237563d5-7a43-4b10-b8c3-e456e974cc31"
+    tls: false
+    udp: true
+    sni: "ajax.googleapis.com"
+    servername: "ajax.googleapis.com"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-11 | 436ms | vless"
+    type: vless
+    server: "swe4.mlbaz.ir"
+    port: 8880
+    uuid: "719b9ff5-1b25-47a1-8ff1-8d8109246c7c"
+    tls: false
+    udp: true
+    sni: "ajax.googleapis.com"
+    servername: "ajax.googleapis.com"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-12 | 460ms | vless"
+    type: vless
+    server: "bofallow.vurneq.ir"
+    port: 80
+    uuid: "f88d7990-7fe5-41d2-8c46-b498869cebea"
+    tls: false
+    udp: true
+    sni: "tgju.org"
+    servername: "tgju.org"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-13 | 478ms | vless"
+    type: vless
+    server: "143.246.200.115"
+    port: 443
+    uuid: "94ee7eda-cee4-458a-8c47-9d79b9aa68d5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "fi3.yndx-game.com"
+    servername: "fi3.yndx-game.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-14 | 511ms | vless"
+    type: vless
+    server: "static.0.77.238.62.clients.your-server.de"
+    port: 443
+    uuid: "2af227a8-599b-4155-b3e4-be91777aa7fa"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.182.212.109.65.clients.your-server.de"
+    servername: "static.182.212.109.65.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-15 | 520ms | vless"
+    type: vless
+    server: "static.237.152.62.46.clients.your-server.de"
+    port: 8009
+    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    tls: true
+    udp: true
+    sni: "hy.cksurge.ir"
+    servername: "hy.cksurge.ir"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-16 | 756ms | vless"
+    type: vless
+    server: "151.245.139.15"
+    port: 2053
+    uuid: "b5bf9485-f066-448d-afb6-ad4a003573cd"
+    tls: true
+    udp: true
+    sni: "d-fi3.mixerobxod.site"
+    servername: "d-fi3.mixerobxod.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/e836aaccf195"
+      headers:
+        Host: "d-fi3.mixerobxod.site"
+  - name: "🇫🇮 FI-17 | 768ms | vless"
+    type: vless
+    server: "d-fi3.mixerobxod.site"
+    port: 2053
+    uuid: "b5bf9485-f066-448d-afb6-ad4a003573cd"
+    tls: true
+    udp: true
+    sni: "d-fi3.mixerobxod.site"
+    servername: "d-fi3.mixerobxod.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/e836aaccf195"
+      headers:
+        Host: "d-fi3.mixerobxod.site"
+  - name: "🇫🇮 FI-18 | 996ms | vless"
+    type: vless
+    server: "www.zoom.us"
+    port: 443
+    uuid: "b19c62cc-f2c2-4895-aee1-978a0f58f8c8"
+    tls: true
+    udp: true
+    sni: "matrix.phonicsindia.mobi"
+    servername: "matrix.phonicsindia.mobi"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "matrix.phonicsindia.mobi"

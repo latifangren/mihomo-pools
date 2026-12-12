@@ -1,0 +1,32 @@
+# Mihomo Proxy Provider - CH
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇨🇭 CH-01 | 334ms | trojan"
+    type: trojan
+    server: "208.69.78.158"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "api.yourultimateprofessionalcareerhub.com"
+    servername: "api.yourultimateprofessionalcareerhub.com"
+    client-fingerprint: "chrome"
+  - name: "🇨🇭 CH-02 | 691ms | vless"
+    type: vless
+    server: "82.22.36.16"
+    port: 2053
+    uuid: "b5bf9485-f066-448d-afb6-ad4a003573cd"
+    tls: true
+    udp: true
+    sni: "d-ch2.mixerobxod.site"
+    servername: "d-ch2.mixerobxod.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/e836aaccf195"
+      headers:
+        Host: "d-ch2.mixerobxod.site"

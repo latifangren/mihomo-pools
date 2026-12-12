@@ -1,0 +1,31 @@
+# Mihomo Proxy Provider - KR
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇰🇷 KR-01 | 308ms | vless"
+    type: vless
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    tls: false
+    udp: true
+    sni: "152.69.226.63"
+    servername: "152.69.226.63"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "152.69.226.63"
+  - name: "🇰🇷 KR-02 | 2413ms | vless"
+    type: vless
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"

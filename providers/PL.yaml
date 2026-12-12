@@ -1,0 +1,83 @@
+# Mihomo Proxy Provider - PL
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 6
+
+proxies:
+  - name: "🇵🇱 PL-01 | 76ms | vless"
+    type: vless
+    server: "104.26.14.85"
+    port: 8443
+    uuid: "f798a2c4-c51b-409d-b349-ca8455b36796"
+    tls: true
+    udp: true
+    sni: "chopin.adaspoloandco.com"
+    servername: "chopin.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "chopin.adaspoloandco.com"
+  - name: "🇵🇱 PL-02 | 321ms | vless"
+    type: vless
+    server: "45.194.66.177"
+    port: 443
+    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "31tawwo0.virtual-network.lol"
+    servername: "31tawwo0.virtual-network.lol"
+    client-fingerprint: "chrome"
+  - name: "🇵🇱 PL-03 | 338ms | trojan"
+    type: trojan
+    server: "151.115.101.137"
+    port: 443
+    password: "B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg"
+    tls: true
+    udp: true
+    sni: "static.24ip.me"
+    servername: "static.24ip.me"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇵🇱 PL-04 | 353ms | vless"
+    type: vless
+    server: "103.246.248.3"
+    port: 443
+    uuid: "2268adb8-613b-42ec-85d4-abc53051517b"
+    tls: true
+    udp: true
+    sni: "pl.slopworks.co.uk"
+    servername: "pl.slopworks.co.uk"
+    client-fingerprint: "chrome"
+  - name: "🇵🇱 PL-05 | 421ms | vless"
+    type: vless
+    server: "777.gosru.com"
+    port: 443
+    uuid: "b6198933-aa7b-4e4c-b1eb-6c48ee438481"
+    tls: true
+    udp: true
+    sni: "777.gosru.com"
+    servername: "777.gosru.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇵🇱 PL-06 | 666ms | trojan"
+    type: trojan
+    server: "78.17.171.140"
+    port: 2053
+    password: "t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX"
+    tls: true
+    udp: true
+    sni: "ra-p1.victorycloud.ru"
+    servername: "ra-p1.victorycloud.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/2fc2ec03a65d451dffa4592d68c43a29"
+      headers:
+        Host: "ra-p1.victorycloud.ru"

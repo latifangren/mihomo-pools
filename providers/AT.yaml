@@ -1,0 +1,16 @@
+# Mihomo Proxy Provider - AT
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇦🇹 AT-01 | 353ms | vless"
+    type: vless
+    server: "50.7.184.28"
+    port: 443
+    uuid: "a7810e85-0ce5-41b8-9868-c9435618b85e"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "hb.sdvgamma.top"
+    servername: "hb.sdvgamma.top"
+    client-fingerprint: "chrome"

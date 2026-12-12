@@ -1,0 +1,134 @@
+# Mihomo Proxy Provider - SG
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 10
+
+proxies:
+  - name: "🇸🇬 SG-01 | 22ms | vless"
+    type: vless
+    server: "104.26.13.31"
+    port: 8080
+    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
+    tls: false
+    udp: true
+    sni: "ip.sb"
+    servername: "ip.sb"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+  - name: "🇸🇬 SG-02 | 162ms | vless"
+    type: vless
+    server: "153.79.248.159"
+    port: 2087
+    uuid: "59dcf86b-3174-4ea4-83a3-307b618554d2"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-03 | 338ms | trojan"
+    type: trojan
+    server: "45.135.228.80"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "faithful-lemming.otter826.click"
+    servername: "faithful-lemming.otter826.click"
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-04 | 342ms | trojan"
+    type: trojan
+    server: "keen-mammal.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "keen-mammal.otter826.click"
+    servername: "keen-mammal.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇸🇬 SG-05 | 347ms | trojan"
+    type: trojan
+    server: "free.free-host.store"
+    port: 443
+    password: "gkar06wxcx9xu4uw"
+    tls: true
+    udp: true
+    sni: "free.free-host.store"
+    servername: "free.free-host.store"
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-06 | 349ms | trojan"
+    type: trojan
+    server: "precise-bream.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "precise-bream.otter826.click"
+    servername: "precise-bream.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇸🇬 SG-07 | 653ms | vless"
+    type: vless
+    server: "172.66.40.229"
+    port: 2096
+    uuid: "cb6f889c-bce3-40c8-a0a7-271c7fd1a80d"
+    tls: true
+    udp: true
+    sni: "premium.sahanwickramasinghedev.me"
+    servername: "premium.sahanwickramasinghedev.me"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "premium.sahanwickramasinghedev.me"
+  - name: "🇸🇬 SG-08 | 722ms | vless"
+    type: vless
+    server: "142.91.101.39"
+    port: 627
+    uuid: "569b5df8-ffab-4e9f-b999-21479d7a62a6"
+    tls: true
+    udp: true
+    sni: "9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev"
+    servername: "9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev"
+  - name: "🇸🇬 SG-09 | 926ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "b19c62cc-f2c2-4895-aee1-978a0f58f8c8"
+    tls: true
+    udp: true
+    sni: "matrix.phonicsindia.mobi"
+    servername: "matrix.phonicsindia.mobi"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "matrix.phonicsindia.mobi"
+  - name: "🇸🇬 SG-10 | 2255ms | vless"
+    type: vless
+    server: "170.114.52.2"
+    port: 443
+    uuid: "b19c62cc-f2c2-4895-aee1-978a0f58f8c8"
+    tls: true
+    udp: true
+    sni: "matrix.phonicsindia.mobi"
+    servername: "matrix.phonicsindia.mobi"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "matrix.phonicsindia.mobi"

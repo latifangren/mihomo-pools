@@ -1,0 +1,31 @@
+# Mihomo Proxy Provider - VN
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇻🇳 VN-01 | 180ms | vless"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇻🇳 VN-02 | 199ms | vless"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    tls: false
+    udp: true
+    sni: "150.95.109.109"
+    servername: "150.95.109.109"
+    client-fingerprint: "chrome"
+  - name: "🇻🇳 VN-03 | 207ms | vless"
+    type: vless
+    server: "leviko-vn7994.shopingggg.ir"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"

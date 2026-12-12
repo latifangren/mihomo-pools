@@ -1,0 +1,159 @@
+# Mihomo Proxy Provider - EE
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 14
+
+proxies:
+  - name: "🇪🇪 EE-01 | 173ms | vless"
+    type: vless
+    server: "95.85.245.229"
+    port: 8444
+    uuid: "e8a2d53f-82e9-4f80-ba5b-9157e2e57184"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-02 | 348ms | vless"
+    type: vless
+    server: "196.198.111.244"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-03 | 350ms | vless"
+    type: vless
+    server: "196.198.111.206"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-04 | 359ms | vless"
+    type: vless
+    server: "196.198.111.179"
+    port: 8443
+    uuid: "0173d52e-8e1b-4681-831e-11529677b72f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-6b04608f.adhil.uk"
+    servername: "api-6b04608f.adhil.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-05 | 359ms | vless"
+    type: vless
+    server: "196.198.111.230"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-06 | 359ms | vless"
+    type: vless
+    server: "165.231.193.54"
+    port: 8443
+    uuid: "0173d52e-8e1b-4681-831e-11529677b72f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "api-6b04608f.adhil.uk"
+    servername: "api-6b04608f.adhil.uk"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇪🇪 EE-07 | 359ms | vless"
+    type: vless
+    server: "196.198.111.251"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-08 | 360ms | vless"
+    type: vless
+    server: "196.198.111.220"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-09 | 361ms | vless"
+    type: vless
+    server: "196.198.111.198"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-10 | 361ms | vless"
+    type: vless
+    server: "196.198.111.212"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-11 | 363ms | vless"
+    type: vless
+    server: "196.198.111.222"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-12 | 364ms | vless"
+    type: vless
+    server: "one.alpheratzz.org"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇪🇪 EE-13 | 364ms | vless"
+    type: vless
+    server: "196.198.111.213"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 EE-14 | 393ms | vless"
+    type: vless
+    server: "196.198.111.190"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "usr-6b09ce88-api-v3.alcors.net"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    client-fingerprint: "chrome"

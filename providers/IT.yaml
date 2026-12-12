@@ -1,0 +1,22 @@
+# Mihomo Proxy Provider - IT
+# Updated: 2026-12-12 09:05:35 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇮🇹 IT-01 | 639ms | vless"
+    type: vless
+    server: "201.8.89.174"
+    port: 2053
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    tls: true
+    udp: true
+    sni: "denode174.pirs.dev"
+    servername: "denode174.pirs.dev"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/alfa-ws"
+      headers:
+        Host: "denode174.pirs.dev"
