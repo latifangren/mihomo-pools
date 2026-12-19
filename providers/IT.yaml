@@ -1,0 +1,18 @@
+# Mihomo Proxy Provider - IT
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇮🇹 IT-01 | 222ms | vless"
+    type: vless
+    server: "13.143.185.101"
+    port: 443
+    uuid: "36c7a91d-d589-4c26-ac59-a4999d700eb2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "img.recipedaily.site"
+    servername: "img.recipedaily.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"

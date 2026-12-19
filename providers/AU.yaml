@@ -1,0 +1,121 @@
+# Mihomo Proxy Provider - AU
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 9
+
+proxies:
+  - name: "🇦🇺 AU-01 | 77ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 443
+    uuid: "495c7195-85b8-498a-bf20-2ea9ce9175b5"
+    tls: true
+    udp: true
+    sni: "snip.edgeoneai.cc.cd"
+    servername: "snip.edgeoneai.cc.cd"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "snip.edgeoneai.cc.cd"
+  - name: "🇦🇺 AU-02 | 78ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "495c7195-85b8-498a-bf20-2ea9ce9175b5"
+    tls: true
+    udp: true
+    sni: "snip.edgeoneai.cc.cd"
+    servername: "snip.edgeoneai.cc.cd"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/fdip"
+      headers:
+        Host: "snip.edgeoneai.cc.cd"
+  - name: "🇦🇺 AU-03 | 86ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "495c7195-85b8-498a-bf20-2ea9ce9175b5"
+    tls: true
+    udp: true
+    sni: "snip.edgeoneai.cc.cd"
+    servername: "snip.edgeoneai.cc.cd"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "snip.edgeoneai.cc.cd"
+  - name: "🇦🇺 AU-04 | 370ms | trojan"
+    type: trojan
+    server: "87.121.33.34"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "liked-doe.otter826.click"
+    servername: "liked-doe.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇦🇺 AU-05 | 370ms | trojan"
+    type: trojan
+    server: "87.121.33.206"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "inviting-serval.otter826.click"
+    servername: "inviting-serval.otter826.click"
+    client-fingerprint: "chrome"
+  - name: "🇦🇺 AU-06 | 375ms | trojan"
+    type: trojan
+    server: "87.121.33.113"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "glad-mallard.otter826.click"
+    servername: "glad-mallard.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇦🇺 AU-07 | 381ms | trojan"
+    type: trojan
+    server: "inviting-serval.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "inviting-serval.otter826.click"
+    servername: "inviting-serval.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇦🇺 AU-08 | 394ms | trojan"
+    type: trojan
+    server: "glad-mallard.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "glad-mallard.otter826.click"
+    servername: "glad-mallard.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇦🇺 AU-09 | 429ms | trojan"
+    type: trojan
+    server: "liked-doe.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "liked-doe.otter826.click"
+    servername: "liked-doe.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true

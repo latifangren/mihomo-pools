@@ -1,0 +1,64 @@
+# Mihomo Proxy Provider - JP
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 5
+
+proxies:
+  - name: "🇯🇵 JP-01 | 143ms | vless"
+    type: vless
+    server: "168.110.21.56"
+    port: 18461
+    uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇯🇵 JP-02 | 300ms | trojan"
+    type: trojan
+    server: "94.177.131.173"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "logical-kodiak.otter826.click"
+    servername: "logical-kodiak.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇯🇵 JP-03 | 320ms | trojan"
+    type: trojan
+    server: "logical-kodiak.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "logical-kodiak.otter826.click"
+    servername: "logical-kodiak.otter826.click"
+    client-fingerprint: "chrome"
+  - name: "🇯🇵 JP-04 | 642ms | trojan"
+    type: trojan
+    server: "logical-kodiak.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "logical-kodiak.otter826.click"
+    servername: "logical-kodiak.otter826.click"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "logical-kodiak.otter826.click"
+  - name: "🇯🇵 JP-05 | 2475ms | vless"
+    type: vless
+    server: "43.170.8.95"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"

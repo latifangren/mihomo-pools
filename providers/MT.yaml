@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - MT
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇲🇹 MT-01 | 91ms | vless"
+    type: vless
+    server: "46.202.30.193"
+    port: 443
+    uuid: "536b3bb6-5c30-4db6-9036-eda873c01767"
+    tls: true
+    udp: true
+    sni: "worker3.tacemor185.workers.dev"
+    servername: "worker3.tacemor185.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/PRqCczzbfWhvkKK6"
+      headers:
+        Host: "worker3.tacemor185.workers.dev"

@@ -1,0 +1,2 @@
+trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=tcp#HK 🇭🇰 | @Raydikalx | 440F58
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&type=tcp#HK 🇭🇰 | @Raydikalx | DF90CE

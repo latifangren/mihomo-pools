@@ -1,0 +1,9 @@
+vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@188.114.97.6:443?path=/?Telegram---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=snip.edgeoneai.cc.cd&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=snip.edgeoneai.cc.cd#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
+vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@188.114.98.0:443?path=/fdip#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=snip.edgeoneai.cc.cd&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=snip.edgeoneai.cc.cd#@prrofile_purple | ViP ⚡
+vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@188.114.98.0:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=snip.edgeoneai.cc.cd&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=snip.edgeoneai.cc.cd#@prrofile_purple | ViP ⚡
+trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#AU 🇦🇺 | @Raydikalx | 7FFBBD
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#AU 🇦🇺 | @Raydikalx | B4B9E8
+trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#AU 🇦🇺 | @Raydikalx | C9B0B5
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#AU 🇦🇺 | @Raydikalx | E3D0D7
+trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#AU 🇦🇺 | @Raydikalx | 2F1EA6
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#AU 🇦🇺 | @Raydikalx | DDA59F

@@ -1,0 +1,172 @@
+# Mihomo Proxy Provider - GB
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 14
+
+proxies:
+  - name: "🇬🇧 GB-01 | 18ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a00"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-02 | 20ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a54"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-03 | 28ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a50"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-04 | 70ms | vless"
+    type: vless
+    server: "104.26.0.7"
+    port: 443
+    uuid: "d171491a-9995-46ce-8719-f64463ca3a45"
+    tls: true
+    udp: true
+    sni: "sertraline.adaspoloandco.com"
+    servername: "sertraline.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "sertraline.adaspoloandco.com"
+  - name: "🇬🇧 GB-05 | 70ms | vless"
+    type: vless
+    server: "172.67.74.10"
+    port: 443
+    uuid: "d171491a-9995-46ce-8719-f64463ca3a45"
+    tls: true
+    udp: true
+    sni: "sertraline.adaspoloandco.com"
+    servername: "sertraline.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "sertraline.adaspoloandco.com"
+  - name: "🇬🇧 GB-06 | 80ms | vless"
+    type: vless
+    server: "104.18.38.33"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    tls: true
+    udp: true
+    sni: "fs.qicai99.com"
+    servername: "fs.qicai99.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fs.qicai99.com"
+  - name: "🇬🇧 GB-07 | 93ms | vless"
+    type: vless
+    server: "13.43.163.32"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-08 | 95ms | vless"
+    type: vless
+    server: "3.10.167.151"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-09 | 97ms | vless"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-10 | 103ms | vless"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    tls: false
+    udp: true
+    sni: "57.129.131.200"
+    servername: "57.129.131.200"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-11 | 109ms | vless"
+    type: vless
+    server: "144.126.195.184"
+    port: 443
+    uuid: "e009ee66-9d4f-4e88-b261-f73bc0d77aab"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-12 | 129ms | vless"
+    type: vless
+    server: "tv4k.samesung.tr"
+    port: 3081
+    uuid: "6e044ac9-c419-45e3-920b-7342c59684ed"
+    tls: false
+    udp: true
+    sni: "support-shield.nvidia.it//"
+    servername: "support-shield.nvidia.it//"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-13 | 231ms | trojan"
+    type: trojan
+    server: "217.217.222.230"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    tls: true
+    udp: true
+    sni: "hk.catxstar.com"
+    servername: "hk.catxstar.com"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-14 | 548ms | vless"
+    type: vless
+    server: "s99-wssl-29-np.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s99-wssl-29-np.gamerskadeh.ir"
+    servername: "s99-wssl-29-np.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-january"
+      headers:
+        Host: "s99-wssl-29-np.gamerskadeh.ir"

@@ -1,0 +1,49 @@
+# Mihomo Proxy Provider - LT
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇱🇹 LT-01 | 13ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 2095
+    uuid: "371dd7e4-c3ff-42de-aebc-0ab3bc62fb2d"
+    tls: false
+    udp: true
+    sni: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
+    servername: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
+  - name: "🇱🇹 LT-02 | 16ms | vless"
+    type: vless
+    server: "104.18.155.229"
+    port: 2095
+    uuid: "823b4851-27ba-4655-badf-ee7ff0af1cad"
+    tls: false
+    udp: true
+    sni: "cUriouS-LINeo0S87W61ln.spOrTLAnd.cOmPany."
+    servername: "cUriouS-LINeo0S87W61ln.spOrTLAnd.cOmPany."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cUriouS-LINeo0S87W61ln.spOrTLAnd.cOmPany."
+  - name: "🇱🇹 LT-03 | 324ms | vless"
+    type: vless
+    server: "lt.google-service765.com"
+    port: 443
+    uuid: "7eea7347-c6dc-41e0-bf10-8dd0f750984e"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "lt.google-service765.com"
+    servername: "lt.google-service765.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"

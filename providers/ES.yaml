@@ -1,0 +1,150 @@
+# Mihomo Proxy Provider - ES
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 10
+
+proxies:
+  - name: "🇪🇸 ES-01 | 249ms | trojan"
+    type: trojan
+    server: "66.163.118.203"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "blog.discovergreatjobsandadvanceyourcareer.com"
+    servername: "blog.discovergreatjobsandadvanceyourcareer.com"
+    client-fingerprint: "chrome"
+  - name: "🇪🇸 ES-02 | 781ms | vless"
+    type: vless
+    server: "s47-sp81-np.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-sp81-np.gamerskadeh.ir"
+    servername: "s47-sp81-np.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-february"
+      headers:
+        Host: "s47-sp81-np.gamerskadeh.ir"
+  - name: "🇪🇸 ES-03 | 789ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-january-30507"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"
+  - name: "🇪🇸 ES-04 | 799ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-january-30506"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"
+  - name: "🇪🇸 ES-05 | 818ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-january-30505"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"
+  - name: "🇪🇸 ES-06 | 851ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-january-30504"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"
+  - name: "🇪🇸 ES-07 | 863ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-february-30508"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"
+  - name: "🇪🇸 ES-08 | 864ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-january-30501"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"
+  - name: "🇪🇸 ES-09 | 870ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-february-30502"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"
+  - name: "🇪🇸 ES-10 | 883ms | vless"
+    type: vless
+    server: "s47-rel.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s47-rel.gamerskadeh.ir"
+    servername: "s47-rel.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-february-30503"
+      headers:
+        Host: "s47-rel.gamerskadeh.ir"

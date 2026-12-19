@@ -1,0 +1,26 @@
+# Mihomo Proxy Provider - HK
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇭🇰 HK-01 | 483ms | trojan"
+    type: trojan
+    server: "185.14.47.138"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "peaceful-lamprey.otter826.click"
+    servername: "peaceful-lamprey.otter826.click"
+    client-fingerprint: "chrome"
+  - name: "🇭🇰 HK-02 | 500ms | trojan"
+    type: trojan
+    server: "peaceful-lamprey.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "peaceful-lamprey.otter826.click"
+    servername: "peaceful-lamprey.otter826.click"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true

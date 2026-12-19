@@ -1,0 +1,16 @@
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @Raydikalx | 499514
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&packetEncoding=xudp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&encryption=none#Kazakhstan 🇰🇿
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @Raydikalx | FA8F0D
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?security=tls&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&type=tcp&fp=chrome&allowInsecure=0#KZ 🇰🇿 | @Raydikalx | 8BCB14
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#Kazakhstan 🇰🇿
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Kazakhstan 🇰🇿
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.238:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Kazakhstan 🇰🇿
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.236:8443?allowInsecure=1&insecure=1&type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision#Kazakhstan 🇰🇿
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&allowInsecure=0&flow=xtls-rprx-vision#KZ 🇰🇿 | @Raydikalx | 931A1F
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @Raydikalx | 000400
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.250:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#Kazakhstan 🇰🇿
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.234:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @Raydikalx | BF3FF4
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | @Raydikalx | 3FC17C
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | @Raydikalx | 68D5E4
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#KZ 🇰🇿 | @Raydikalx | E0FF46
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#KZ 🇰🇿 | @Raydikalx | 670BC0

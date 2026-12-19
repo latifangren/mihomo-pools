@@ -1,0 +1,16 @@
+# Mihomo Proxy Provider - ID
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇮🇩 ID-01 | 319ms | vless"
+    type: vless
+    server: "sv8.nonpath.ir"
+    port: 42538
+    uuid: "c1a633cd-c888-41af-9d0d-bec19d040fbc"
+    flow: "xtls-rprx-vision"
+    tls: false
+    udp: true
+    sni: "tradingview.com"
+    servername: "tradingview.com"
+    client-fingerprint: "chrome"

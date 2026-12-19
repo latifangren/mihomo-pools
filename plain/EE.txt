@@ -1,0 +1,3 @@
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?security=tls&encryption=none&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&fp=chrome#@NOFILTERING2
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#🚹94@v2ray_configs_pools

@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - BR
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇧🇷 BR-01 | 646ms | vless"
+    type: vless
+    server: "104.17.139.193"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    tls: true
+    udp: true
+    sni: "site.check-looks.space"
+    servername: "site.check-looks.space"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"

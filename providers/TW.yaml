@@ -1,0 +1,36 @@
+# Mihomo Proxy Provider - TW
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇹🇼 TW-01 | 817ms | trojan"
+    type: trojan
+    server: "zephyr-tw2.bpca2026.top"
+    port: 443
+    password: "6327b57c-699b-408f-ae67-e5bcca6a29d2"
+    tls: true
+    udp: true
+    sni: "zephyr-tw2.bpca2026.top"
+    servername: "zephyr-tw2.bpca2026.top"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "zephyr-tw2.bpca2026.top"
+  - name: "🇹🇼 TW-02 | 1335ms | trojan"
+    type: trojan
+    server: "1.165.9.27"
+    port: 443
+    password: "ba2fc863-a792-4163-b2e6-d8b529fec1e7"
+    tls: true
+    udp: true
+    sni: "zephyr-tw2.bpca2026.top"
+    servername: "zephyr-tw2.bpca2026.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "zephyr-tw2.bpca2026.top"

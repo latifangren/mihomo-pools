@@ -1,0 +1,39 @@
+# Mihomo Proxy Provider - RU
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇷🇺 RU-01 | 602ms | vless"
+    type: vless
+    server: "st23.erast-gold.ru"
+    port: 443
+    uuid: "234aa572-de1d-420b-9101-a305cfd4f1de"
+    tls: true
+    udp: true
+    sni: "st23.erast-gold.ru"
+    servername: "st23.erast-gold.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/nl-remna-v1/video/v5/chunks"
+      headers:
+        Host: "st23.erast-gold.ru"
+  - name: "🇷🇺 RU-02 | 801ms | vless"
+    type: vless
+    server: "185.86.147.158"
+    port: 443
+    uuid: "00da270a-c35a-4102-afbc-2788ef40003a"
+    tls: true
+    udp: true
+    sni: "portal.rerowros.ru"
+    servername: "portal.rerowros.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/rgws"
+      headers:
+        Host: "portal.rerowros.ru"

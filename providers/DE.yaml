@@ -1,0 +1,430 @@
+# Mihomo Proxy Provider - DE
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 30
+
+proxies:
+  - name: "🇩🇪 DE-01 | 15ms | vless"
+    type: vless
+    server: "104.21.60.73"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    tls: true
+    udp: true
+    sni: "fs.qicai99.com"
+    servername: "fs.qicai99.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fs.qicai99.com"
+  - name: "🇩🇪 DE-02 | 16ms | vless"
+    type: vless
+    server: "188.114.99.160"
+    port: 8443
+    uuid: "0525f54a-568b-4f0b-89e5-c2666e800d83"
+    tls: true
+    udp: true
+    sni: "matoride.adaspoloandco.com"
+    servername: "matoride.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/downloader"
+      headers:
+        Host: "matoride.adaspoloandco.com"
+  - name: "🇩🇪 DE-03 | 16ms | vless"
+    type: vless
+    server: "cdn.tzpro.xyz"
+    port: 80
+    uuid: "f2083aa4-f27d-43da-81cf-8bab317304cb"
+    tls: false
+    udp: true
+    sni: "germany.vipserver14.workers.dev"
+    servername: "germany.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "germany.vipserver14.workers.dev"
+  - name: "🇩🇪 DE-04 | 20ms | vless"
+    type: vless
+    server: "cdn.tzpro.xyz"
+    port: 80
+    uuid: "f2083aa4-f27d-43da-81cf-8bab317304c0"
+    tls: false
+    udp: true
+    sni: "germany.vipserver14.workers.dev"
+    servername: "germany.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "germany.vipserver14.workers.dev"
+  - name: "🇩🇪 DE-05 | 22ms | vless"
+    type: vless
+    server: "104.19.250.20"
+    port: 443
+    uuid: "24d49ddd-67c1-4821-b5b9-f12107366978"
+    tls: true
+    udp: true
+    sni: "bahari.kiamobilepart.com"
+    servername: "bahari.kiamobilepart.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/api"
+      headers:
+        Host: "bahari.kiamobilepart.com"
+  - name: "🇩🇪 DE-06 | 27ms | vless"
+    type: vless
+    server: "www.speedtest.net"
+    port: 80
+    uuid: "fc588d4d-f2d1-4e15-8f4a-c6e7e9293ffc"
+    tls: false
+    udp: true
+    sni: "ok-config-10.4zkaban.xyz"
+    servername: "ok-config-10.4zkaban.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On"
+      headers:
+        Host: "ok-config-10.4zkaban.xyz"
+  - name: "🇩🇪 DE-07 | 35ms | vless"
+    type: vless
+    server: "discord.gg"
+    port: 80
+    uuid: "e4cb2d9f-61ef-4738-a3f2-a8889cdf91e6"
+    tls: false
+    udp: true
+    sni: "shhproxy-free.xn--85-pv2cl2k5x3fipr.org."
+    servername: "shhproxy-free.xn--85-pv2cl2k5x3fipr.org."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shhproxy-free.xn--85-pv2cl2k5x3fipr.org."
+  - name: "🇩🇪 DE-08 | 39ms | vless"
+    type: vless
+    server: "www.speedtest.net"
+    port: 80
+    uuid: "31146a3a-3b5f-478c-bf71-f8ae3bca430b"
+    tls: false
+    udp: true
+    sni: "ok-config-10.4zkaban.xyz"
+    servername: "ok-config-10.4zkaban.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On+,+@Config_On"
+      headers:
+        Host: "ok-config-10.4zkaban.xyz"
+  - name: "🇩🇪 DE-09 | 59ms | vless"
+    type: vless
+    server: "104.17.70.206"
+    port: 8443
+    uuid: "5f704d93-7e7f-45b5-81f5-08db4a946220"
+    tls: true
+    udp: true
+    sni: "free.sahanwickramasinghe.com"
+    servername: "free.sahanwickramasinghe.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.sahanwickramasinghe.com"
+  - name: "🇩🇪 DE-10 | 64ms | vless"
+    type: vless
+    server: "cdn.tzpro.xyz"
+    port: 80
+    uuid: "f2083aa4-f27d-43da-81cf-8bab31730400"
+    tls: false
+    udp: true
+    sni: "germany.vipserver14.workers.dev"
+    servername: "germany.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "germany.vipserver14.workers.dev"
+  - name: "🇩🇪 DE-11 | 68ms | vless"
+    type: vless
+    server: "104.26.14.85"
+    port: 443
+    uuid: "cf39fab0-bb85-42cb-9945-2ad69d78e575"
+    tls: true
+    udp: true
+    sni: "rubifen.adaspoloandco.com"
+    servername: "rubifen.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/GOrbEh"
+      headers:
+        Host: "rubifen.adaspoloandco.com"
+  - name: "🇩🇪 DE-12 | 70ms | trojan"
+    type: trojan
+    server: "169.197.140.214"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com"
+    servername: "courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com"
+    client-fingerprint: "chrome"
+  - name: "🇩🇪 DE-13 | 72ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 443
+    uuid: "cf39fab0-bb85-42cb-9945-2ad69d78e575"
+    tls: true
+    udp: true
+    sni: "rubifen.adaspoloandco.com"
+    servername: "rubifen.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/GOrbEh"
+      headers:
+        Host: "rubifen.adaspoloandco.com"
+  - name: "🇩🇪 DE-14 | 73ms | vless"
+    type: vless
+    server: "198.202.211.1"
+    port: 443
+    uuid: "cf39fab0-bb85-42cb-9945-2ad69d78e575"
+    tls: true
+    udp: true
+    sni: "rubifen.adaspoloandco.com"
+    servername: "rubifen.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/GOrbEh"
+      headers:
+        Host: "rubifen.adaspoloandco.com"
+  - name: "🇩🇪 DE-15 | 73ms | vless"
+    type: vless
+    server: "172.64.154.211"
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    tls: true
+    udp: true
+    sni: "freeceshi6.frii.site"
+    servername: "freeceshi6.frii.site"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freeceshi6.frii.site"
+  - name: "🇩🇪 DE-16 | 73ms | vless"
+    type: vless
+    server: "173.245.49.157"
+    port: 443
+    uuid: "cf39fab0-bb85-42cb-9945-2ad69d78e575"
+    tls: true
+    udp: true
+    sni: "rubifen.adaspoloandco.com"
+    servername: "rubifen.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/GOrbEh"
+      headers:
+        Host: "rubifen.adaspoloandco.com"
+  - name: "🇩🇪 DE-17 | 74ms | vless"
+    type: vless
+    server: "104.21.71.238"
+    port: 443
+    uuid: "cf39fab0-bb85-42cb-9945-2ad69d78e575"
+    tls: true
+    udp: true
+    sni: "rubifen.adaspoloandco.com"
+    servername: "rubifen.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/GOrbEh"
+      headers:
+        Host: "rubifen.adaspoloandco.com"
+  - name: "🇩🇪 DE-18 | 74ms | trojan"
+    type: trojan
+    server: "188.114.97.6"
+    port: 443
+    password: "mitivpn"
+    tls: true
+    udp: true
+    sni: "d-e.mitivpn.in.net"
+    servername: "d-e.mitivpn.in.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/--@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
+      headers:
+        Host: "d-e.mitivpn.in.net"
+  - name: "🇩🇪 DE-19 | 75ms | vless"
+    type: vless
+    server: "172.67.172.95"
+    port: 443
+    uuid: "cf39fab0-bb85-42cb-9945-2ad69d78e575"
+    tls: true
+    udp: true
+    sni: "rubifen.adaspoloandco.com"
+    servername: "rubifen.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/GOrbEh"
+      headers:
+        Host: "rubifen.adaspoloandco.com"
+  - name: "🇩🇪 DE-20 | 77ms | vless"
+    type: vless
+    server: "188.114.97.4"
+    port: 443
+    uuid: "cf39fab0-bb85-42cb-9945-2ad69d78e575"
+    tls: true
+    udp: true
+    sni: "rubifen.adaspoloandco.com"
+    servername: "rubifen.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/GOrbEh"
+      headers:
+        Host: "rubifen.adaspoloandco.com"
+  - name: "🇩🇪 DE-21 | 85ms | vless"
+    type: vless
+    server: "172.67.74.177"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    tls: true
+    udp: true
+    sni: "fs.qicai99.com"
+    servername: "fs.qicai99.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fs.qicai99.com"
+  - name: "🇩🇪 DE-22 | 88ms | vless"
+    type: vless
+    server: "104.24.196.20"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    tls: true
+    udp: true
+    sni: "fs.qicai99.com"
+    servername: "fs.qicai99.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fs.qicai99.com"
+  - name: "🇩🇪 DE-23 | 96ms | vless"
+    type: vless
+    server: "162.159.198.1"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    tls: true
+    udp: true
+    sni: "fs.qicai99.com"
+    servername: "fs.qicai99.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fs.qicai99.com"
+  - name: "🇩🇪 DE-24 | 107ms | vless"
+    type: vless
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    tls: false
+    udp: true
+    sni: "159.195.207.238"
+    servername: "159.195.207.238"
+    client-fingerprint: "chrome"
+  - name: "🇩🇪 DE-25 | 108ms | vless"
+    type: vless
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇩🇪 DE-26 | 112ms | vless"
+    type: vless
+    server: "194.238.79.149"
+    port: 443
+    uuid: "bb48557d-6406-4b2a-b371-86876221eee6"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇩🇪 DE-27 | 116ms | vless"
+    type: vless
+    server: "213.182.213.242"
+    port: 8080
+    uuid: "c129de0b-2e2d-446d-b881-e2b81b8ef51f"
+    tls: false
+    udp: true
+    sni: "acme-v02.api.letsencrypt.org/directory"
+    servername: "acme-v02.api.letsencrypt.org/directory"
+    client-fingerprint: "chrome"
+  - name: "🇩🇪 DE-28 | 124ms | vless"
+    type: vless
+    server: "ci.cloudof1.ir"
+    port: 2053
+    uuid: "d396d3a3-9e66-4b51-bd33-a6c891abaf15"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇩🇪 DE-29 | 142ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 80
+    uuid: "dc8eccdb-ecfa-435f-9ac1-5dc4882e7b51"
+    tls: false
+    udp: true
+    sni: "de.vpnbase.net"
+    servername: "de.vpnbase.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/http"
+      headers:
+        Host: "de.vpnbase.net"
+  - name: "🇩🇪 DE-30 | 152ms | trojan"
+    type: trojan
+    server: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
+    port: 443
+    password: "dba20dcb635e430fa4d3bfc303a149d2"
+    tls: true
+    udp: true
+    sni: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
+    servername: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
+    client-fingerprint: "chrome"

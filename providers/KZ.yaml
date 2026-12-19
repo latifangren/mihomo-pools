@@ -1,0 +1,191 @@
+# Mihomo Proxy Provider - KZ
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 16
+
+proxies:
+  - name: "🇰🇿 KZ-01 | 267ms | vless"
+    type: vless
+    server: "196.198.111.244"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-02 | 268ms | vless"
+    type: vless
+    server: "196.198.111.197"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    packet-encoding: "xudp"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-03 | 269ms | vless"
+    type: vless
+    server: "196.198.111.251"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-04 | 274ms | vless"
+    type: vless
+    server: "196.198.111.205"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-05 | 276ms | vless"
+    type: vless
+    server: "196.198.111.213"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-06 | 276ms | vless"
+    type: vless
+    server: "196.198.111.222"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-07 | 279ms | vless"
+    type: vless
+    server: "196.198.111.238"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-08 | 279ms | vless"
+    type: vless
+    server: "196.198.111.236"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇰🇿 KZ-09 | 280ms | vless"
+    type: vless
+    server: "196.198.111.206"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-10 | 281ms | vless"
+    type: vless
+    server: "196.198.111.198"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-11 | 281ms | vless"
+    type: vless
+    server: "196.198.111.250"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-12 | 281ms | vless"
+    type: vless
+    server: "196.198.111.234"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-13 | 282ms | vless"
+    type: vless
+    server: "196.198.111.220"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-14 | 284ms | vless"
+    type: vless
+    server: "196.198.111.230"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-15 | 1010ms | vless"
+    type: vless
+    server: "3h-kazakhstan1.09vpn.com"
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    tls: true
+    udp: true
+    sni: "3h-kazakhstan1.09vpn.com"
+    servername: "3h-kazakhstan1.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "3h-kazakhstan1.09vpn.com"
+  - name: "🇰🇿 KZ-16 | 1031ms | vless"
+    type: vless
+    server: "38.107.234.57"
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    tls: true
+    udp: true
+    sni: "3h-kazakhstan1.09vpn.com"
+    servername: "3h-kazakhstan1.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "3h-kazakhstan1.09vpn.com"

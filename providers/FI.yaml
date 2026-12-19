@@ -1,0 +1,133 @@
+# Mihomo Proxy Provider - FI
+# Updated: 2026-12-19 11:23:53 UTC
+# Total Proxies: 10
+
+proxies:
+  - name: "🇫🇮 FI-01 | 20ms | vless"
+    type: vless
+    server: "104.19.64.105"
+    port: 8443
+    uuid: "bb3f7d41-a044-4937-bf6f-4a3d1a70db06"
+    tls: true
+    udp: true
+    sni: "interim.adaspoloandco.com"
+    servername: "interim.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/RoBeRt"
+      headers:
+        Host: "interim.adaspoloandco.com"
+  - name: "🇫🇮 FI-02 | 112ms | trojan"
+    type: trojan
+    server: "66.163.112.142"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    servername: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-03 | 124ms | vless"
+    type: vless
+    server: "45.83.84.66"
+    port: 880
+    uuid: "9fc340d7-a6c1-40fd-95a8-fbc015344dbf"
+    tls: false
+    udp: true
+    sni: "/"
+    servername: "/"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-04 | 124ms | vless"
+    type: vless
+    server: "45.83.84.66"
+    port: 880
+    uuid: "9fc340d7-a6c1-40fd-95a8-fbc015344dbf"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-05 | 272ms | vless"
+    type: vless
+    server: "46.62.152.237"
+    port: 8009
+    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    tls: true
+    udp: true
+    sni: "hy.cksurge.ir"
+    servername: "hy.cksurge.ir"
+    client-fingerprint: "edge"
+  - name: "🇫🇮 FI-06 | 361ms | vless"
+    type: vless
+    server: "static.54.132.13.49.clients.your-server.de"
+    port: 443
+    uuid: "95c84a70-d857-47de-bb3d-a5114321cc83"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.215.99.167.89.clients.your-server.de"
+    servername: "static.215.99.167.89.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-07 | 417ms | vless"
+    type: vless
+    server: "static.184.149.62.46.clients.your-server.de"
+    port: 443
+    uuid: "7622bb86-4fba-41a6-82d5-7203fc838186"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.107.91.222.5.clients.your-server.de"
+    servername: "static.107.91.222.5.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-08 | 595ms | vless"
+    type: vless
+    server: "167.17.70.66"
+    port: 443
+    uuid: "43BCAE0A-10A6-4003-8615-BD510F4215BA"
+    tls: true
+    udp: true
+    sni: "fr-free.fastestrelay.com"
+    servername: "fr-free.fastestrelay.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/700gvl-us-free"
+      headers:
+        Host: "fr-free.fastestrelay.com"
+  - name: "🇫🇮 FI-09 | 607ms | vless"
+    type: vless
+    server: "fi1.preghost.ir"
+    port: 443
+    uuid: "eb88de0e-3cbc-402b-b192-9c0eadb3fe1a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "fi.darkvpn.info"
+    servername: "fi.darkvpn.info"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-10 | 999ms | vless"
+    type: vless
+    server: "s01-fi-1011-up-np.gamerskadeh.ir"
+    port: 443
+    uuid: "058cf952-988c-443b-848e-f6308572b67d"
+    tls: true
+    udp: true
+    sni: "s01-fi-1011-up-np.gamerskadeh.ir"
+    servername: "s01-fi-1011-up-np.gamerskadeh.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/hello-february"
+      headers:
+        Host: "s01-fi-1011-up-np.gamerskadeh.ir"
