@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - AR
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇦🇷 AR-01 | 73ms | vless"
+    type: vless
+    server: "104.26.14.111"
+    port: 8443
+    uuid: "75689fde-9424-4005-aece-5718bb202b8a"
+    tls: true
+    udp: true
+    sni: "lfk45ky1.zibayeman.com"
+    servername: "lfk45ky1.zibayeman.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lfk45ky1.zibayeman.com"

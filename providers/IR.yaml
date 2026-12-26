@@ -1,0 +1,304 @@
+# Mihomo Proxy Provider - IR
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 22
+
+proxies:
+  - name: "🇮🇷 IR-01 | 20ms | vless"
+    type: vless
+    server: "188.114.99.160"
+    port: 8443
+    uuid: "5acc4610-f2d7-44c9-bbe6-c0ee6a058aac"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇮🇷 IR-02 | 118ms | vless"
+    type: vless
+    server: "185.143.233.235"
+    port: 80
+    uuid: "22109ab6-bfdd-4062-ae1c-054c74353e39"
+    tls: false
+    udp: true
+    sni: "vixon.portab.org"
+    servername: "vixon.portab.org"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-03 | 229ms | vless"
+    type: vless
+    server: "185.143.234.235"
+    port: 80
+    uuid: "b8799fac-622a-4142-aab2-2aa862ad35f2"
+    tls: false
+    udp: true
+    sni: "vixon.portab.org"
+    servername: "vixon.portab.org"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vixon.portab.org"
+  - name: "🇮🇷 IR-04 | 395ms | vless"
+    type: vless
+    server: "araq.pedianic.ir"
+    port: 659
+    uuid: "c2d7a1c7-6cc4-4fc9-9cb9-a425511f6dcb"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-05 | 414ms | vless"
+    type: vless
+    server: "1.glitchout.ir"
+    port: 443
+    uuid: "2e409cdc-d0c9-4fc0-b285-9371034b8002"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-06 | 444ms | vless"
+    type: vless
+    server: "runner2.panelsaz.com"
+    port: 2087
+    uuid: "f69e4988-4bea-4336-b9f7-742793a88102"
+    tls: false
+    udp: true
+    sni: "trnewpnltun.mamadhpbot.ir"
+    servername: "trnewpnltun.mamadhpbot.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/upl"
+      headers:
+        Host: "trnewpnltun.mamadhpbot.ir"
+  - name: "🇮🇷 IR-07 | 467ms | vless"
+    type: vless
+    server: "fr.hyperlinkbt.com"
+    port: 11107
+    uuid: "374df395-eb09-4da3-a1be-98327a8fd885"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "fr.hyperlinkbt.com"
+    servername: "fr.hyperlinkbt.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+  - name: "🇮🇷 IR-08 | 514ms | vless"
+    type: vless
+    server: "trt2.mobileemdad.top"
+    port: 443
+    uuid: "9174f6d0-1ff8-48c4-9bf7-e3c9bbc56692"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "trt2.mobileemdad.top"
+    servername: "trt2.mobileemdad.top"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-09 | 545ms | vless"
+    type: vless
+    server: "meli.ertebatgoostar.ir"
+    port: 80
+    uuid: "c984d09f-3702-46fc-96dc-296cccf5a2e3"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "🇮🇷 IR-10 | 546ms | vless"
+    type: vless
+    server: "runner2.panelsaz.com"
+    port: 2087
+    uuid: "1fb94d39-6026-497d-91a6-95ccf82c4d19"
+    tls: false
+    udp: true
+    sni: "trnewpnltun.mamadhpbot.ir"
+    servername: "trnewpnltun.mamadhpbot.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/upl"
+      headers:
+        Host: "trnewpnltun.mamadhpbot.ir"
+  - name: "🇮🇷 IR-11 | 775ms | vless"
+    type: vless
+    server: "arvancloud.ir"
+    port: 2052
+    uuid: "5a9a48ad-5d2b-4853-a64d-3d33b3469739"
+    tls: false
+    udp: true
+    sni: "mine.heydasgame.ir"
+    servername: "mine.heydasgame.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "mine.heydasgame.ir"
+  - name: "🇮🇷 IR-12 | 790ms | vless"
+    type: vless
+    server: "arvancloud.ir"
+    port: 2052
+    uuid: "b54a675a-9830-43c1-a5b4-028c6b3799c2"
+    tls: false
+    udp: true
+    sni: "mine.heydasgame.ir"
+    servername: "mine.heydasgame.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "mine.heydasgame.ir"
+  - name: "🇮🇷 IR-13 | 800ms | vless"
+    type: vless
+    server: "arvancloud.ir"
+    port: 2052
+    uuid: "09420db1-ae0e-4918-924d-298cca5e7521"
+    tls: false
+    udp: true
+    sni: "mine.heydasgame.ir"
+    servername: "mine.heydasgame.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "mine.heydasgame.ir"
+  - name: "🇮🇷 IR-14 | 836ms | vless"
+    type: vless
+    server: "abr.superip.ir"
+    port: 2052
+    uuid: "061da3a1-0b8a-4abe-a739-8b33ae5519c4"
+    tls: false
+    udp: true
+    sni: "library.phill-up.ir"
+    servername: "library.phill-up.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/API/superip"
+      headers:
+        Host: "library.phill-up.ir"
+  - name: "🇮🇷 IR-15 | 866ms | vless"
+    type: vless
+    server: "inexall.cloudvipgamefall.ir"
+    port: 8080
+    uuid: "e9a36535-5426-4d6d-8010-55136b0e4945"
+    tls: true
+    udp: true
+    sni: "newnexip1.nexvpnfun.com"
+    servername: "newnexip1.nexvpnfun.com"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-16 | 988ms | vless"
+    type: vless
+    server: "l7ra8d2x7d.lezzavista.ir"
+    port: 220
+    uuid: "8312b54d-bb18-4a62-9bf9-f0babf91a5e9"
+    tls: true
+    udp: true
+    sni: "Tunde.pasarguardspeed.ir"
+    servername: "Tunde.pasarguardspeed.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "Tunde.pasarguardspeed.ir"
+  - name: "🇮🇷 IR-17 | 1028ms | vless"
+    type: vless
+    server: "vip.black-tuunel.shop"
+    port: 443
+    uuid: "b37f0ada-79ea-4bf6-9bfd-858e8ff7e6c4"
+    tls: true
+    udp: true
+    sni: "vip.black-tuunel.shop"
+    servername: "vip.black-tuunel.shop"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Black-tunnel"
+      headers:
+        Host: "vip.black-tuunel.shop"
+  - name: "🇮🇷 IR-18 | 1061ms | vless"
+    type: vless
+    server: "dlfrgh1.asssgaryanshop.ir"
+    port: 2053
+    uuid: "9d2c53e5-56dd-41e0-8abb-7e6bd64d2d37"
+    tls: true
+    udp: true
+    sni: "dlfrgh1.asssgaryanshop.ir"
+    servername: "dlfrgh1.asssgaryanshop.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "dlfrgh1.asssgaryanshop.ir"
+  - name: "🇮🇷 IR-19 | 1194ms | vless"
+    type: vless
+    server: "lkxljwpbkn.sodogodping.ir"
+    port: 5520
+    uuid: "abc30913-5121-4476-8d78-6fd22db49593"
+    tls: true
+    udp: true
+    sni: "tunde1.sanprime.ir"
+    servername: "tunde1.sanprime.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "tunde1.sanprime.ir"
+  - name: "🇮🇷 IR-20 | 1194ms | vless"
+    type: vless
+    server: "vip.black-tuunel.shop"
+    port: 443
+    uuid: "0059ce76-b8d6-4b81-88a8-9fe63be07215"
+    tls: true
+    udp: true
+    sni: "vip.black-tuunel.shop"
+    servername: "vip.black-tuunel.shop"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Black-tunnel"
+      headers:
+        Host: "vip.black-tuunel.shop"
+  - name: "🇮🇷 IR-21 | 1536ms | vless"
+    type: vless
+    server: "cache.loyalsmile.net"
+    port: 2083
+    uuid: "ce7917cd-ec91-4839-9fc2-544d51d747ea"
+    tls: true
+    udp: true
+    sni: "cache.loyalsmile.net"
+    servername: "cache.loyalsmile.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/cache"
+      headers:
+        Host: "cache.loyalsmile.net"
+  - name: "🇮🇷 IR-22 | 1567ms | vless"
+    type: vless
+    server: "gery.dimoby.ir"
+    port: 80
+    uuid: "3b91c6b2-d867-43ff-be4b-5d0fea797110"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/WEbSOCKLET"

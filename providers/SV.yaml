@@ -1,0 +1,34 @@
+# Mihomo Proxy Provider - SV
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇸🇻 SV-01 | 85ms | vless"
+    type: vless
+    server: "m3-production-fa8d.up.railway.app"
+    port: 443
+    uuid: "ec43c5d5-b6f9-4077-95cf-1450abf48441"
+    tls: true
+    udp: true
+    sni: "m3-production-fa8d.up.railway.app"
+    servername: "m3-production-fa8d.up.railway.app"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "m3-production-fa8d.up.railway.app"
+  - name: "🇸🇻 SV-02 | 102ms | vless"
+    type: vless
+    server: "188.166.44.179"
+    port: 443
+    uuid: "18f1b94e-35f1-4c7f-953c-7b4681c52339"
+    tls: false
+    udp: true
+    sni: "store.steampowered.com"
+    servername: "store.steampowered.com"
+    client-fingerprint: "chrome"

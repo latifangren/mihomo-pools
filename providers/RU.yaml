@@ -1,0 +1,48 @@
+# Mihomo Proxy Provider - RU
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇷🇺 RU-01 | 286ms | vless"
+    type: vless
+    server: "194.26.229.207"
+    port: 2200
+    uuid: "f2d2907c-1d74-43eb-8fd2-fc55dfd92427"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/v1"
+  - name: "🇷🇺 RU-02 | 294ms | vless"
+    type: vless
+    server: "194.26.229.207"
+    port: 2200
+    uuid: "026ecbd6-2838-40f6-b530-d2c303c4f629"
+    tls: false
+    udp: true
+    sni: "rzd.ru"
+    servername: "rzd.ru"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/v1"
+      headers:
+        Host: "rzd.ru"
+  - name: "🇷🇺 RU-03 | 630ms | vless"
+    type: vless
+    server: "cdn.dobrotogether.fun"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    tls: true
+    udp: true
+    sni: "cdn.dobrotogether.fun"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"

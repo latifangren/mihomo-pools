@@ -1,0 +1,35 @@
+# Mihomo Proxy Provider - ZA
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇿🇦 ZA-01 | 485ms | vless"
+    type: vless
+    server: "platform113.golnamakcert.top"
+    port: 80
+    uuid: "e13cf851-b4fd-413b-8d49-146e6eb8e5d4"
+    tls: false
+    udp: true
+    sni: "['platform113.halalkhor.info']"
+    servername: "['platform113.halalkhor.info']"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/platform113"
+      headers:
+        Host: "['platform113.halalkhor.info']"
+  - name: "🇿🇦 ZA-02 | 500ms | vless"
+    type: vless
+    server: "platform115.golnamakcert.top"
+    port: 80
+    uuid: "e13cf851-b4fd-413b-8d49-146e6eb8e5d4"
+    tls: false
+    udp: true
+    sni: "platform115.halalkhor.info"
+    servername: "platform115.halalkhor.info"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/platform115"
+      headers:
+        Host: "platform115.halalkhor.info"

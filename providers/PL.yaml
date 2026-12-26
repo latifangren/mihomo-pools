@@ -1,0 +1,54 @@
+# Mihomo Proxy Provider - PL
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇵🇱 PL-01 | 93ms | vless"
+    type: vless
+    server: "104.26.14.85"
+    port: 8443
+    uuid: "f798a2c4-c51b-409d-b349-ca8455b36796"
+    tls: true
+    udp: true
+    sni: "chopin.adaspoloandco.com"
+    servername: "chopin.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "chopin.adaspoloandco.com"
+  - name: "🇵🇱 PL-02 | 502ms | trojan"
+    type: trojan
+    server: "78.17.171.140"
+    port: 2053
+    password: "t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX"
+    tls: true
+    udp: true
+    sni: "ra-p1.victorycloud.ru"
+    servername: "ra-p1.victorycloud.ru"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/2fc2ec03a65d451dffa4592d68c43a29"
+      headers:
+        Host: "ra-p1.victorycloud.ru"
+  - name: "🇵🇱 PL-03 | 680ms | vless"
+    type: vless
+    server: "cdn.playremote.stream"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    tls: true
+    udp: true
+    sni: "cdn.playremote.stream"
+    servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.playremote.stream"

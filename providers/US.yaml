@@ -1,0 +1,462 @@
+# Mihomo Proxy Provider - US
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 30
+
+proxies:
+  - name: "🇺🇸 US-01 | 2ms | vless"
+    type: vless
+    server: "147.185.161.229"
+    port: 80
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇺🇸 US-02 | 8ms | vless"
+    type: vless
+    server: "104.16.64.38"
+    port: 8080
+    uuid: "8230fa43-a36c-4b8f-f3c5-3cc8e8fc1999"
+    tls: false
+    udp: true
+    sni: "b2.iraniancp.click"
+    servername: "b2.iraniancp.click"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "b2.iraniancp.click"
+  - name: "🇺🇸 US-03 | 9ms | vless"
+    type: vless
+    server: "104.31.16.65"
+    port: 2095
+    uuid: "38ace213-5184-477b-ac3e-d800d0cf3cd9"
+    tls: false
+    udp: true
+    sni: "de1.vlessx.xyz"
+    servername: "de1.vlessx.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "de1.vlessx.xyz"
+  - name: "🇺🇸 US-04 | 9ms | vless"
+    type: vless
+    server: "104.16.68.38"
+    port: 8080
+    uuid: "8230fa43-a36c-4b8f-f3c5-3cc8e8fc1999"
+    tls: false
+    udp: true
+    sni: "b2.iraniancp.click"
+    servername: "b2.iraniancp.click"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "b2.iraniancp.click"
+  - name: "🇺🇸 US-05 | 10ms | vless"
+    type: vless
+    server: "104.16.7.70"
+    port: 2095
+    uuid: "2b5f8588-87f6-40af-a785-322c8fa1df77"
+    tls: false
+    udp: true
+    sni: "sni.111000.dynv6.azazilvpn.sbs"
+    servername: "sni.111000.dynv6.azazilvpn.sbs"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/XnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXnXn"
+      headers:
+        Host: "sni.111000.dynv6.azazilvpn.sbs"
+  - name: "🇺🇸 US-06 | 13ms | vless"
+    type: vless
+    server: "104.18.32.47"
+    port: 443
+    uuid: "2f460353-0a43-4efa-b234-3451931e479f"
+    tls: true
+    udp: true
+    sni: "candidate-res-deposit-incidents.trycloudflare.com"
+    servername: "candidate-res-deposit-incidents.trycloudflare.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/api/v1/status"
+      headers:
+        Host: "candidate-res-deposit-incidents.trycloudflare.com"
+  - name: "🇺🇸 US-07 | 13ms | vless"
+    type: vless
+    server: "162.159.46.0"
+    port: 8880
+    uuid: "b19b768d-bc57-4d03-9bea-61129ed5fef9"
+    tls: false
+    udp: true
+    sni: "new.106-79e.workers.dev"
+    servername: "new.106-79e.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/pyip=ProxyIP.SG.CMLiussss.net"
+      headers:
+        Host: "new.106-79e.workers.dev"
+  - name: "🇺🇸 US-08 | 14ms | vless"
+    type: vless
+    server: "199.232.78.159"
+    port: 443
+    uuid: "da6ece67-aff5-4f94-94f3-08e87ca8cd51"
+    tls: true
+    udp: true
+    sni: "ssl.fastly.com"
+    servername: "ssl.fastly.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "7wwwspeedtestnet.global.ssl.fastly.net"
+  - name: "🇺🇸 US-09 | 15ms | vless"
+    type: vless
+    server: "www.gcore.com"
+    port: 80
+    uuid: "2dc4a552-50e8-4200-95ee-f79b9a8b40c3"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tel:deli_servers+tel:deli_servers+tel:deli_servers+tel:deli_servers+tel:deli_servers+tel:deli_servers+tel:deli_servers+tel:deli_servers"
+  - name: "🇺🇸 US-10 | 15ms | vless"
+    type: vless
+    server: "162.159.43.187"
+    port: 2086
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    servername: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560security=tls"
+      headers:
+        Host: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-11 | 16ms | vless"
+    type: vless
+    server: "fbi.gov"
+    port: 443
+    uuid: "93a7dcd7-9bba-4594-8de8-cc67726f877c"
+    tls: true
+    udp: true
+    sni: "hamrah.dgclix.ir"
+    servername: "hamrah.dgclix.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "hamrah.dgclix.ir"
+  - name: "🇺🇸 US-12 | 17ms | vless"
+    type: vless
+    server: "fbi.gov"
+    port: 443
+    uuid: "ca523327-52a2-4249-bab8-54fef58ba899"
+    tls: true
+    udp: true
+    sni: "mci.dgclix.ir"
+    servername: "mci.dgclix.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "mci.dgclix.ir"
+  - name: "🇺🇸 US-13 | 18ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 2082
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    servername: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-14 | 18ms | vless"
+    type: vless
+    server: "188.114.96.66"
+    port: 2082
+    uuid: "55e9e2fe-c3d5-464e-86ba-846b3538f828"
+    tls: false
+    udp: true
+    sni: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    servername: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala"
+      headers:
+        Host: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+  - name: "🇺🇸 US-15 | 18ms | vless"
+    type: vless
+    server: "172.67.143.24"
+    port: 443
+    uuid: "69818a96-0c2b-42fb-b978-27ff5faab87c"
+    tls: true
+    udp: true
+    sni: "wislore2.kdns.fr"
+    servername: "wislore2.kdns.fr"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "wislore2.kdns.fr"
+  - name: "🇺🇸 US-16 | 20ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 8080
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    servername: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-17 | 20ms | vless"
+    type: vless
+    server: "188.114.96.66"
+    port: 2082
+    uuid: "5859e7c5-c61a-4d16-b56e-8fc6321ba59a"
+    tls: false
+    udp: true
+    sni: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    servername: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala"
+      headers:
+        Host: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+  - name: "🇺🇸 US-18 | 21ms | vless"
+    type: vless
+    server: "www.speedtest.net"
+    port: 2086
+    uuid: "8137e9a6-22e6-4707-a120-a6dea17c7e00"
+    tls: false
+    udp: true
+    sni: "dry-snow-2e6f.fastip25478.workers.dev"
+    servername: "dry-snow-2e6f.fastip25478.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/eyJqdW5rIjoic1VBWDhGMXJsREg5WUoiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6WyI4My4xNDcuMjU0LjI0NSJdfQ=="
+      headers:
+        Host: "dry-snow-2e6f.fastip25478.workers.dev"
+  - name: "🇺🇸 US-19 | 21ms | vless"
+    type: vless
+    server: "104.18.4.130"
+    port: 2082
+    uuid: "20d439ac-16aa-4538-ab92-b683ad1ead5f"
+    tls: false
+    udp: true
+    sni: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    servername: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala"
+      headers:
+        Host: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+  - name: "🇺🇸 US-20 | 22ms | vless"
+    type: vless
+    server: "www.speedtest.net"
+    port: 443
+    uuid: "9866995e-7225-4919-8de8-19a3f941c4d4"
+    tls: true
+    udp: true
+    sni: "pages.dev"
+    servername: "pages.dev"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/@azarakhsh_proxy"
+      headers:
+        Host: "jobinja.pages.dev"
+  - name: "🇺🇸 US-21 | 22ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 2052
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    servername: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-22 | 23ms | vless"
+    type: vless
+    server: "172.67.222.117"
+    port: 2095
+    uuid: "f2dbb505-c695-4543-9b2f-ceb426b63b48"
+    tls: false
+    udp: true
+    sni: "blue-fog-bc9c.seyed-arash.workers.dev"
+    servername: "blue-fog-bc9c.seyed-arash.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/eyJqdW5rIjoiZVE5MVBWYlpVZ2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6WyI4OS41OC40MC4xNzciXX0="
+      headers:
+        Host: "blue-fog-bc9c.seyed-arash.workers.dev"
+  - name: "🇺🇸 US-23 | 23ms | vless"
+    type: vless
+    server: "108.162.198.178"
+    port: 80
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    servername: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-24 | 23ms | vless"
+    type: vless
+    server: "104.129.165.25"
+    port: 2052
+    uuid: "50414e45-4c5f-5a45-5553-2be88f1accda"
+    tls: false
+    udp: true
+    sni: "amzihve0uvgs.l9z3peezungs.workers.dev"
+    servername: "amzihve0uvgs.l9z3peezungs.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/2be88f1accda"
+      headers:
+        Host: "amzihve0uvgs.l9z3peezungs.workers.dev"
+  - name: "🇺🇸 US-25 | 24ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 2086
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    servername: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "zb1zi.s3nx.dyz.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-26 | 24ms | vless"
+    type: vless
+    server: "108.162.198.178"
+    port: 8880
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    servername: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-27 | 25ms | vless"
+    type: vless
+    server: "172.64.152.23"
+    port: 2082
+    uuid: "a8cd1696-ac65-495d-8529-6688d0789ce2"
+    tls: false
+    udp: true
+    sni: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    servername: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala"
+      headers:
+        Host: "war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy"
+  - name: "🇺🇸 US-28 | 26ms | vless"
+    type: vless
+    server: "108.162.198.178"
+    port: 2095
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    servername: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-29 | 27ms | vless"
+    type: vless
+    server: "108.162.198.178"
+    port: 2086
+    uuid: "47fcef29-ab4e-4aa6-932b-d95a18f28a4e"
+    tls: false
+    udp: true
+    sni: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    servername: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "8nj2r.2k8t.f88.hh.vavava.kdns.fr"
+  - name: "🇺🇸 US-30 | 29ms | vless"
+    type: vless
+    server: "hajlab.ucdavis.edu"
+    port: 443
+    uuid: "82409acf-abb1-4f97-b4b2-4ebf40e8b507"
+    tls: true
+    udp: true
+    sni: "hajlab.ucdavis.edu"
+    servername: "hajlab.ucdavis.edu"
+    client-fingerprint: "randomized"
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: "/@VPNCUSTOMIZE-----@VPNCUSTOMIZE-----@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE?ed=2560"
+      headers:
+        Host: "JoinBedee--VPNCUSTOMIZE.ai"

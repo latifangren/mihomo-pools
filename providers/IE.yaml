@@ -1,0 +1,175 @@
+# Mihomo Proxy Provider - IE
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 10
+
+proxies:
+  - name: "🇮🇪 IE-01 | 374ms | vless"
+    type: vless
+    server: "54.77.118.105"
+    port: 443
+    uuid: "23edfcca-b804-4fbf-a284-f54ca645192c"
+    tls: true
+    udp: true
+    sni: "aws50-3e74.ir-learn.com"
+    servername: "aws50-3e74.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai"
+      headers:
+        Host: "aws50-3e74.ir-learn.com"
+  - name: "🇮🇪 IE-02 | 382ms | vless"
+    type: vless
+    server: "aws50-3e74.ir-learn.com"
+    port: 443
+    uuid: "23edfcca-b804-4fbf-a284-f54ca645192c"
+    tls: true
+    udp: true
+    sni: "aws50-3e74.ir-learn.com"
+    servername: "aws50-3e74.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai"
+      headers:
+        Host: "aws50-3e74.ir-learn.com"
+  - name: "🇮🇪 IE-03 | 398ms | vless"
+    type: vless
+    server: "63.33.112.153"
+    port: 443
+    uuid: "3ef6bee2-dfba-4f2f-8248-885178ac17e4"
+    tls: true
+    udp: true
+    sni: "aws95-03d6.ir-learn.com"
+    servername: "aws95-03d6.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv"
+      headers:
+        Host: "aws95-03d6.ir-learn.com"
+  - name: "🇮🇪 IE-04 | 400ms | vless"
+    type: vless
+    server: "52.210.159.34"
+    port: 443
+    uuid: "9dd9257b-60a9-4f6d-82e8-a24674aa1f86"
+    tls: true
+    udp: true
+    sni: "aws77-6ead.ir-learn.com"
+    servername: "aws77-6ead.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=s6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg"
+      headers:
+        Host: "aws77-6ead.ir-learn.com"
+  - name: "🇮🇪 IE-05 | 410ms | vless"
+    type: vless
+    server: "aws14-9484.ir-learn.com"
+    port: 443
+    uuid: "50a6b5fc-c9f5-47f3-a419-d5f130afc5d9"
+    tls: true
+    udp: true
+    sni: "aws14-9484.ir-learn.com"
+    servername: "aws14-9484.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji"
+      headers:
+        Host: "aws14-9484.ir-learn.com"
+  - name: "🇮🇪 IE-06 | 413ms | vless"
+    type: vless
+    server: "aws23-5f99.ir-learn.com"
+    port: 443
+    uuid: "8ebb90ec-bc3e-4a67-b230-040cb9fd2229"
+    tls: true
+    udp: true
+    sni: "aws23-5f99.ir-learn.com"
+    servername: "aws23-5f99.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
+      headers:
+        Host: "aws23-5f99.ir-learn.com"
+  - name: "🇮🇪 IE-07 | 417ms | vless"
+    type: vless
+    server: "3.248.159.87"
+    port: 443
+    uuid: "50a6b5fc-c9f5-47f3-a419-d5f130afc5d9"
+    tls: true
+    udp: true
+    sni: "aws14-9484.ir-learn.com"
+    servername: "aws14-9484.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji"
+      headers:
+        Host: "aws14-9484.ir-learn.com"
+  - name: "🇮🇪 IE-08 | 457ms | vless"
+    type: vless
+    server: "aws32-6220.ir-learn.com"
+    port: 443
+    uuid: "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4"
+    tls: true
+    udp: true
+    sni: "aws32-6220.ir-learn.com"
+    servername: "aws32-6220.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol"
+      headers:
+        Host: "aws32-6220.ir-learn.com"
+  - name: "🇮🇪 IE-09 | 527ms | vless"
+    type: vless
+    server: "40.180.36.153"
+    port: 443
+    uuid: "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4"
+    tls: true
+    udp: true
+    sni: "aws32-6220.ir-learn.com"
+    servername: "aws32-6220.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol"
+      headers:
+        Host: "aws32-6220.ir-learn.com"
+  - name: "🇮🇪 IE-10 | 704ms | vless"
+    type: vless
+    server: "leviko-ie5075.shopingggg.ir"
+    port: 443
+    uuid: "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4"
+    tls: true
+    udp: true
+    sni: "aws32-6220.ir-learn.com"
+    servername: "aws32-6220.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol"
+      headers:
+        Host: "aws32-6220.ir-learn.com"

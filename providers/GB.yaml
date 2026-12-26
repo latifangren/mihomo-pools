@@ -1,0 +1,312 @@
+# Mihomo Proxy Provider - GB
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 24
+
+proxies:
+  - name: "🇬🇧 GB-01 | 33ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a50"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-02 | 35ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a54"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-03 | 35ms | vless"
+    type: vless
+    server: "172.64.159.64"
+    port: 80
+    uuid: "977bac99-33d4-408a-91f5-0ce737793a00"
+    tls: false
+    udp: true
+    sni: "britain.vipserver14.workers.dev"
+    servername: "britain.vipserver14.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "britain.vipserver14.workers.dev"
+  - name: "🇬🇧 GB-04 | 68ms | vless"
+    type: vless
+    server: "104.26.0.7"
+    port: 443
+    uuid: "d171491a-9995-46ce-8719-f64463ca3a45"
+    tls: true
+    udp: true
+    sni: "sertraline.adaspoloandco.com"
+    servername: "sertraline.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "sertraline.adaspoloandco.com"
+  - name: "🇬🇧 GB-05 | 82ms | vless"
+    type: vless
+    server: "172.67.74.10"
+    port: 443
+    uuid: "d171491a-9995-46ce-8719-f64463ca3a45"
+    tls: true
+    udp: true
+    sni: "sertraline.adaspoloandco.com"
+    servername: "sertraline.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "sertraline.adaspoloandco.com"
+  - name: "🇬🇧 GB-06 | 90ms | vless"
+    type: vless
+    server: "3.11.127.124"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-07 | 91ms | vless"
+    type: vless
+    server: "144.126.195.184"
+    port: 443
+    uuid: "e009ee66-9d4f-4e88-b261-f73bc0d77aab"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-08 | 91ms | vless"
+    type: vless
+    server: "3.9.27.169"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-09 | 92ms | vless"
+    type: vless
+    server: "104.18.38.33"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    tls: true
+    udp: true
+    sni: "fs.qicai99.com"
+    servername: "fs.qicai99.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fs.qicai99.com"
+  - name: "🇬🇧 GB-10 | 92ms | vless"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-11 | 94ms | vless"
+    type: vless
+    server: "3.9.27.169"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-12 | 95ms | vless"
+    type: vless
+    server: "3.11.127.124"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-13 | 95ms | vless"
+    type: vless
+    server: "3.11.127.124"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-14 | 100ms | vless"
+    type: vless
+    server: "3.9.27.169"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-15 | 189ms | vless"
+    type: vless
+    server: "57.129.132.223"
+    port: 80
+    uuid: "9e20b04d-5a81-4e16-b421-01e502f0aac6"
+    tls: false
+    udp: true
+    sni: "google.com"
+    servername: "google.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "google.com"
+  - name: "🇬🇧 GB-16 | 232ms | trojan"
+    type: trojan
+    server: "217.217.222.230"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    tls: true
+    udp: true
+    sni: "hk.catxstar.com"
+    servername: "hk.catxstar.com"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-17 | 425ms | vless"
+    type: vless
+    server: "51.24.252.205"
+    port: 443
+    uuid: "1d00151e-a3c7-479a-877a-0aac4011c6cb"
+    tls: true
+    udp: true
+    sni: "aws94-bffb.ir-learn.com"
+    servername: "aws94-bffb.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw"
+      headers:
+        Host: "aws94-bffb.ir-learn.com"
+  - name: "🇬🇧 GB-18 | 438ms | vless"
+    type: vless
+    server: "18.169.111.171"
+    port: 443
+    uuid: "50dbb011-4bed-4354-b657-eb464aea0a05"
+    tls: true
+    udp: true
+    sni: "aws4873-91dd.ir-learn.com"
+    servername: "aws4873-91dd.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx"
+      headers:
+        Host: "aws4873-91dd.ir-learn.com"
+  - name: "🇬🇧 GB-19 | 441ms | vless"
+    type: vless
+    server: "aws49-1d3e.ir-learn.com"
+    port: 443
+    uuid: "576e7234-470e-4fef-b094-6d1ddad49d35"
+    tls: true
+    udp: true
+    sni: "aws49-1d3e.ir-learn.com"
+    servername: "aws49-1d3e.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo"
+      headers:
+        Host: "aws49-1d3e.ir-learn.com"
+  - name: "🇬🇧 GB-20 | 444ms | vless"
+    type: vless
+    server: "aws4873-91dd.ir-learn.com"
+    port: 443
+    uuid: "50dbb011-4bed-4354-b657-eb464aea0a05"
+    tls: true
+    udp: true
+    sni: "aws4873-91dd.ir-learn.com"
+    servername: "aws4873-91dd.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx"
+      headers:
+        Host: "aws4873-91dd.ir-learn.com"
+  - name: "🇬🇧 GB-21 | 446ms | vless"
+    type: vless
+    server: "51.24.71.12"
+    port: 443
+    uuid: "576e7234-470e-4fef-b094-6d1ddad49d35"
+    packet-encoding: "xudp"
+    tls: true
+    udp: true
+    sni: "aws49-1d3e.ir-learn.com"
+    servername: "aws49-1d3e.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo"
+      headers:
+        Host: "aws49-1d3e.ir-learn.com"
+  - name: "🇬🇧 GB-22 | 511ms | vless"
+    type: vless
+    server: "aws13-e282.ir-learn.com"
+    port: 443
+    uuid: "80e679e1-36ba-4f0d-a0b6-6f14674e18ef"
+    tls: true
+    udp: true
+    sni: "aws13-e282.ir-learn.com"
+    servername: "aws13-e282.ir-learn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh"
+      headers:
+        Host: "aws13-e282.ir-learn.com"
+  - name: "🇬🇧 GB-23 | 560ms | trojan"
+    type: trojan
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    tls: true
+    udp: true
+    sni: "hk.catxstar.com"
+    servername: "hk.catxstar.com"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧 GB-24 | 1136ms | vless"
+    type: vless
+    server: "18.171.108.153"
+    port: 443
+    uuid: "80e679e1-36ba-4f0d-a0b6-6f14674e18ef"
+    tls: true
+    udp: true
+    sni: "aws13-e282.ir-learn.com"
+    servername: "aws13-e282.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh"
+      headers:
+        Host: "aws13-e282.ir-learn.com"

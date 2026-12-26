@@ -1,0 +1,281 @@
+# Mihomo Proxy Provider - CA
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 17
+
+proxies:
+  - name: "🇨🇦 CA-01 | 17ms | vless"
+    type: vless
+    server: "173.245.59.191"
+    port: 8443
+    uuid: "5acc4610-f2d7-44c9-bbe6-c0ee6a058aac"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-02 | 20ms | vless"
+    type: vless
+    server: "104.18.109.147"
+    port: 2052
+    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
+    tls: false
+    udp: true
+    sni: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+    servername: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Telegram-XV2ry2"
+      headers:
+        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+  - name: "🇨🇦 CA-03 | 71ms | vless"
+    type: vless
+    server: "172.67.74.10"
+    port: 2087
+    uuid: "97ea73b6-2043-4238-903c-a1e3d4a43c96"
+    tls: true
+    udp: true
+    sni: "amphetamine.adaspoloandco.com"
+    servername: "amphetamine.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "amphetamine.adaspoloandco.com"
+  - name: "🇨🇦 CA-04 | 74ms | vless"
+    type: vless
+    server: "162.159.253.41"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-05 | 76ms | vless"
+    type: vless
+    server: "141.101.115.71"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-06 | 82ms | vless"
+    type: vless
+    server: "172.64.155.209"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-07 | 117ms | vless"
+    type: vless
+    server: "155.138.156.13"
+    port: 8443
+    uuid: "75689fde-9424-4005-aece-5718bb202b8a"
+    tls: true
+    udp: true
+    sni: "lfk45ky1.zibayeman.com"
+    servername: "lfk45ky1.zibayeman.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lfk45ky1.zibayeman.com"
+  - name: "🇨🇦 CA-08 | 141ms | vless"
+    type: vless
+    server: "15.175.80.35"
+    port: 443
+    uuid: "7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72"
+    tls: true
+    udp: true
+    sni: "aws75-bc96.ir-learn.com"
+    servername: "aws75-bc96.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6"
+      headers:
+        Host: "aws75-bc96.ir-learn.com"
+  - name: "🇨🇦 CA-09 | 141ms | vless"
+    type: vless
+    server: "16.54.172.77"
+    port: 443
+    uuid: "e1332474-ccd2-4d25-a847-a9f5a8ee9b15"
+    tls: true
+    udp: true
+    sni: "aws30-0e86.ir-learn.com"
+    servername: "aws30-0e86.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62"
+      headers:
+        Host: "aws30-0e86.ir-learn.com"
+  - name: "🇨🇦 CA-10 | 144ms | vless"
+    type: vless
+    server: "3.97.54.16"
+    port: 443
+    uuid: "f08dd7d5-13d4-4bfa-9796-248feb4d1796"
+    tls: true
+    udp: true
+    sni: "aws21-d83b.ir-learn.com"
+    servername: "aws21-d83b.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2"
+      headers:
+        Host: "aws21-d83b.ir-learn.com"
+  - name: "🇨🇦 CA-11 | 144ms | vless"
+    type: vless
+    server: "3.96.230.43"
+    port: 443
+    uuid: "01a020fd-22a3-4684-9022-3df41b6b17ef"
+    tls: true
+    udp: true
+    sni: "aws93-89e0.ir-learn.com"
+    servername: "aws93-89e0.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc"
+      headers:
+        Host: "aws93-89e0.ir-learn.com"
+  - name: "🇨🇦 CA-12 | 145ms | vless"
+    type: vless
+    server: "16.52.223.57"
+    port: 443
+    uuid: "117a1ac9-67ed-4857-afe0-b71e36df2e1c"
+    tls: true
+    udp: true
+    sni: "aws12-4383.ir-learn.com"
+    servername: "aws12-4383.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39"
+      headers:
+        Host: "aws12-4383.ir-learn.com"
+  - name: "🇨🇦 CA-13 | 147ms | vless"
+    type: vless
+    server: "lfk45ky1.zibayeman.com"
+    port: 8443
+    uuid: "75689fde-9424-4005-aece-5718bb202b8a"
+    tls: true
+    udp: true
+    sni: "lfk45ky1.zibayeman.com"
+    servername: "lfk45ky1.zibayeman.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lfk45ky1.zibayeman.com"
+  - name: "🇨🇦 CA-14 | 156ms | vless"
+    type: vless
+    server: "aws21-d83b.ir-learn.com"
+    port: 443
+    uuid: "f08dd7d5-13d4-4bfa-9796-248feb4d1796"
+    tls: true
+    udp: true
+    sni: "aws21-d83b.ir-learn.com"
+    servername: "aws21-d83b.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2"
+      headers:
+        Host: "aws21-d83b.ir-learn.com"
+  - name: "🇨🇦 CA-15 | 162ms | vless"
+    type: vless
+    server: "16.54.198.13"
+    port: 443
+    uuid: "96ef3729-5154-4be4-a050-92e7f1d7088e"
+    tls: true
+    udp: true
+    sni: "aws48-a255.ir-learn.com"
+    servername: "aws48-a255.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu"
+      headers:
+        Host: "aws48-a255.ir-learn.com"
+  - name: "🇨🇦 CA-16 | 168ms | vless"
+    type: vless
+    server: "aws12-4383.ir-learn.com"
+    port: 443
+    uuid: "117a1ac9-67ed-4857-afe0-b71e36df2e1c"
+    tls: true
+    udp: true
+    sni: "aws12-4383.ir-learn.com"
+    servername: "aws12-4383.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39"
+      headers:
+        Host: "aws12-4383.ir-learn.com"
+  - name: "🇨🇦 CA-17 | 173ms | vless"
+    type: vless
+    server: "aws30-0e86.ir-learn.com"
+    port: 443
+    uuid: "e1332474-ccd2-4d25-a847-a9f5a8ee9b15"
+    tls: true
+    udp: true
+    sni: "aws30-0e86.ir-learn.com"
+    servername: "aws30-0e86.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62"
+      headers:
+        Host: "aws30-0e86.ir-learn.com"

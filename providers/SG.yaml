@@ -1,0 +1,253 @@
+# Mihomo Proxy Provider - SG
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 18
+
+proxies:
+  - name: "🇸🇬 SG-01 | 18ms | vless"
+    type: vless
+    server: "141.193.213.21"
+    port: 2096
+    uuid: "76fbf097-5e11-4d39-9cb5-838960308c98"
+    tls: true
+    udp: true
+    sni: "specialforces.asia"
+    servername: "specialforces.asia"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "specialforces.asia"
+  - name: "🇸🇬 SG-02 | 19ms | vless"
+    type: vless
+    server: "104.26.13.31"
+    port: 8080
+    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
+    tls: false
+    udp: true
+    sni: "ip.sb"
+    servername: "ip.sb"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+  - name: "🇸🇬 SG-03 | 74ms | vless"
+    type: vless
+    server: "141.193.213.21"
+    port: 2096
+    uuid: "76fbf097-5e11-4d39-9cb5-838960308c98"
+    tls: true
+    udp: true
+    sni: "specialforces.asia"
+    servername: "specialforces.asia"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "specialforces.asia"
+  - name: "🇸🇬 SG-04 | 416ms | trojan"
+    type: trojan
+    server: "43.156.36.253"
+    port: 443
+    password: "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
+    tls: true
+    udp: true
+    sni: "43.156.36.253"
+    servername: "43.156.36.253"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇸🇬 SG-05 | 416ms | trojan"
+    type: trojan
+    server: "43.156.36.253"
+    port: 443
+    password: "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0"
+    tls: true
+    udp: true
+    sni: "tx-hy2"
+    servername: "tx-hy2"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇸🇬 SG-06 | 419ms | trojan"
+    type: trojan
+    server: "45.135.228.80"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    sni: "faithful-lemming.otter826.click"
+    servername: "faithful-lemming.otter826.click"
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-07 | 419ms | trojan"
+    type: trojan
+    server: "86.38.247.109"
+    port: 2087
+    password: "sshs8_6481354771"
+    tls: true
+    udp: true
+    sni: "ul-singapore1.09vpn.com"
+    servername: "ul-singapore1.09vpn.com"
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-08 | 422ms | vless"
+    type: vless
+    server: "158.178.233.216"
+    port: 443
+    uuid: "1b03a5f0-46c7-4e33-a019-6412935d58ef"
+    tls: false
+    udp: true
+    sni: "158.178.233.216"
+    servername: "158.178.233.216"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "158.178.233.216"
+  - name: "🇸🇬 SG-09 | 424ms | vless"
+    type: vless
+    server: "172.104.58.226"
+    port: 443
+    uuid: "b57c4221-a838-408c-8ca6-2e7ca1329ae1"
+    tls: true
+    udp: true
+    sni: "freenettunneling.sahanwickraramasinghe.tech"
+    servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "firefox"
+  - name: "🇸🇬 SG-10 | 505ms | vless"
+    type: vless
+    server: "freenettunneling.sahanwickraramasinghe.tech"
+    port: 443
+    uuid: "b57c4221-a838-408c-8ca6-2e7ca1329ae1"
+    tls: true
+    udp: true
+    sni: "freenettunneling.sahanwickraramasinghe.tech"
+    servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "chrome"
+  - name: "🇸🇬 SG-11 | 736ms | trojan"
+    type: trojan
+    server: "45.129.228.124"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    tls: true
+    udp: true
+    sni: "hk.catxstar.com"
+    servername: "hk.catxstar.com"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇸🇬 SG-12 | 774ms | vless"
+    type: vless
+    server: "104.17.70.206"
+    port: 8443
+    uuid: "bb92a111-892e-48a9-ab64-18e263edd643"
+    tls: true
+    udp: true
+    sni: "freenettunneling.sahanwickraramasinghe.tech"
+    servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "360"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freenettunneling.sahanwickraramasinghe.tech"
+  - name: "🇸🇬 SG-13 | 781ms | vless"
+    type: vless
+    server: "172.66.40.229"
+    port: 2096
+    uuid: "4574ff5c-01b6-4eb2-a32a-aaaef69a3d62"
+    tls: true
+    udp: true
+    sni: "freenettunneling.sahanwickraramasinghe.tech"
+    servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freenettunneling.sahanwickraramasinghe.tech"
+  - name: "🇸🇬 SG-14 | 788ms | vless"
+    type: vless
+    server: "188.114.99.137"
+    port: 2096
+    uuid: "4574ff5c-01b6-4eb2-a32a-aaaef69a3d62"
+    tls: true
+    udp: true
+    sni: "freenettunneling.sahanwickraramasinghe.tech"
+    servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freenettunneling.sahanwickraramasinghe.tech"
+  - name: "🇸🇬 SG-15 | 806ms | vless"
+    type: vless
+    server: "188.114.99.137"
+    port: 8443
+    uuid: "bb92a111-892e-48a9-ab64-18e263edd643"
+    tls: true
+    udp: true
+    sni: "freenettunneling.sahanwickraramasinghe.tech"
+    servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "freenettunneling.sahanwickraramasinghe.tech"
+  - name: "🇸🇬 SG-16 | 845ms | vless"
+    type: vless
+    server: "bsay.de"
+    port: 443
+    uuid: "f40009f7-6cd8-41a7-86cd-d7f59509c05e"
+    tls: true
+    udp: true
+    sni: "bsay.de"
+    servername: "bsay.de"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/ss"
+      headers:
+        Host: "botw.ircloud.space"
+  - name: "🇸🇬 SG-17 | 1065ms | vless"
+    type: vless
+    server: "news.zoom.us"
+    port: 2096
+    uuid: "76fbf097-5e11-4d39-9cb5-838960308c98"
+    tls: true
+    udp: true
+    sni: "specialforces.asia"
+    servername: "specialforces.asia"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512"
+      headers:
+        Host: "specialforces.asia"
+  - name: "🇸🇬 SG-18 | 1076ms | vless"
+    type: vless
+    server: "141.193.213.20"
+    port: 2096
+    uuid: "76fbf097-5e11-4d39-9cb5-838960308c98"
+    tls: true
+    udp: true
+    sni: "specialforces.asia"
+    servername: "specialforces.asia"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "specialforces.asia"

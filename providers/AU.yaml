@@ -1,0 +1,71 @@
+# Mihomo Proxy Provider - AU
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 4
+
+proxies:
+  - name: "🇦🇺 AU-01 | 95ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "495c7195-85b8-498a-bf20-2ea9ce9175b5"
+    tls: true
+    udp: true
+    sni: "snip.edgeoneai.cc.cd"
+    servername: "snip.edgeoneai.cc.cd"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "snip.edgeoneai.cc.cd"
+  - name: "🇦🇺 AU-02 | 112ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 443
+    uuid: "495c7195-85b8-498a-bf20-2ea9ce9175b5"
+    tls: true
+    udp: true
+    sni: "snip.edgeoneai.cc.cd"
+    servername: "snip.edgeoneai.cc.cd"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "snip.edgeoneai.cc.cd"
+  - name: "🇦🇺 AU-03 | 122ms | vless"
+    type: vless
+    server: "188.114.98.0"
+    port: 443
+    uuid: "495c7195-85b8-498a-bf20-2ea9ce9175b5"
+    tls: true
+    udp: true
+    sni: "snip.edgeoneai.cc.cd"
+    servername: "snip.edgeoneai.cc.cd"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/fdip"
+      headers:
+        Host: "snip.edgeoneai.cc.cd"
+  - name: "🇦🇺 AU-04 | 387ms | vless"
+    type: vless
+    server: "203.57.51.177"
+    port: 8443
+    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
+    tls: false
+    udp: true
+    sni: "203.57.51.177"
+    servername: "203.57.51.177"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "203.57.51.177"

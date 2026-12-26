@@ -1,0 +1,263 @@
+# Mihomo Proxy Provider - FI
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 19
+
+proxies:
+  - name: "🇫🇮 FI-01 | 18ms | vless"
+    type: vless
+    server: "104.19.64.105"
+    port: 8443
+    uuid: "bb3f7d41-a044-4937-bf6f-4a3d1a70db06"
+    tls: true
+    udp: true
+    sni: "interim.adaspoloandco.com"
+    servername: "interim.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/RoBeRt"
+      headers:
+        Host: "interim.adaspoloandco.com"
+  - name: "🇫🇮 FI-02 | 109ms | trojan"
+    type: trojan
+    server: "66.163.112.142"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    servername: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-03 | 296ms | vless"
+    type: vless
+    server: "83ba93671d.xorvia.ir"
+    port: 2091
+    uuid: "152a0c84-82e4-4013-87f0-9389077dcb70"
+    tls: false
+    udp: true
+    sni: "tgju.org/"
+    servername: "tgju.org/"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮 FI-04 | 302ms | vless"
+    type: vless
+    server: "81.163.22.114"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    tls: true
+    udp: true
+    sni: "oecxdhvdfbmwptoldi.fcloudservices.lat"
+    servername: "oecxdhvdfbmwptoldi.fcloudservices.lat"
+    client-fingerprint: "ios"
+  - name: "🇫🇮 FI-05 | 310ms | vless"
+    type: vless
+    server: "fl.remisooo.com"
+    port: 43
+    uuid: "2244dc4a-da3e-4341-91b0-97eb62bab181"
+    tls: true
+    udp: true
+    sni: "fl.remisooo.com"
+    servername: "fl.remisooo.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-06 | 353ms | vless"
+    type: vless
+    server: "static.83.193.233.167.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.54.132.13.49.clients.your-server.de"
+    servername: "static.54.132.13.49.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-07 | 377ms | vless"
+    type: vless
+    server: "static.123.96.238.62.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-08 | 380ms | vless"
+    type: vless
+    server: "static.137.156.181.135.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-09 | 386ms | vless"
+    type: vless
+    server: "static.246.208.62.46.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-10 | 386ms | vless"
+    type: vless
+    server: "static.200.223.222.5.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-11 | 388ms | vless"
+    type: vless
+    server: "static.218.179.222.5.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.107.217.233.167.clients.your-server.de"
+    servername: "static.107.217.233.167.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-12 | 389ms | vless"
+    type: vless
+    server: "static.133.36.167.89.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-13 | 389ms | vless"
+    type: vless
+    server: "static.158.104.167.89.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-14 | 389ms | vless"
+    type: vless
+    server: "static.201.159.29.2.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.134.207.31.2.clients.your-server.de"
+    servername: "static.134.207.31.2.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-15 | 391ms | vless"
+    type: vless
+    server: "static.214.108.181.135.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-16 | 395ms | vless"
+    type: vless
+    server: "static.120.205.29.2.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-17 | 474ms | vless"
+    type: vless
+    server: "static.186.17.29.2.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.152.3.18.78.clients.your-server.de"
+    servername: "static.152.3.18.78.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-18 | 568ms | vless"
+    type: vless
+    server: "static.122.127.238.62.clients.your-server.de"
+    port: 443
+    uuid: "48ac211a-559a-4273-adb7-35281587a7e2"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "static.224.138.28.2.clients.your-server.de"
+    servername: "static.224.138.28.2.clients.your-server.de"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇮 FI-19 | 673ms | vless"
+    type: vless
+    server: "172.67.156.147"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    tls: true
+    udp: true
+    sni: "jp3.yohototo.top"
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"

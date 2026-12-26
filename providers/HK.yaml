@@ -1,0 +1,16 @@
+# Mihomo Proxy Provider - HK
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇭🇰 HK-01 | 373ms | vless"
+    type: vless
+    server: "154.64.249.76"
+    port: 443
+    uuid: "906814df-0fa2-4c20-b061-d5c1a2131bdb"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "liangyan.top"
+    servername: "liangyan.top"
+    client-fingerprint: "chrome"

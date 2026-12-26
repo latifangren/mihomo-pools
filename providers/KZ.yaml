@@ -1,0 +1,42 @@
+# Mihomo Proxy Provider - KZ
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇰🇿 KZ-01 | 270ms | vless"
+    type: vless
+    server: "196.198.111.244"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "6b128932-v4.cervantes.org.uk"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "edge"
+  - name: "🇰🇿 KZ-02 | 466ms | vless"
+    type: vless
+    server: "5.180.52.135"
+    port: 443
+    uuid: "b7ee2aa5-f439-4de9-8cda-17bf5c01155d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "kz1.yndx-game.com"
+    servername: "kz1.yndx-game.com"
+    client-fingerprint: "chrome"
+  - name: "🇰🇿 KZ-03 | 741ms | vless"
+    type: vless
+    server: "38.107.234.57"
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    tls: true
+    udp: true
+    sni: "3h-kazakhstan1.09vpn.com"
+    servername: "3h-kazakhstan1.09vpn.com"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "3h-kazakhstan1.09vpn.com"

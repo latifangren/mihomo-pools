@@ -1,0 +1,16 @@
+# Mihomo Proxy Provider - ID
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇮🇩 ID-01 | 446ms | vless"
+    type: vless
+    server: "23.27.98.35"
+    port: 443
+    uuid: "d50a4001-5263-4e79-be17-9a8e39aa2bcc"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "ins.burmy.xyz"
+    servername: "ins.burmy.xyz"
+    client-fingerprint: "chrome"

@@ -1,0 +1,50 @@
+# Mihomo Proxy Provider - LT
+# Updated: 2026-12-26 21:18:56 UTC
+# Total Proxies: 3
+
+proxies:
+  - name: "🇱🇹 LT-01 | 7ms | vless"
+    type: vless
+    server: "104.18.32.47"
+    port: 80
+    uuid: "1e35b4bf-b270-4c0b-918d-62746eedd2ad"
+    tls: false
+    udp: true
+    sni: "EveRLaSTinG-fiNANcE439p1sxXHY.SPORtLAND.CompanY."
+    servername: "EveRLaSTinG-fiNANcE439p1sxXHY.SPORtLAND.CompanY."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "EveRLaSTinG-fiNANcE439p1sxXHY.SPORtLAND.CompanY."
+  - name: "🇱🇹 LT-02 | 8ms | vless"
+    type: vless
+    server: "104.18.155.229"
+    port: 2095
+    uuid: "823b4851-27ba-4655-badf-ee7ff0af1cad"
+    tls: false
+    udp: true
+    sni: "cUriouS-LINeo0S87W61ln.spOrTLAnd.cOmPany."
+    servername: "cUriouS-LINeo0S87W61ln.spOrTLAnd.cOmPany."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cUriouS-LINeo0S87W61ln.spOrTLAnd.cOmPany."
+  - name: "🇱🇹 LT-03 | 10ms | vless"
+    type: vless
+    server: "188.114.97.6"
+    port: 2095
+    uuid: "371dd7e4-c3ff-42de-aebc-0ab3bc62fb2d"
+    tls: false
+    udp: true
+    sni: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
+    servername: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "daRk-CHOICEzJa8lf7vEO.SPORTLANd.cOmPany."
