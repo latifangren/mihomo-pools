@@ -1,0 +1,24 @@
+# Mihomo Proxy Provider - SI
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇸🇮 SI-01 | 481ms | vless"
+    type: vless
+    server: "melllipen.com"
+    port: 2550
+    uuid: "19962ffc-a1c8-460d-9d8d-f66d8917a9ed"
+    tls: true
+    udp: true
+    sni: "Melllipen.com"
+    servername: "Melllipen.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+      - "h2"
+      - "h3"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "Melllipen.com"

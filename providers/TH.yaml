@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - TH
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇹🇭 TH-01 | 1383ms | vless"
+    type: vless
+    server: "aisplay.ais.co.th"
+    port: 80
+    uuid: "1c5c61e1-af38-4424-a445-fe0f607de15c"
+    tls: false
+    udp: true
+    sni: "aisplay.ais.co.th"
+    servername: "aisplay.ais.co.th"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/put"
+      headers:
+        Host: "ds6fb3q8fg3nh.cloudfront.net"

@@ -1,0 +1,22 @@
+# Mihomo Proxy Provider - BG
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇧🇬 BG-01 | 2130ms | vless"
+    type: vless
+    server: "direct.apira98.org"
+    port: 443
+    uuid: "c2c0aa75-dd08-48e7-8dc2-db81d6938c56"
+    tls: true
+    udp: true
+    sni: "direct.apira98.org"
+    servername: "direct.apira98.org"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/apira-m/nEVHv74ilk4iTkkTPxX0An6Qt6U"
+      headers:
+        Host: "direct.apira98.org"

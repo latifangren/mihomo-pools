@@ -1,0 +1,73 @@
+# Mihomo Proxy Provider - CN
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 4
+
+proxies:
+  - name: "🇨🇳 CN-01 | 16ms | vless"
+    type: vless
+    server: "104.17.162.248"
+    port: 8443
+    uuid: "9983627b-bb13-483d-b789-05024496a239"
+    tls: true
+    udp: true
+    sni: "tjc.ensf.top"
+    servername: "tjc.ensf.top"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/api/v1/tjc_payment_intent"
+      headers:
+        Host: "tjc.ensf.top"
+  - name: "🇨🇳 CN-02 | 17ms | vless"
+    type: vless
+    server: "104.16.115.81"
+    port: 8443
+    uuid: "9983627b-bb13-483d-b789-05024496a239"
+    tls: true
+    udp: true
+    sni: "tjc.ensf.top"
+    servername: "tjc.ensf.top"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/api/v1/tjc_payment_intent"
+      headers:
+        Host: "tjc.ensf.top"
+  - name: "🇨🇳 CN-03 | 61ms | vless"
+    type: vless
+    server: "104.19.152.224"
+    port: 8443
+    uuid: "9983627b-bb13-483d-b789-05024496a239"
+    tls: true
+    udp: true
+    sni: "tjc.ensf.top"
+    servername: "tjc.ensf.top"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+    network: ws
+    ws-opts:
+      path: "/api/v1/tjc_payment_intent"
+      headers:
+        Host: "tjc.ensf.top"
+  - name: "🇨🇳 CN-04 | 978ms | vless"
+    type: vless
+    server: "188.114.99.0"
+    port: 443
+    uuid: "9983627b-bb13-483d-b789-05024496a239"
+    tls: true
+    udp: true
+    sni: "tjc.ensf.top"
+    servername: "tjc.ensf.top"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/api/v1/tjc_payment_intent"
+      headers:
+        Host: "tjc.ensf.top"

@@ -1,0 +1,20 @@
+# Mihomo Proxy Provider - BR
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇧🇷 BR-01 | 78ms | vless"
+    type: vless
+    server: "104.17.74.134"
+    port: 443
+    uuid: "d812bb31-0b21-4fb8-8c61-4034f6f42a74"
+    tls: true
+    udp: true
+    sni: "s2.subs.ccwu.cc"
+    servername: "s2.subs.ccwu.cc"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "s2.subs.ccwu.cc"

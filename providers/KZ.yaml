@@ -1,0 +1,16 @@
+# Mihomo Proxy Provider - KZ
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇰🇿 KZ-01 | 431ms | vless"
+    type: vless
+    server: "5.180.52.135"
+    port: 443
+    uuid: "b7ee2aa5-f439-4de9-8cda-17bf5c01155d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    udp: true
+    sni: "kz1.yndx-game.com"
+    servername: "kz1.yndx-game.com"
+    client-fingerprint: "chrome"

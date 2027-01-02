@@ -1,0 +1,26 @@
+# Mihomo Proxy Provider - KR
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇰🇷 KR-01 | 362ms | trojan"
+    type: trojan
+    server: "43.200.1.210"
+    port: 443
+    password: "31591f6d-a620-4d78-80c1-a2c1625f8192"
+    tls: true
+    udp: true
+    sni: "43.200.1.210"
+    servername: "43.200.1.210"
+    client-fingerprint: "chrome"
+  - name: "🇰🇷 KR-02 | 391ms | vless"
+    type: vless
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"

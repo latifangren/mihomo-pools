@@ -1,0 +1,35 @@
+# Mihomo Proxy Provider - LV
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇱🇻 LV-01 | 198ms | vless"
+    type: vless
+    server: "185.143.234.238"
+    port: 80
+    uuid: "0aa8a7cd-eb08-4fa6-a277-c9d95282d4e6"
+    tls: false
+    udp: true
+    sni: "uu.caroptions.ir"
+    servername: "uu.caroptions.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/pgcfws-r4"
+      headers:
+        Host: "uu.caroptions.ir"
+  - name: "🇱🇻 LV-02 | 582ms | vless"
+    type: vless
+    server: "lv.bloody-vpn.fun"
+    port: 443
+    uuid: "2ac8e704-85c5-4253-9a49-669fa5a102f7"
+    tls: true
+    udp: true
+    sni: "lv.bloody-vpn.fun"
+    servername: "lv.bloody-vpn.fun"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vpn"
+      headers:
+        Host: "lv.bloody-vpn.fun"

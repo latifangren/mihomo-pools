@@ -1,0 +1,238 @@
+# Mihomo Proxy Provider - FR
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 16
+
+proxies:
+  - name: "🇫🇷 FR-01 | 20ms | vless"
+    type: vless
+    server: "104.27.66.214"
+    port: 8443
+    uuid: "be5851ff-9af5-45ea-b874-a0a035714114"
+    tls: true
+    udp: true
+    sni: "ratatouille.adaspoloandco.com"
+    servername: "ratatouille.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/admin.php"
+      headers:
+        Host: "ratatouille.adaspoloandco.com"
+  - name: "🇫🇷 FR-02 | 65ms | vless"
+    type: vless
+    server: "162.159.253.41"
+    port: 8443
+    uuid: "a47c49ec-6eaa-44ce-9108-8427426a1123"
+    tls: true
+    udp: true
+    sni: "ratatouille.adaspoloandco.com"
+    servername: "ratatouille.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/admin.php"
+      headers:
+        Host: "ratatouille.adaspoloandco.com"
+  - name: "🇫🇷 FR-03 | 89ms | trojan"
+    type: trojan
+    server: "188.114.99.0"
+    port: 443
+    password: "mitivpn"
+    tls: true
+    udp: true
+    sni: "www.deepseek.lifestyle"
+    servername: "www.deepseek.lifestyle"
+    client-fingerprint: "unsafe"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/45763/mitivpn"
+      headers:
+        Host: "www.deepseek.lifestyle"
+  - name: "🇫🇷 FR-04 | 96ms | vless"
+    type: vless
+    server: "15.236.228.169"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-05 | 101ms | vless"
+    type: vless
+    server: "13.39.188.223"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    tls: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇷 FR-06 | 196ms | vless"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "f5c47e9c-914a-4a91-a81e-a5a77bc10fc1"
+    tls: false
+    udp: true
+    sni: "ov-france1.09vpn.com"
+    servername: "ov-france1.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-france1.09vpn.com"
+  - name: "🇫🇷 FR-07 | 208ms | trojan"
+    type: trojan
+    server: "51.254.243.107"
+    port: 21402
+    password: "frRpTvTxsCwm4vWGz88LMgoe"
+    tls: true
+    udp: true
+    sni: "eu1.px.enzonic.com"
+    servername: "eu1.px.enzonic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇷 FR-08 | 226ms | vless"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    tls: false
+    udp: true
+    sni: "ov-france1.09vpn.com"
+    servername: "ov-france1.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-france1.09vpn.com"
+  - name: "🇫🇷 FR-09 | 234ms | trojan"
+    type: trojan
+    server: "eu1.px.enzonic.com"
+    port: 21402
+    password: "frRpTvTxsCwm4vWGz88LMgoe"
+    tls: true
+    udp: true
+    sni: "eu1.px.enzonic.com"
+    servername: "eu1.px.enzonic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇫🇷 FR-10 | 393ms | vless"
+    type: vless
+    server: "199.232.169.135"
+    port: 443
+    uuid: "f408696c-cdbe-49a1-90e9-ab602003315c"
+    tls: true
+    udp: true
+    sni: "speedtest.net"
+    servername: "speedtest.net"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/MinoVpnCh?ed=2048"
+      headers:
+        Host: "googleb.net"
+  - name: "🇫🇷 FR-11 | 406ms | vless"
+    type: vless
+    server: "188.114.97.1"
+    port: 443
+    uuid: "5a35eab4-740e-49dd-851b-a48c1e7bd6d6"
+    tls: true
+    udp: true
+    sni: "wallweb-europe1-feri.orkant.dev"
+    servername: "wallweb-europe1-feri.orkant.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/alf-ws-17b2"
+      headers:
+        Host: "wallweb-europe1-feri.orkant.dev"
+  - name: "🇫🇷 FR-12 | 452ms | vless"
+    type: vless
+    server: "141.0.187.228"
+    port: 2083
+    uuid: "71b9b927-f2bd-4443-bd61-85518410be69"
+    tls: true
+    udp: true
+    sni: "speedtestmark.com"
+    servername: "speedtestmark.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless-ws"
+      headers:
+        Host: "speedtestmark.com"
+  - name: "🇫🇷 FR-13 | 467ms | vless"
+    type: vless
+    server: "51.254.243.107"
+    port: 21404
+    uuid: "366ef1ce-170f-4d8a-ac73-3d543c70479c"
+    tls: true
+    udp: true
+    sni: "eu1.px.enzonic.com"
+    servername: "eu1.px.enzonic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "eu1.px.enzonic.com"
+  - name: "🇫🇷 FR-14 | 467ms | vless"
+    type: vless
+    server: "eu1.px.enzonic.com"
+    port: 21404
+    uuid: "366ef1ce-170f-4d8a-ac73-3d543c70479c"
+    tls: true
+    udp: true
+    sni: "eu1.px.enzonic.com"
+    servername: "eu1.px.enzonic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "eu1.px.enzonic.com"
+  - name: "🇫🇷 FR-15 | 545ms | vless"
+    type: vless
+    server: "wallweb-europe1-feri.orkant.dev"
+    port: 443
+    uuid: "5a35eab4-740e-49dd-851b-a48c1e7bd6d6"
+    tls: true
+    udp: true
+    sni: "wallweb-europe1-feri.orkant.dev"
+    servername: "wallweb-europe1-feri.orkant.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/alf-ws-17b2"
+      headers:
+        Host: "wallweb-europe1-feri.orkant.dev"
+  - name: "🇫🇷 FR-16 | 631ms | vless"
+    type: vless
+    server: "185.126.66.96"
+    port: 24450
+    uuid: "cefdbe02-105f-4b6c-89ec-dffae73de9a6"
+    tls: true
+    udp: true
+    sni: "84-38-184-32.sslip.io"
+    servername: "84-38-184-32.sslip.io"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/region-2"
+      headers:
+        Host: "84-38-184-32.sslip.io"

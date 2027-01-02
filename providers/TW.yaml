@@ -1,0 +1,29 @@
+# Mihomo Proxy Provider - TW
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇹🇼 TW-01 | 349ms | vless"
+    type: vless
+    server: "151.242.189.2"
+    port: 8443
+    uuid: "e99235e6-0ee7-4594-a773-f81babf69c23"
+    flow: "xtls-rprx-vision"
+    packet-encoding: "xudp"
+    tls: true
+    udp: true
+    sni: "vps.gwaa.cc"
+    servername: "vps.gwaa.cc"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true
+  - name: "🇹🇼 TW-02 | 657ms | trojan"
+    type: trojan
+    server: "official.taipeicitygovernment.net.ua"
+    port: 8443
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    tls: true
+    udp: true
+    sni: "official.taipeicitygovernment.net.ua"
+    servername: "official.taipeicitygovernment.net.ua"
+    client-fingerprint: "chrome"
+    skip-cert-verify: true

@@ -1,0 +1,2 @@
+vless://e99235e6-0ee7-4594-a773-f81babf69c23@151.242.189.2:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=vps.gwaa.cc&allowInsecure=1&packetEncoding=xudp#⚡05 | ⚡Telegram = t.me/ex_proxies
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.net.ua:8443?sni=official.taipeicitygovernment.net.ua&allowInsecure=1#🇹🇼256814 | ⚡️Telegram = t.me/SOSkeyNET

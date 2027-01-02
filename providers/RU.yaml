@@ -1,0 +1,22 @@
+# Mihomo Proxy Provider - RU
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 1
+
+proxies:
+  - name: "🇷🇺 RU-01 | 643ms | vless"
+    type: vless
+    server: "cdn.dobrotogether.fun"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    tls: true
+    udp: true
+    sni: "cdn.dobrotogether.fun"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"

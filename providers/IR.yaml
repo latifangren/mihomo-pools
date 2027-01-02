@@ -1,0 +1,93 @@
+# Mihomo Proxy Provider - IR
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 6
+
+proxies:
+  - name: "🇮🇷 IR-01 | 25ms | vless"
+    type: vless
+    server: "188.114.99.160"
+    port: 8443
+    uuid: "5acc4610-f2d7-44c9-bbe6-c0ee6a058aac"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇮🇷 IR-02 | 93ms | vless"
+    type: vless
+    server: "185.143.233.235"
+    port: 80
+    uuid: "22109ab6-bfdd-4062-ae1c-054c74353e39"
+    tls: false
+    udp: true
+    sni: "vixon.portab.org"
+    servername: "vixon.portab.org"
+    client-fingerprint: "chrome"
+  - name: "🇮🇷 IR-03 | 290ms | vless"
+    type: vless
+    server: "185.143.234.235"
+    port: 80
+    uuid: "b8799fac-622a-4142-aab2-2aa862ad35f2"
+    tls: false
+    udp: true
+    sni: "vixon.portab.org"
+    servername: "vixon.portab.org"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vixon.portab.org"
+  - name: "🇮🇷 IR-04 | 557ms | vless"
+    type: vless
+    server: "snapp.ir"
+    port: 8880
+    uuid: "a353c397-b196-4dec-9102-9603764c11b7"
+    tls: false
+    udp: true
+    sni: "lamshop.bexavi.ir"
+    servername: "lamshop.bexavi.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lamshop.bexavi.ir"
+  - name: "🇮🇷 IR-05 | 2213ms | vless"
+    type: vless
+    server: "185.143.233.235"
+    port: 2087
+    uuid: "c70ddc43-3031-4594-b4fc-aa4d4681754a"
+    tls: true
+    udp: true
+    sni: "de2.faso-gafe.ir"
+    servername: "de2.faso-gafe.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "de2.faso-gafe.ir"
+  - name: "🇮🇷 IR-06 | 2454ms | vless"
+    type: vless
+    server: "abr.superip.ir"
+    port: 2052
+    uuid: "061da3a1-0b8a-4abe-a739-8b33ae5519c4"
+    tls: false
+    udp: true
+    sni: "library.phill-up.ir"
+    servername: "library.phill-up.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/API/superip"
+      headers:
+        Host: "library.phill-up.ir"

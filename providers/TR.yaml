@@ -1,0 +1,77 @@
+# Mihomo Proxy Provider - TR
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 6
+
+proxies:
+  - name: "🇹🇷 TR-01 | 123ms | trojan"
+    type: trojan
+    server: "167.88.61.20"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    tls: true
+    udp: true
+    sni: "api.browseseniorrolesandenhanceyourcareertoday.com"
+    servername: "api.browseseniorrolesandenhanceyourcareertoday.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-02 | 145ms | vless"
+    type: vless
+    server: "188.132.174.14"
+    port: 24
+    uuid: "7d5cdbb1-9632-483a-9b50-27932cfa9390"
+    tls: false
+    udp: true
+    sni: "play.google.com"
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-03 | 315ms | vless"
+    type: vless
+    server: "tr.subscriptionservice.ir"
+    port: 8443
+    uuid: "1f34b473-d499-486b-ab48-a8eb31c9b03f"
+    tls: false
+    udp: true
+    sni: "play.googleapis.com/"
+    servername: "play.googleapis.com/"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-04 | 321ms | vless"
+    type: vless
+    server: "tr.subscriptionservice.ir"
+    port: 8443
+    uuid: "bec1ae7f-b329-4eec-98d2-7b53f36c1d4a"
+    tls: false
+    udp: true
+    sni: "play.googleapis.com"
+    servername: "play.googleapis.com"
+    client-fingerprint: "chrome"
+  - name: "🇹🇷 TR-05 | 470ms | vless"
+    type: vless
+    server: "game.celvixo.ir"
+    port: 2087
+    uuid: "834c5acf-3e9d-470b-87bd-b1f128a73476"
+    tls: false
+    udp: true
+    sni: "cp.xelzano.ir"
+    servername: "cp.xelzano.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cp.xelzano.ir"
+  - name: "🇹🇷 TR-06 | 742ms | vless"
+    type: vless
+    server: "tr-direct.apira98.org"
+    port: 443
+    uuid: "c2c0aa75-dd08-48e7-8dc2-db81d6938c56"
+    tls: true
+    udp: true
+    sni: "tr-direct.apira98.org"
+    servername: "tr-direct.apira98.org"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/apira-m/tr-aa8ad427f0928620fbd86238"
+      headers:
+        Host: "tr-direct.apira98.org"

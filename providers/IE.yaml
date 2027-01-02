@@ -1,0 +1,37 @@
+# Mihomo Proxy Provider - IE
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇮🇪 IE-01 | 389ms | vless"
+    type: vless
+    server: "34.255.236.200"
+    port: 443
+    uuid: "8ebb90ec-bc3e-4a67-b230-040cb9fd2229"
+    tls: true
+    udp: true
+    sni: "aws23-5f99.ir-learn.com"
+    servername: "aws23-5f99.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
+      headers:
+        Host: "aws23-5f99.ir-learn.com"
+  - name: "🇮🇪 IE-02 | 422ms | vless"
+    type: vless
+    server: "aws23-5f99.ir-learn.com"
+    port: 443
+    uuid: "8ebb90ec-bc3e-4a67-b230-040cb9fd2229"
+    tls: true
+    udp: true
+    sni: "aws23-5f99.ir-learn.com"
+    servername: "aws23-5f99.ir-learn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
+      headers:
+        Host: "aws23-5f99.ir-learn.com"

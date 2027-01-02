@@ -1,0 +1,147 @@
+# Mihomo Proxy Provider - CA
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 9
+
+proxies:
+  - name: "🇨🇦 CA-01 | 17ms | vless"
+    type: vless
+    server: "173.245.59.191"
+    port: 8443
+    uuid: "5acc4610-f2d7-44c9-bbe6-c0ee6a058aac"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-02 | 62ms | vless"
+    type: vless
+    server: "141.101.115.71"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-03 | 68ms | vless"
+    type: vless
+    server: "172.67.74.10"
+    port: 2087
+    uuid: "97ea73b6-2043-4238-903c-a1e3d4a43c96"
+    tls: true
+    udp: true
+    sni: "amphetamine.adaspoloandco.com"
+    servername: "amphetamine.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "amphetamine.adaspoloandco.com"
+  - name: "🇨🇦 CA-04 | 71ms | vless"
+    type: vless
+    server: "172.64.155.209"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-05 | 77ms | vless"
+    type: vless
+    server: "151.101.1.242"
+    port: 443
+    uuid: "b4a96c71-10f0-4798-9780-c0564cee0fd6"
+    tls: true
+    udp: true
+    sni: "minimize-evenness.cdn-content.com"
+    servername: "minimize-evenness.cdn-content.com"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "minimize-evenness.cdn-content.com"
+  - name: "🇨🇦 CA-06 | 78ms | vless"
+    type: vless
+    server: "162.159.253.41"
+    port: 8443
+    uuid: "e8c61352-444f-4154-ba34-9d3141154a8d"
+    tls: true
+    udp: true
+    sni: "maple.adaspoloandco.com"
+    servername: "maple.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/uploader.php"
+      headers:
+        Host: "maple.adaspoloandco.com"
+  - name: "🇨🇦 CA-07 | 176ms | vless"
+    type: vless
+    server: "3.97.54.16"
+    port: 443
+    uuid: "f08dd7d5-13d4-4bfa-9796-248feb4d1796"
+    tls: true
+    udp: true
+    sni: "aws21-d83b.ir-learn.com"
+    servername: "aws21-d83b.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2"
+      headers:
+        Host: "aws21-d83b.ir-learn.com"
+  - name: "🇨🇦 CA-08 | 189ms | vless"
+    type: vless
+    server: "aws21-d83b.ir-learn.com"
+    port: 443
+    uuid: "f08dd7d5-13d4-4bfa-9796-248feb4d1796"
+    tls: true
+    udp: true
+    sni: "aws21-d83b.ir-learn.com"
+    servername: "aws21-d83b.ir-learn.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2"
+      headers:
+        Host: "aws21-d83b.ir-learn.com"
+  - name: "🇨🇦 CA-09 | 561ms | vless"
+    type: vless
+    server: "147.45.76.226"
+    port: 8443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    tls: true
+    udp: true
+    sni: "v2n4.11676767.xyz"
+    servername: "v2n4.11676767.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/resource/topicsfp=chrome"
+      headers:
+        Host: "v2n4.11676767.xyz"

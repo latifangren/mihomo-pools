@@ -1,0 +1,2 @@
+vless://0aa8a7cd-eb08-4fa6-a277-c9d95282d4e6@185.143.234.238:80?path=/pgcfws-r4&security=none&encryption=none&host=uu.caroptions.ir&type=ws#@NETMelliAnti
+vless://2ac8e704-85c5-4253-9a49-669fa5a102f7@lv.bloody-vpn.fun:443?encryption=none&type=ws&security=tls&sni=lv.bloody-vpn.fun&path=%2Fvpn#LV 🇱🇻 | @Raydikalx | 4230E0

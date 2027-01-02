@@ -1,0 +1,37 @@
+# Mihomo Proxy Provider - PL
+# Updated: 2027-01-02 12:55:33 UTC
+# Total Proxies: 2
+
+proxies:
+  - name: "🇵🇱 PL-01 | 73ms | vless"
+    type: vless
+    server: "104.26.14.85"
+    port: 8443
+    uuid: "f798a2c4-c51b-409d-b349-ca8455b36796"
+    tls: true
+    udp: true
+    sni: "chopin.adaspoloandco.com"
+    servername: "chopin.adaspoloandco.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/download.php"
+      headers:
+        Host: "chopin.adaspoloandco.com"
+  - name: "🇵🇱 PL-02 | 1409ms | vless"
+    type: vless
+    server: "91.215.42.128"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    tls: true
+    udp: true
+    sni: "cdn.dobrotogether.fun"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
